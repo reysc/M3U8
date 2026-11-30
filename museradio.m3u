@@ -407,6 +407,22 @@ https://wfmt.streamguys1.com/main-mp3
 https://ico-1.streamhoster.com/lv_wkkcfm1--broadcast1
 #EXTINF:-1 tvg-id="WKKC-FM/HD2 Chicago" tvg-logo="https://ibb.co/VYxZB0Ks][img]https://i.ibb.co/F4XM7kPF/89-3-WKKC-Logo-25-On-White-Drop-Shadow-No-Bar-CCC.png" group-title="Chicago",WKKC-FM/HD2 Chicago
 https://ico-1.streamhoster.com/lv_wkkcfm1--broadcast2
+#EXTINF:-1 tvg-id="圣经广播网BBN Chinese" tvg-logo="https://bbn1.bbnradio.org/schinese/wp-content/uploads/sites/3/2017/10/SChinesebbnlogo-green.png" group-title="5-Radio#宗教",圣经广播网BBN Chinese
+https://audio-edge-n9hx8.yul.o.radiomast.io/ce298b32-8776-4192-9900-092f44b63e7f
+#EXTINF:-1 group-title="5-Radio#宗教",基督教福音良友电台
+https://ly729.out.airtime.pro/ly729_b
+#EXTINF:-1 tvg-id="大爱网络电台" tvg-logo="https://i.ibb.co/wrSPPqdX/daairadio.png" group-title="5-Radio#宗教",大爱网络电台
+https://sky.doscast.com/proxy/tzuchic1/stream
+#EXTINF:-1 tvg-id="大爱网络电台" tvg-logo="https://i.ibb.co/wrSPPqdX/daairadio.png" group-title="5-Radio#宗教",大爱网络电台
+https://n01.radiojar.com/eme6n6k3rxhvv
+#EXTINF:-1 tvg-id="大爱网络电台" tvg-logo="https://i.ibb.co/wrSPPqdX/daairadio.png" group-title="5-Radio#宗教",大爱网络电台
+https://n08.radiojar.com/eme6n6k3rxhvv
+#EXTINF:-1 tvg-id="良友电台友音乐频道" tvg-logo="https://729ly.net/images/platform/logo_YouMusic_800h.png" group-title="5-Radio#宗教",良友电台友音乐频道
+https://c25.radioboss.fm:8334/stream
+#EXTINF:-1 tvg-id="良友电台同行频道" tvg-logo="https://729ly.net/images/platform/logo_tx.png" group-title="5-Radio#宗教",良友电台同行频道
+https://c23.radioboss.fm/stream/194
+#EXTINF:-1 tvg-id="良友电台同行频道" tvg-logo="https://729ly.net/images/platform/logo_tx.png" group-title="5-Radio#宗教",良友电台同行频道
+https://ly729.out.airtime.pro/ly729_a
 #EXTINF:-1 group-title="4-Radio#音乐",CNR 经典音乐广播 101.8
 http://live.xmcdn.com/live/13/64.m3u8
 #EXTINF:-1 group-title="4-Radio#音乐",CNR 音乐之声
@@ -681,22 +697,6 @@ http://live.xmcdn.com/live/1263/64.m3u8
 http://satellitepull.cnr.cn/live/wx32hljyygb/playlist.m3u8
 #EXTINF:-1 group-title="4-Radio#音乐",龙广音乐广播 FM95.8
 http://live.xmcdn.com/live/379/64.m3u8
-#EXTINF:-1 tvg-id="圣经广播网BBN Chinese" tvg-logo="https://bbn1.bbnradio.org/schinese/wp-content/uploads/sites/3/2017/10/SChinesebbnlogo-green.png" group-title="5-Radio#宗教",圣经广播网BBN Chinese
-https://audio-edge-n9hx8.yul.o.radiomast.io/ce298b32-8776-4192-9900-092f44b63e7f
-#EXTINF:-1 group-title="5-Radio#宗教",基督教福音良友电台
-https://ly729.out.airtime.pro/ly729_b
-#EXTINF:-1 tvg-id="大爱网络电台" tvg-logo="https://i.ibb.co/wrSPPqdX/daairadio.png" group-title="5-Radio#宗教",大爱网络电台
-https://sky.doscast.com/proxy/tzuchic1/stream
-#EXTINF:-1 tvg-id="大爱网络电台" tvg-logo="https://i.ibb.co/wrSPPqdX/daairadio.png" group-title="5-Radio#宗教",大爱网络电台
-https://n01.radiojar.com/eme6n6k3rxhvv
-#EXTINF:-1 tvg-id="大爱网络电台" tvg-logo="https://i.ibb.co/wrSPPqdX/daairadio.png" group-title="5-Radio#宗教",大爱网络电台
-https://n08.radiojar.com/eme6n6k3rxhvv
-#EXTINF:-1 tvg-id="良友电台友音乐频道" tvg-logo="https://729ly.net/images/platform/logo_YouMusic_800h.png" group-title="5-Radio#宗教",良友电台友音乐频道
-https://c25.radioboss.fm:8334/stream
-#EXTINF:-1 tvg-id="良友电台同行频道" tvg-logo="https://729ly.net/images/platform/logo_tx.png" group-title="5-Radio#宗教",良友电台同行频道
-https://c23.radioboss.fm/stream/194
-#EXTINF:-1 tvg-id="良友电台同行频道" tvg-logo="https://729ly.net/images/platform/logo_tx.png" group-title="5-Radio#宗教",良友电台同行频道
-https://ly729.out.airtime.pro/ly729_a
 #EXTINF:-1 group-title="6-Radio#中国",CCN塞浦路斯中文电台
 https://cdn.istoikona.com/ccnradio/ccnradio/icecast.audio
 #EXTINF:-1 group-title="6-Radio#中国",CNR 中华之声
