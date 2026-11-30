@@ -885,6 +885,12 @@ http://epg.112114.xyz/douyu/9817716
 http://r.jdshipin.com/5DWJk
 #EXTINF:-1 group-title="景观",斗鱼云旅行1
 http://epg.112114.xyz/douyu/9257160
+#EXTINF:-1 group-title="臺港娛樂",信大
+https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV07.m3u8
+#EXTINF:-1 group-title="臺港娛樂",天才冲冲冲
+https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV26.m3u8
+#EXTINF:-1 group-title="Music",Retro
+http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 #EXTINF:-1 tvg-id="A1中文电台" tvg-logo="https://admin.a1chineseradio.ca/wp-content/uploads/2018/04/a1_logo.jpg" group-title="0-Radio#华语",A1中文电台
 http://s2.voscast.com:9530/;
 #EXTINF:-1 tvg-id="CityFM|城市广播" group-title="0-Radio#华语",CityFM|城市广播
@@ -2525,9 +2531,3 @@ http://ls.qingting.fm/live/4973.m3u8
 http://live.xmcdn.com/live/384/64.m3u8
 #EXTINF:-1 group-title="6-Radio#中国",龙广青苹果之声 FM104.6
 http://ls.qingting.fm/live/4976.m3u8
-#EXTINF:-1 group-title="Music",Retro
-http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
-#EXTINF:-1 group-title="臺港娛樂",信大
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV07.m3u8
-#EXTINF:-1 group-title="臺港娛樂",天才冲冲冲
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV26.m3u8
