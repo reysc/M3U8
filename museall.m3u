@@ -7,70 +7,8 @@ https://epg.pw/stream/b44e4515b1326987d183c6ec4f8ef4247fb4d5cfd621442f6714c0bf46
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 #EXTINF:-1 group-title="CCTV",CGTN
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
-#EXTINF:-1 group-title="地方",天津 My FM 100.5
-http://live.xmcdn.com/live/121/64.m3u8
-#EXTINF:-1 group-title="地方",天津 My FM 100.5
-http://ls.qingting.fm/live/23869.m3u8
-#EXTINF:-1 group-title="地方",河北交通广播 FM99.2
-http://ls.qingting.fm/live/1646.m3u8
-#EXTINF:-1 group-title="地方",河北农民广播 AM558
-http://ls.qingting.fm/live/1650.m3u8
-#EXTINF:-1 group-title="地方",河北故事广播 FM107.9
-http://ls.qingting.fm/live/1645.m3u8
-#EXTINF:-1 group-title="地方",河北新闻广播 FM104.3
-http://ls.qingting.fm/live/1644.m3u8
-#EXTINF:-1 group-title="地方",河北旅游广播 AM603
-http://ls.qingting.fm/live/1651.m3u8
-#EXTINF:-1 group-title="地方",河北生活广播 FM88.8
-http://ls.qingting.fm/live/4867.m3u8
-#EXTINF:-1 group-title="地方",河北私家车广播 FM90.7
-http://ls.qingting.fm/live/4868.m3u8
-#EXTINF:-1 group-title="地方",山西交通频道 FM88.0
-http://live.xmcdn.com/live/885/64.m3u8
-#EXTINF:-1 group-title="地方",山西农村广播 AM603
-http://live.xmcdn.com/live/894/64.m3u8
-#EXTINF:-1 group-title="地方",山西文艺广播 FM101.5
-http://live.xmcdn.com/live/887/64.m3u8
-#EXTINF:-1 group-title="地方",山西经济广播 FM95.8
-http://live.xmcdn.com/live/891/64.m3u8
-#EXTINF:-1 group-title="地方",辽宁交通广播 FM97.5
-http://ls.qingting.fm/live/23801.m3u8
-#EXTINF:-1 group-title="地方",辽宁交通广播 FM97.5
-http://live.xmcdn.com/live/1649/64.m3u8
-#EXTINF:-1 group-title="地方",辽宁经济广播 FM88.8
-http://ls.qingting.fm/live/23797.m3u8
-#EXTINF:-1 group-title="地方",吉林乡村之声广播 FM97.6
-http://live.xmcdn.com/live/430/64.m3u8
-#EXTINF:-1 group-title="地方",吉林交通广播 FM103.8
-http://ls.qingting.fm/live/4945.m3u8
-#EXTINF:-1 group-title="地方",吉林交通广播 FM103.8
-http://live.xmcdn.com/live/431/64.m3u8
 #EXTINF:-1 group-title="地方",吉林市新闻综合
 http://stream2.jlntv.cn/jilin1/sd/live.m3u8
-#EXTINF:-1 group-title="地方",吉林新闻综合广播 FM91.6
-http://live.xmcdn.com/live/429/64.m3u8
-#EXTINF:-1 group-title="地方",吉林新闻综合广播 FM91.6
-http://ls.qingting.fm/live/4953.m3u8
-#EXTINF:-1 group-title="地方",吉林经济广播 FM95.3
-http://ls.qingting.fm/live/3976.m3u8
-#EXTINF:-1 group-title="地方",吉林经济广播 FM95.3
-http://live.xmcdn.com/live/433/64.m3u8
-#EXTINF:-1 group-title="地方",吉林资讯广播 FM100.1
-http://live.xmcdn.com/live/432/64.m3u8
-#EXTINF:-1 group-title="地方",上海KFM981
-http://live.xmcdn.com/live/1661/64.m3u8
-#EXTINF:-1 group-title="地方",上海人民广播电台 FM93.4
-http://live.xmcdn.com/live/58/64.m3u8
-#EXTINF:-1 group-title="地方",上海人民广播电台 FM93.4
-http://ls.qingting.fm/live/270.m3u8
-#EXTINF:-1 group-title="地方",上海城市沸点 FM100.1
-http://live.xmcdn.com/live/1236/64.m3u8
-#EXTINF:-1 group-title="地方",上海戏剧曲艺 AM1197
-http://live.xmcdn.com/live/60/64.m3u8
-#EXTINF:-1 group-title="地方",上海故事广播 FM107.2
-http://live.xmcdn.com/live/61/64.m3u8
-#EXTINF:-1 group-title="地方",上海闵行电台 FM102.7
-http://live.xmcdn.com/live/1731/64.m3u8
 #EXTINF:-1 group-title="地方",江苏常州武进区新闻频道
 http://live.wjyanghu.com/live/CH1.m3u8
 #EXTINF:-1 group-title="地方",江苏常州武进区生活频道
@@ -81,12 +19,6 @@ http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
 http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
 #EXTINF:-1 group-title="地方",浙江余姚新闻综合
 http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
-#EXTINF:-1 group-title="地方",浙江城市之声 (私家车107) FM107
-http://live.xmcdn.com/live/638/64.m3u8
-#EXTINF:-1 group-title="地方",浙江女主播电台 FM104.5
-http://live.xmcdn.com/live/636/64.m3u8
-#EXTINF:-1 group-title="地方",浙江女主播电台 FM104.5
-http://ls.qingting.fm/live/4524.m3u8
 #EXTINF:-1 group-title="地方",浙江杭州萧山综合频道
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
 #EXTINF:-1 group-title="地方",浙江杭州萧山综合频道
@@ -97,232 +29,54 @@ http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
 http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 #EXTINF:-1 group-title="地方",浙江绍兴嵊州新闻综合
 http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
-#EXTINF:-1 group-title="地方",浙江绍兴新昌县休闲影视
-http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 #EXTINF:-1 group-title="地方",浙江绍兴新昌县新闻综合
 http://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8
-#EXTINF:-1 group-title="地方",浙江财富广播 FM95
-http://ls.qingting.fm/live/4519.m3u8
-#EXTINF:-1 group-title="地方",福建交通广播 FM100.7
-http://live.xmcdn.com/live/790/64.m3u8
 #EXTINF:-1 group-title="地方",福建晋江侨乡频道
 http://stream.jinjiang.tv/1/sd/live.m3u8
-#EXTINF:-1 group-title="地方",山东体育广播 FM102.1
-http://live.xmcdn.com/live/805/64.m3u8
-#EXTINF:-1 group-title="地方",山东新闻广播 FM95
-http://ls.qingting.fm/live/60180.m3u8
-#EXTINF:-1 group-title="地方",山东新闻广播 FM95
-http://live.xmcdn.com/live/1440/64.m3u8
-#EXTINF:-1 group-title="地方",河南戏曲娱乐广播
-http://stream.hndt.com/live/yule/chunklist_w1631891218.m3u8
-#EXTINF:-1 group-title="地方",河南戏曲娱乐广播
-http://stream.hndt.com/live/yule/playlist.m3u8
 #EXTINF:-1 group-title="地方",河南梨园
 http://live.dxhmt.cn:9080/19903718786/3159ec673c114135816d45dd52ad7396.m3u8
 #EXTINF:-1 group-title="地方",湖南湘潭综合台
 http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8
-#EXTINF:-1 group-title="地方",广东南方生活广播 FM93.6
-http://ls.qingting.fm/live/468.m3u8
-#EXTINF:-1 group-title="地方",广东南方生活广播 FM93.6
-http://live.xmcdn.com/live/249/64.m3u8
-#EXTINF:-1 group-title="地方",广东城市之声SunFM爱车 FM103.6
-http://ls.qingting.fm/live/469.m3u8
-#EXTINF:-1 group-title="地方",广东文体广播
-http://satellitepull.cnr.cn/live/wxgdwtgb/playlist.m3u8
-#EXTINF:-1 group-title="地方",广东文体广播 FM107.7
-http://ls.qingting.fm/live/471.m3u8
-#EXTINF:-1 group-title="地方",广东新闻频道 FM91.4
-http://ls.qingting.fm/live/1254.m3u8
-#EXTINF:-1 group-title="地方",广东羊城交通广播 FM105.2
-http://ls.qingting.fm/live/1262.m3u8
-#EXTINF:-1 group-title="地方",广东羊城交通广播 FM105.2
-http://live.xmcdn.com/live/248/64.m3u8
-#EXTINF:-1 group-title="地方",广东股市广播 FM95.3
-http://ls.qingting.fm/live/4847.m3u8
-#EXTINF:-1 group-title="地方",广西交通台 FM100.3
-http://live.xmcdn.com/live/304/64.m3u8
-#EXTINF:-1 group-title="地方",广西交通台 FM100.3
-http://ls.qingting.fm/live/1758.m3u8
-#EXTINF:-1 group-title="地方",广西北部湾之声(广西对外广播) FM96.4
-http://ls.qingting.fm/live/1757.m3u8
-#EXTINF:-1 group-title="地方",广西北部湾之声(广西对外广播) FM96.4
-http://live.xmcdn.com/live/303/64.m3u8
-#EXTINF:-1 group-title="地方",广西女主播电台 FM97.0
-http://live.xmcdn.com/live/300/64.m3u8
-#EXTINF:-1 group-title="地方",广西女主播电台 FM97.0
-http://ls.qingting.fm/live/1754.m3u8
-#EXTINF:-1 group-title="地方",广西新闻910 FM91.0
-http://live.xmcdn.com/live/299/64.m3u8
-#EXTINF:-1 group-title="地方",广西新闻910 FM91.0
-http://ls.qingting.fm/live/1753.m3u8
-#EXTINF:-1 group-title="地方",广西私家车930 FM93.0
-http://ls.qingting.fm/live/1756.m3u8
-#EXTINF:-1 group-title="地方",广西私家车930 FM93.0
-http://live.xmcdn.com/live/302/64.m3u8
 #EXTINF:-1 group-title="地方",重庆江津区新闻综合
 http://222.179.155.21:1935/ch1.m3u8
 #EXTINF:-1 group-title="地方",四川广安公共频道
 http://live1.gatv.com.cn:85/live/GGPD.m3u8
 #EXTINF:-1 group-title="地方",四川广安新闻综合
 http://live1.gatv.com.cn:85/live/XWZH.m3u8
-#EXTINF:-1 group-title="地方",贵州新闻综合广播 FM94.6
-http://ls.qingting.fm/live/23933.m3u8
-#EXTINF:-1 group-title="地方",贵州电台交通广播 FM95.2
-http://ls.qingting.fm/live/23927.m3u8
-#EXTINF:-1 group-title="地方",贵州电台经济广播 FM98.9
-http://ls.qingting.fm/live/23935.m3u8
-#EXTINF:-1 group-title="地方",云南交通广播 FM91.8
-http://ls.qingting.fm/live/1928.m3u8
-#EXTINF:-1 group-title="地方",云南交通广播 FM91.8
-http://live.xmcdn.com/live/903/64.m3u8
-#EXTINF:-1 group-title="地方",云南民族广播 SW7210
-http://ls.qingting.fm/live/1933.m3u8
-#EXTINF:-1 group-title="地方",云南经济广播 私家车 FM88.7
-http://ls.qingting.fm/live/1927.m3u8
-#EXTINF:-1 group-title="地方",陕西交通广播 FM91.6
-http://ls.qingting.fm/live/1601.m3u8
-#EXTINF:-1 group-title="地方",陕西农村广播 AM900
-http://ls.qingting.fm/live/1602.m3u8
-#EXTINF:-1 group-title="地方",甘肃青春调频 FM104.8
-http://live.xmcdn.com/live/290/64.m3u8
-#EXTINF:-1 group-title="地方",新疆新闻广播 FM96.1
-http://ls.qingting.fm/live/1902.m3u8
-#EXTINF:-1 group-title="地方",新疆私家车广播 FM92.9
-http://ls.qingting.fm/live/1909.m3u8
-#EXTINF:-1 group-title="地方",新疆维吾尔语交通文艺广播
-http://ls.qingting.fm/live/78923.m3u8
-#EXTINF:-1 group-title="地方",新疆蒙古语广播
-http://ls.qingting.fm/live/1903.m3u8
-#EXTINF:-1 group-title="地方",净空老法师讲经直播台(台湾线路)
-https://tw1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
-#EXTINF:-1 group-title="地方",台湾九八新闻台
-http://n08.rcs.revma.com/55tyxsy4qtzuv?rj-ttl=5&rj-tok=AAABexIiGVkA-wjPtoygVgeNGQ
-#EXTINF:-1 group-title="地方",悟道法师讲经(台湾线路)
-https://tw1.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
-#EXTINF:-1 group-title="地方",网络念佛堂(台湾线路)
-https://tw1.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
-#EXTINF:-1 group-title="地方",CNR 哈语广播
-http://live.xmcdn.com/live/1396/64.m3u8
-#EXTINF:-1 group-title="地方",CRI 中文环球广播
-http://sk.cri.cn/hyhq.m3u8
-#EXTINF:-1 group-title="地方",CRI南海之声
-http://satellitepull.cnr.cn/live/wxnhzs/playlist.m3u8
-#EXTINF:-1 group-title="地方",CRI环球资讯广播
-http://sk.cri.cn/905.m3u8
-#EXTINF:-1 group-title="地方",RFI法国国际广播电台
-http://rfichinois96k.ice.infomaniak.ch/rfichinois-96k.mp3
-#EXTINF:-1 group-title="地方",RFI法国国际广播电台
-http://live02.rfi.fr/rfienchinois-64.mp3
-#EXTINF:-1 group-title="地方",RTI中央廣播電臺
-https://streamak0138.akamaized.net/live0138lh-mbm9/_definst_/rti3/chunklist.m3u8
 #EXTINF:-1 group-title="地方",「广播」经典FM
 http://stream3.hndt.com/now/C5NvUpwy/playlist.m3u8
-#EXTINF:-1 group-title="地方",「电影」大卫贝肯倒霉特工熊
-https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/87f87ba569c147e3805f80e4844d2de9/1200.m3u8
-#EXTINF:-1 group-title="地方",「电影」昆塔反转星球
-https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/3ccdecc7d6e341c1920ad4eac5d82f38/1200.m3u8
-#EXTINF:-1 group-title="地方",「电影」棉花糖和云朵妈妈
-https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/d8ad434c6b08421a927557a4d98da65c/1200.m3u8
-#EXTINF:-1 group-title="地方",「电影」熊出没变形记
-https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/1733da751de64e6e910abda889d87a26/1200.m3u8
-#EXTINF:-1 group-title="地方",「电影」猪猪侠英雄猪少年
-https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/0f03b08bc7b042358144617000fd2931/1200.m3u8
-#EXTINF:-1 group-title="地方",【虎牙】电影解说
-http://tx.hls.huya.com/huyalive/94525224-2583571962-11096357083652554752-3503038830-10057-A-0-1.m3u8
-#EXTINF:-1 group-title="地方",万州交通广播
-http://live.xmcdn.com/live/1679/64.m3u8
-#EXTINF:-1 group-title="地方",万州综合广播
-http://live.xmcdn.com/live/1678/64.m3u8
-#EXTINF:-1 group-title="地方",万盛旅游交通广播 FM92.2
-http://ls.qingting.fm/live/5359760.m3u8
-#EXTINF:-1 group-title="地方",上虞文化影院
-http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 #EXTINF:-1 group-title="地方",上虞新商都
 http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
 #EXTINF:-1 group-title="地方",上虞新闻综合
 http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
-#EXTINF:-1 group-title="地方",世新综合
-http://61.58.60.230:9319/live/49.m3u8
 #EXTINF:-1 group-title="地方",丘北电视台
 http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel14/playlist.m3u8
 #EXTINF:-1 group-title="地方",东丰综合
 http://stream5.jlntv.cn/df/sd/live.m3u8
 #EXTINF:-1 group-title="地方",东方购物HD
 http://ocj2.kksmg.com/ocj2/ocj2.m3u8
-#EXTINF:-1 group-title="地方",中国之声
-http://ngcdn001.cnr.cn/live/zgzs/index.m3u8
 #EXTINF:-1 group-title="地方",临平新闻频道
 http://l.cztvcloud.com/channels/lantian/SXyuhang2/720p.m3u8
-#EXTINF:-1 group-title="地方",乌克兰100% News
-http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
-#EXTINF:-1 group-title="地方",乌克兰100%News
-http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
 #EXTINF:-1 group-title="地方",乐至综合
 http://175.155.106.72:89/live1/live1.m3u8
 #EXTINF:-1 group-title="地方",九台综合
 http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8
-#EXTINF:-1 group-title="地方",九江柴桑之声910
-http://ls.qingting.fm/live/2785094.m3u8
 #EXTINF:-1 group-title="地方",云和新闻综合
 http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
 #EXTINF:-1 group-title="地方",云霄综合
 http://live.zzyxxw.com:85/live/xwzh.m3u8
-#EXTINF:-1 group-title="地方",五星体育 FM94.0
-http://live.xmcdn.com/live/57/64.m3u8
 #EXTINF:-1 group-title="地方",亚洲新闻
 http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
 #EXTINF:-1 group-title="地方",亳州农村
 http://zbbf2.ahbztv.com/live/418.m3u8
 #EXTINF:-1 group-title="地方",亳州新闻
 http://zbbf2.ahbztv.com/live/416.m3u8
-#EXTINF:-1 group-title="地方",伊拉克 Al Sharqiya
-http://ns8.indexforce.com:1935/home/mystream/playlist.m3u8
-#EXTINF:-1 group-title="地方",伊拉克Alsharqiya News
-http://ns8.indexforce.com:1935/alsharqiyalive/mystream/chunklist_w426198404.m3u8
-#EXTINF:-1 group-title="地方",伊拉克Alsharqiya News
-http://ns8.indexforce.com:1935/alsharqiyalive/mystream/playlist.m3u8
-#EXTINF:-1 group-title="地方",伊朗PBC Tapesh TV
-http://iptv.tapesh.tv/tapesh/playlist.m3u8
 #EXTINF:-1 group-title="地方",余姚姚江文化
 http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
 #EXTINF:-1 group-title="地方",余杭未来E频道
 http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
 #EXTINF:-1 group-title="地方",余杭综合频道
 http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8
-#EXTINF:-1 group-title="地方",佛陀
-http://js1.amtb.cn/liveedge/_definst_/livetv/chunklist.m3u8
-#EXTINF:-1 group-title="地方",佛陀
-https://js1.amtb.cn/liveedge/_definst_/livetv/playlist.m3u8
-#EXTINF:-1 group-title="地方",俄罗斯Actpaxahb 24
-http://streaming.astrakhan.ru/astrakhan24/tracks-v3a1/mono.m3u8
-#EXTINF:-1 group-title="地方",俄罗斯Astrakhan 24 (Opt-2)
-http://streaming.astrakhan.ru/astrakhan24/index.m3u8
-#EXTINF:-1 group-title="地方",俄罗斯HTM HD
-http://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
-#EXTINF:-1 group-title="地方",俄罗斯IGITV蓝光
-http://hls-igi.cdnvideo.ru/igi/igi_hq/playlist.m3u8
-#EXTINF:-1 group-title="地方",俄罗斯Mir
-http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/chunklist.m3u8
-#EXTINF:-1 group-title="地方",俄罗斯Mir
-http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
-#EXTINF:-1 group-title="地方",俄罗斯Mir 24 (Opt-1)
-http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
-#EXTINF:-1 group-title="地方",俄罗斯RBC (Opt-2)
-http://online.video.rbc.ru/online/rbctv_480p/index.m3u8
-#EXTINF:-1 group-title="地方",俄罗斯RBC (Opt-3)
-http://online.video.rbc.ru/online/rbctv_576p/index.m3u8
-#EXTINF:-1 group-title="地方",保定交通广播 FM104.8
-http://ls.qingting.fm/live/28140.m3u8
-#EXTINF:-1 group-title="地方",保定交通广播 FM104.8
-http://live.xmcdn.com/live/517/64.m3u8
-#EXTINF:-1 group-title="地方",保定新闻广播 FM93.7
-http://live.xmcdn.com/live/516/64.m3u8
-#EXTINF:-1 group-title="地方",保定新闻广播 FM93.7
-http://ls.qingting.fm/live/3701149.m3u8
-#EXTINF:-1 group-title="地方",保定私家车广播 经济广播 FM99.7
-http://live.xmcdn.com/live/518/64.m3u8
-#EXTINF:-1 group-title="地方",兰州新闻综合广播 FM97.3
-http://live.xmcdn.com/live/294/64.m3u8
 #EXTINF:-1 group-title="地方",兰溪新闻综合
 http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8
 #EXTINF:-1 group-title="地方",兵团八师石河子新闻综合
@@ -333,64 +87,14 @@ http://test5.btzx.com.cn/live/13TV.stream/playlist.m3u8
 http://test5.btzx.com.cn/live/14TV.stream/playlist.m3u8
 #EXTINF:-1 group-title="地方",兵团四师可克达拉综合
 http://test5.btzx.com.cn/live/kkdl.stream/playlist.m3u8
-#EXTINF:-1 group-title="地方",养猫吧
-http://epg.112114.xyz/douyu/648814
 #EXTINF:-1 group-title="地方",农安新闻综合
 http://stream2.jlntv.cn/naxw/sd/live.m3u8
-#EXTINF:-1 group-title="地方",净空老法师讲经直播台(大陆线路)
-https://tw3.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
-#EXTINF:-1 group-title="地方",净空老法师讲经直播台(新马线路)
-https://sg1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
-#EXTINF:-1 group-title="地方",加拿大A1中文电台粤语
-http://s2.voscast.com:9530/;
-#EXTINF:-1 group-title="地方",加拿大The Shopping Channel
-http://tscstreaming-lh.akamaihd.net/i/TSCLiveStreaming_1@91031/master.m3u8
-#EXTINF:-1 group-title="地方",包头交通广播 FM89.2
-http://live.xmcdn.com/live/1111/64.m3u8
-#EXTINF:-1 group-title="地方",包头文艺广播 FM98.1
-http://live.xmcdn.com/live/1085/64.m3u8
-#EXTINF:-1 group-title="地方",包头新闻综合广播 FM94.9
-http://live.xmcdn.com/live/1104/64.m3u8
-#EXTINF:-1 group-title="地方",包头蒙语广播 FM105.9
-http://live.xmcdn.com/live/1094/64.m3u8
-#EXTINF:-1 group-title="地方",北海新闻广播 FM93.5
-http://ls.qingting.fm/live/85653.m3u8
-#EXTINF:-1 group-title="地方",半岛新闻频道Al Jazeera(阿拉伯,1080P)
-https://live-hls-web-aja.getaj.net/AJA/01.m3u8
-#EXTINF:-1 group-title="地方",半岛新闻频道Al Jazeera(阿拉伯,720P)
-https://live-hls-web-aja.getaj.net/AJA/02.m3u8
-#EXTINF:-1 group-title="地方",半岛新闻频道Al Jazeera(阿拉伯,Auto)
-https://live-hls-web-aja.getaj.net/AJA/index.m3u8
-#EXTINF:-1 group-title="地方",南宁成功895 FM89.5
-http://live.xmcdn.com/live/1321/64.m3u8?aac
-#EXTINF:-1 group-title="地方",南宁新闻综合广播 FM101.4
-http://live.xmcdn.com/live/305/64.m3u8?aac
-#EXTINF:-1 group-title="地方",南宁新闻综合广播 FM101.4
-http://ls.qingting.fm/live/61208.m3u8?aac
-#EXTINF:-1 group-title="地方",南宁经典1049 FM104.9
-http://live.xmcdn.com/live/1316/64.m3u8?aac
-#EXTINF:-1 group-title="地方",南通交通广播 FM92.9
-http://ls.qingting.fm/live/2216385.m3u8
-#EXTINF:-1 group-title="地方",南通交通广播 FM92.9
-http://live.xmcdn.com/live/741/64.m3u8
-#EXTINF:-1 group-title="地方",南通新闻广播 FM97.0
-http://ls.qingting.fm/live/1611381.m3u8
-#EXTINF:-1 group-title="地方",南通新闻广播 FM97.0
-http://live.xmcdn.com/live/739/64.m3u8
-#EXTINF:-1 group-title="地方",南通私家车广播 FM106.1
-http://ls.qingting.fm/live/1738915.m3u8
-#EXTINF:-1 group-title="地方",印尼ANTV
-http://antvlive.ab5c6921.cdnviet.com/antv/playlist.m3u8
-#EXTINF:-1 group-title="地方",印尼ANTV
-http://antvlive.ab5c6921.cdnviet.com/antv/chunklist.m3u8
 #EXTINF:-1 group-title="地方",双辽综合
 http://stream5.jlntv.cn/sl/sd/live.m3u8
 #EXTINF:-1 group-title="地方",双阳综合
 http://stream11.jlntv.cn/shuangyang/sd/live.m3u8
 #EXTINF:-1 group-title="地方",句容党建频道
 http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8
-#EXTINF:-1 group-title="地方",句容影院频道
-http://jrlive.jrntv.com/live/_definst_/yingshis/playlist.m3u8
 #EXTINF:-1 group-title="地方",句容新闻综合
 http://jrlive.jrntv.com/live/_definst_/jrxwzhs/playlist.m3u8
 #EXTINF:-1 group-title="地方",句容生活频道
@@ -399,50 +103,20 @@ http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8
 http://test5.btzx.com.cn:80/live/kkdl.stream/playlist.m3u8
 #EXTINF:-1 group-title="地方",吉木萨尔综合
 http://218.31.201.189:9000/api/material/local/mnt/shiping1/prog_index.m3u8
-#EXTINF:-1 group-title="地方",呼和浩特交通广播 FM107.4
-http://ls.qingting.fm/live/2218715.m3u8
-#EXTINF:-1 group-title="地方",呼和浩特新闻综合广播 FM92.9
-http://ls.qingting.fm/live/2218711.m3u8
 #EXTINF:-1 group-title="地方",哈尔滨娱乐
 http://stream.hrbtv.net/ylpd/sd/live.m3u8
-#EXTINF:-1 group-title="地方",哈尔滨影
-http://stream.hrbtv.net/yspd/sd/live.m3u8
 #EXTINF:-1 group-title="地方",哈尔滨新闻综合
 http://stream.hrbtv.net/xwzh/sd/live.m3u8
 #EXTINF:-1 group-title="地方",哈尔滨生活
 http://stream.hrbtv.net/shpd/sd/live.m3u8
-#EXTINF:-1 group-title="地方",唯心+電視
-http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
-#EXTINF:-1 group-title="地方",唯心电视台
-http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
-#EXTINF:-1 group-title="地方",唯心頻道
-http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
-#EXTINF:-1 group-title="地方",嘉义SHOW
-http://61.58.60.230:9319/live/100.m3u8
 #EXTINF:-1 group-title="地方",固镇新闻
 http://www.guzhenm.com:7001/hls/hd-live.m3u8
 #EXTINF:-1 group-title="地方",国际财经台
 http://uc6.i-cable.com/live_freedirect/opentvhd002_h.live/playlist.m3u8
-#EXTINF:-1 group-title="地方",天主教电视网CatholicTV
-https://catholictvhd-lh.akamaized.net/hls/live/2043390/CTVLiveHD/master.m3u8
-#EXTINF:-1 group-title="地方",太原交通广播 FM107
-http://live.xmcdn.com/live/883/64.m3u8
-#EXTINF:-1 group-title="地方",太原交通广播 FM107
-http://ls.qingting.fm/live/4900.m3u8
-#EXTINF:-1 group-title="地方",太原新闻广播 FM91.2
-http://ls.qingting.fm/live/23873.m3u8
-#EXTINF:-1 group-title="地方",太原私家车Radio FM104.4
-http://ls.qingting.fm/live/4018.m3u8
 #EXTINF:-1 group-title="地方",夹江新闻综合
 http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8
 #EXTINF:-1 group-title="地方",奎屯汉语综合
 http://218.84.12.186:8001/hls/main/playlist.m3u8
-#EXTINF:-1 group-title="地方",好消息1
-http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-1.m3u8
-#EXTINF:-1 group-title="地方",好消息2
-http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-1.m3u8
-#EXTINF:-1 group-title="地方",好消息综合台
-https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveevent/live-ch1-2.m3u8
 #EXTINF:-1 group-title="地方",孝廉电视台
 http://cdn257.ccdntech.com/live-http/_definst_/vod257_Live/live/chunklist.m3u8
 #EXTINF:-1 group-title="地方",孝廉电视台
@@ -451,40 +125,18 @@ http://cdn257.ccdntech.com/live-http/_definst_/vod257_Live/live/playlist.m3u8
 http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
 #EXTINF:-1 group-title="地方",宁波-象山综合
 http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
-#EXTINF:-1 group-title="地方",宁波老少广播 FM90.4
-http://live.xmcdn.com/live/665/64.m3u8
-#EXTINF:-1 group-title="地方",宋小宝
-http://epg.112114.xyz/douyu/9817729
 #EXTINF:-1 group-title="地方",定襄综合
 http://lbyzztfe.live.sxmty.com/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8
 #EXTINF:-1 group-title="地方",富裕综合
 http://221.209.44.174:1980/hls/1001.m3u8
-#EXTINF:-1 group-title="地方",岳阳交通广播 FM106.1
-http://ls.qingting.fm/live/88931.m3u8
-#EXTINF:-1 group-title="地方",岳阳新闻综合广播
-http://ls.qingting.fm/live/88933.m3u8
-#EXTINF:-1 group-title="地方",峨嵋电影
-http://vl15191373.imwork.net:8880/udp/239.93.0.252:5140
-#EXTINF:-1 group-title="地方",峨眉电影
-http://r.jdshipin.com/XIjta
 #EXTINF:-1 group-title="地方",嵊州新闻综合
 http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 #EXTINF:-1 group-title="地方",嵊泗新闻综合
 http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8
-#EXTINF:-1 group-title="地方",希望之声
-http://radio.soundofhope.org:8880/SOH_32K
-#EXTINF:-1 group-title="地方",希腊Ionian Channel
-http://stream.ioniantv.gr:8081/ionian/live/playlist.m3u8
-#EXTINF:-1 group-title="地方",常州新闻广播 AM846
-http://ls.qingting.fm/live/2798.m3u8
-#EXTINF:-1 group-title="地方",常州财富生活广播 FM105.2
-http://ls.qingting.fm/live/2794.m3u8
 #EXTINF:-1 group-title="地方",平湖新闻综合
 http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8
 #EXTINF:-1 group-title="地方",平湖民生休闲
 http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8
-#EXTINF:-1 group-title="地方",广安交通旅游广播
-http://ls.qingting.fm/live/1710917.m3u8
 #EXTINF:-1 group-title="地方",广安公共
 http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8
 #EXTINF:-1 group-title="地方",庆元综合频道
@@ -493,46 +145,10 @@ http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8
 http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8
 #EXTINF:-1 group-title="地方",开化新闻综合
 http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8
-#EXTINF:-1 group-title="地方",开心麻花
-http://epg.112114.xyz/douyu/9374862
-#EXTINF:-1 group-title="地方",德国Augsburg TV
-https://augsburgtv.iptv-playoutcenter.de/augsburgtv/augsburgtv.stream_1/playlist.m3u8
-#EXTINF:-1 group-title="地方",德国MDF1
-https://58bd5b7a98e04.streamlock.net/medienasa-live/_definst_/mp4:mdf1_high/playlist.m3u8
-#EXTINF:-1 group-title="地方",德国Niederbayern TV
-https://donautv.iptv-playoutcenter.de/donautv/donautv.stream_1/playlist.m3u8
-#EXTINF:-1 group-title="地方",德国Noa 4 Hamburg
-http://hls1.wtnet.de/noa4hh/apple/wifi6500.m3u8
-#EXTINF:-1 group-title="地方",德国Noa 4 Norderstedt
-http://hls1.wtnet.de/noa4/apple/wifi6500.m3u8
 #EXTINF:-1 group-title="地方",德惠综合
 http://stream11.jlntv.cn/dehuitv/sd/live.m3u8
 #EXTINF:-1 group-title="地方",怀仁综合
 http://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc.m3u8
-#EXTINF:-1 group-title="地方",恩平电台 FM97.7
-http://ls.qingting.fm/live/80439.m3u8
-#EXTINF:-1 group-title="地方",悟道法师讲经(大陆线路)
-https://tw3.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
-#EXTINF:-1 group-title="地方",悟道法师讲经(新马线路)
-https://sg1.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
-#EXTINF:-1 group-title="地方",惠州新闻综合广播 FM100
-http://ls.qingting.fm/live/5016.m3u8
-#EXTINF:-1 group-title="地方",意大利Canale 7
-http://wms.shared.streamshow.it:1935/canale7/canale7/live.m3u8
-#EXTINF:-1 group-title="地方",意大利SuperTV
-http://wms.shared.streamshow.it:1935/supertv/supertv/live.m3u8
-#EXTINF:-1 group-title="地方",意大利V2
-http://de1se01.v2beat.live/playlist.m3u8
-#EXTINF:-1 group-title="地方",意大利教育电视频道UniNettuno University TV
-http://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8
-#EXTINF:-1 group-title="地方",扬州交通广播
-http://ls.qingting.fm/live/2804.m3u8
-#EXTINF:-1 group-title="地方",扬州江都广播
-http://ls.qingting.fm/live/4312411.m3u8
-#EXTINF:-1 group-title="地方",拉萨人民广播电台 FM91.4
-http://ls.qingting.fm/live/3244137.m3u8
-#EXTINF:-1 group-title="地方",捷克Retro (Opt-1)
-http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 #EXTINF:-1 group-title="地方",敦化一套
 http://stream8.jlntv.cn/dhtv/playlist.m3u8
 #EXTINF:-1 group-title="地方",文山州公共
@@ -543,84 +159,18 @@ http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/play
 http://l.cztvcloud.com/channels/lantian/SXwencheng2/720p.m3u8
 #EXTINF:-1 group-title="地方",文成综合频道
 http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8
-#EXTINF:-1 group-title="地方",斗鱼云旅行1
-http://epg.112114.xyz/douyu/9257160
-#EXTINF:-1 group-title="地方",斗鱼电影1
-http://epg.112114.xyz/douyu/3637778
-#EXTINF:-1 group-title="地方",斗鱼电影11
-http://epg.112114.xyz/douyu/20415
-#EXTINF:-1 group-title="地方",斗鱼电影13
-http://epg.112114.xyz/douyu/747764
-#EXTINF:-1 group-title="地方",斗鱼电影14
-http://epg.112114.xyz/douyu/85894
-#EXTINF:-1 group-title="地方",斗鱼电影15
-http://epg.112114.xyz/douyu/122402
-#EXTINF:-1 group-title="地方",斗鱼电影5
-http://epg.112114.xyz/douyu/1226741
-#EXTINF:-1 group-title="地方",斯洛伐克TV 8
-http://109.74.145.11:1935/tv8/mp4:tv8.stream_360p/chunklist_w974670813.m3u8
-#EXTINF:-1 group-title="地方",新乡交通广播 FM99.1
-http://ls.qingting.fm/live/1229.m3u8
-#EXTINF:-1 group-title="地方",新唐人亚太台
-https://live.ntdtv.com/aplive200/playlist.m3u8
-#EXTINF:-1 group-title="地方",新唐人加东台
-https://live.ntdtv.com/mllive860/playlist.m3u8
-#EXTINF:-1 group-title="地方",新唐人加西台
-https://live.ntdtv.com/cwlive220/playlist.m3u8
-#EXTINF:-1 group-title="地方",新唐人美东台
-https://ntd02.akamaized.net/HD-NY/index.m3u8
-#EXTINF:-1 group-title="地方",新唐人美西台
-https://live.ntdtv.com/uwlive990/playlist.m3u8
-#EXTINF:-1 group-title="地方",新昌影视
-http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 #EXTINF:-1 group-title="地方",新沂新闻频道
 http://live.xysrmt.cn/xwzh/sd/live.m3u8
 #EXTINF:-1 group-title="地方",新沂生活频道
 http://live.xysrmt.cn/shpd/sd/live.m3u8
 #EXTINF:-1 group-title="地方",新野综合
 http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8
-#EXTINF:-1 group-title="地方",日本购物1
-http://stream1.shopch.jp/HLS/out1/prog_index.m3u8
-#EXTINF:-1 group-title="地方",日本购物2
-http://stream1.shopch.jp/HLS/out2/prog_index.m3u8
-#EXTINF:-1 group-title="地方",日本购物3
-http://stream1.shopch.jp/HLS/out3/prog_index.m3u8
-#EXTINF:-1 group-title="地方",日本购物4
-http://stream1.shopch.jp/HLS/out4/prog_index.m3u8
-#EXTINF:-1 group-title="地方",昆明汽车广播 FM95.4
-http://ls.qingting.fm/live/1936.m3u8
-#EXTINF:-1 group-title="地方",昆明汽车广播 FM95.4
-http://live.xmcdn.com/live/906/64.m3u8
-#EXTINF:-1 group-title="地方",昆明资讯频率
-http://live.xmcdn.com/live/908/64.m3u8
-#EXTINF:-1 group-title="地方",昆明资讯频率
-http://ls.qingting.fm/live/1937.m3u8
-#EXTINF:-1 group-title="地方",昆明都市调频 FM102.8
-http://live.xmcdn.com/live/907/64.m3u8
-#EXTINF:-1 group-title="地方",昆明阳光广播
-http://live.xmcdn.com/live/910/64.m3u8
-#EXTINF:-1 group-title="地方",昆明阳光广播
-http://ls.qingting.fm/live/1934.m3u8
 #EXTINF:-1 group-title="地方",昌黎综合频道
 https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="地方",晋江电视FHD
 http://stream.jinjiang.tv/1/sd/live.m3u8
 #EXTINF:-1 group-title="地方",普陀新闻综合
 http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
-#EXTINF:-1 group-title="地方",有线新闻台
-http://cm61-10-2-143.hkcable.com.hk/live_freedirect/freehd209_h.live/playlist.m3u8
-#EXTINF:-1 group-title="地方",有线新闻台
-http://61.10.2.140:80/live_freedirect/freehd209_h.live/chunklist_w135209556.m3u8
-#EXTINF:-1 group-title="地方",有线新闻台
-https://uc6.i-cable.com/live_freedirect/freehd209_h.live/playlist.m3u8
-#EXTINF:-1 group-title="地方",有线财经资讯台
-https://uc6.i-cable.com/live_freedirect/freehd208_h.live/playlist.m3u8
-#EXTINF:-1 group-title="地方",朝阳交通娱乐广播 AM648
-http://live.xmcdn.com/live/354/64.m3u8
-#EXTINF:-1 group-title="地方",朝阳经济广播 FM106.5
-http://live.xmcdn.com/live/355/64.m3u8
-#EXTINF:-1 group-title="地方",杭州新闻广播 FM89
-http://live.xmcdn.com/live/646/64.m3u8
 #EXTINF:-1 group-title="地方",松潘新闻综合
 http://live.spccmc.com:90/live/spxwzh.m3u8
 #EXTINF:-1 group-title="地方",松阳综合频道
@@ -629,8 +179,6 @@ http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8
 http://stream5.jlntv.cn/lh/sd/live.m3u8
 #EXTINF:-1 group-title="地方",桦甸综合
 http://stream10.jlntv.cn/huadian/sd/live.m3u8
-#EXTINF:-1 group-title="地方",梅州新闻广播 FM94.8
-http://ls.qingting.fm/live/24173.m3u8
 #EXTINF:-1 group-title="地方",梅河口综合
 http://stream4.jlntv.cn/mhk/sd/live.m3u8
 #EXTINF:-1 group-title="地方",武义新闻综合
@@ -651,104 +199,30 @@ http://stream5.jlntv.cn/wq/sd/live.m3u8
 http://live.iwcmt.cn:90/live/zhxw.m3u8
 #EXTINF:-1 group-title="地方",汾西综合
 https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8
-#EXTINF:-1 group-title="地方",沈阳新闻广播 FM104.5
-http://ls.qingting.fm/live/23891.m3u8
-#EXTINF:-1 group-title="地方",沈阳新闻广播 FM104.5
-http://live.xmcdn.com/live/328/64.m3u8
-#EXTINF:-1 group-title="地方",沈阳生活广播 FM103.4
-http://live.xmcdn.com/live/331/64.m3u8
 #EXTINF:-1 group-title="地方",沐川综合
 http://tvfile.mcrm.org.cn/nmip-media/channellive/channel103064/playlist.m3u8
-#EXTINF:-1 group-title="地方",法国notélé
-https://streaming01.divercom.be/notele_live/_definst_/direct.stream/chunklist.m3u8
-#EXTINF:-1 group-title="地方",波兰TV Kujawy (Opt-1)
-http://stream.tvkujawy.pl:8080/live/broadcast.m3u8
-#EXTINF:-1 group-title="地方",波兰TV Torun
-http://217.173.176.107:1935/live/ngrp:tvk.stream_all/master.m3u8
 #EXTINF:-1 group-title="地方",泸县新闻综合
 http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8
 #EXTINF:-1 group-title="地方",洞头综合频道
 http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8
 #EXTINF:-1 group-title="地方",津南一套
 http://play.jinnantv.top/live/JNTV1.m3u8
-#EXTINF:-1 group-title="地方",济南交通广播 FM103.1
-http://ls.qingting.fm/live/1669.m3u8
-#EXTINF:-1 group-title="地方",济南故事广播 FM104.3
-http://ls.qingting.fm/live/1672.m3u8
-#EXTINF:-1 group-title="地方",济南新闻广播 FM106.6
-http://live.xmcdn.com/live/795/64.m3u8
-#EXTINF:-1 group-title="地方",济南新闻广播 FM106.6
-http://ls.qingting.fm/live/1667.m3u8
-#EXTINF:-1 group-title="地方",济南私家车广播 FM93.6
-http://ls.qingting.fm/live/1670.m3u8
-#EXTINF:-1 group-title="地方",济南经济广播 FM90.9
-http://ls.qingting.fm/live/1668.m3u8
-#EXTINF:-1 group-title="地方",海口新闻综合广播
-http://ls.qingting.fm/live/2938451.m3u8
-#EXTINF:-1 group-title="地方",深圳缤纷 FM104.3
-http://live.xmcdn.com/live/267/64.m3u8
 #EXTINF:-1 group-title="地方",清风平顶山
 http://live.dxhmt.cn:9080/13619822555/ff0d20a1d7c840a3850bfdab119943ac.m3u8
-#EXTINF:-1 group-title="地方",温州交通广播 FM103.9
-http://ls.qingting.fm/live/23863.m3u8
-#EXTINF:-1 group-title="地方",温州交通广播 FM103.9
-http://live.xmcdn.com/live/641/64.m3u8
-#EXTINF:-1 group-title="地方",温州新闻广播 FM94.9
-http://ls.qingting.fm/live/23861.m3u8
-#EXTINF:-1 group-title="地方",温州新闻广播 FM94.9
-http://live.xmcdn.com/live/655/64.m3u8
-#EXTINF:-1 group-title="地方",温州经济生活广播 FM88.8
-http://ls.qingting.fm/live/23867.m3u8
-#EXTINF:-1 group-title="地方",温州经济生活广播 FM88.8
-http://live.xmcdn.com/live/659/64.m3u8
-#EXTINF:-1 group-title="地方",温州绿色之声 FM93.8
-http://live.xmcdn.com/live/663/64.m3u8
-#EXTINF:-1 group-title="地方",温州绿色之声 FM93.8
-http://ls.qingting.fm/live/1158.m3u8
-#EXTINF:-1 group-title="地方",港台电视31
-https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 group-title="地方",湘潭新闻综合
 http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8
-#EXTINF:-1 group-title="地方",潍坊新闻广播 FM100.2
-http://ls.qingting.fm/live/60358.m3u8
-#EXTINF:-1 group-title="地方",潍坊新闻广播 FM100.2
-http://live.xmcdn.com/live/849/64.m3u8
-#EXTINF:-1 group-title="地方",潍坊私家车广播 FM93.3
-http://ls.qingting.fm/live/84511.m3u8
-#EXTINF:-1 group-title="地方",潍坊私家车广播 FM93.3
-http://live.xmcdn.com/live/841/64.m3u8
 #EXTINF:-1 group-title="地方",潜山新闻综合
 http://60.171.171.101:8278/rtmp_export/video22.m3u8
 #EXTINF:-1 group-title="地方",烟台公共
 http://live.yantaitv.cn/live/e50f104a4ffe4a41b2217cbda534146f/d86092e69df94668b33390278b061700-1.m3u8
-#EXTINF:-1 group-title="地方",烟台影视频道
-http://live.yantaitv.cn/live/e9f1d9045d474c31884d13fa4ffbbd16/a4a9b3704d854756907845107cc56129-1.m3u8
 #EXTINF:-1 group-title="地方",烟台新闻综合
 http://live.yantaitv.cn/live/3e81a8879da44c5dadf3bd9c10468e1c/9b776d420ee4438199b7657c8eb88f07-1.m3u8
 #EXTINF:-1 group-title="地方",烟台经济科技
 http://live.yantaitv.cn/live/27f84144e95a4652ae9e5c211b2a6b55/405f3e33ba384aa0a16014d0becd1261-1.m3u8
-#EXTINF:-1 group-title="地方",热血时报TV
-http://ptmirror3.passiontimes.hk/hls3/stream.m3u8
 #EXTINF:-1 group-title="地方",焦作公共频道
 http://zhpull.dxhmt.cn/jiaozuo/29b65b69130c4ef1a3283cc7b913da05/playlist.m3u8
 #EXTINF:-1 group-title="地方",焦作综合频道
 http://zhpull.dxhmt.cn/jiaozuo/b75a92c9503e47cf9e89f7ff247b65f2/playlist.m3u8
-#EXTINF:-1 group-title="地方",牡丹江交通广播
-http://live.xmcdn.com/live/1559/64.m3u8
-#EXTINF:-1 group-title="地方",牡丹江新闻广播
-http://live.xmcdn.com/live/1558/64.m3u8
-#EXTINF:-1 group-title="地方",玉溪新闻广播
-http://ls.qingting.fm/live/2978811.m3u8
-#EXTINF:-1 group-title="地方",王菲-容易受伤的女人(国语)
-http://vodcdn.video.taobao.com/oss/ali-video/84722d96b62883dafdcc154afbf0bb03/video.m3u8
-#EXTINF:-1 group-title="地方",王菲-容易受伤的女人(粤语)
-http://vodcdn.video.taobao.com/oss/ali-video/ed5aed790e002b229c9a8870e900f985/video.m3u8
-#EXTINF:-1 group-title="地方",王菲-执迷不悔
-http://vodcdn.video.taobao.com/oss/ali-video/15bf7da88b44048edaabe73d6b17c00b/video.m3u8
-#EXTINF:-1 group-title="地方",王菲-爱与痛的边缘
-http://vodcdn.video.taobao.com/oss/ali-video/f5e79c70df75bdccf2714ed788764f58/video.m3u8
-#EXTINF:-1 group-title="地方",王菲-笑忘书
-http://vodcdn.video.taobao.com/oss/taobao-ugc/fb7718e75857465eb179e83c8fc45464/1491461356/video.m3u8.m3u8
 #EXTINF:-1 group-title="地方",玛纳斯综合
 http://218.84.127.245:1026/hls/main1/playlist.m3u8
 #EXTINF:-1 group-title="地方",珲春新闻综合
@@ -761,124 +235,22 @@ http://tv.drs.ganzitv.com:8100/channellive/gztv.flv
 http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
 #EXTINF:-1 group-title="地方",白山公共
 http://stream8.jlntv.cn/baishan2/playlist.m3u8
-#EXTINF:-1 group-title="地方",石家庄交通广播 FM94.6
-http://live.xmcdn.com/live/505/64.m3u8
 #EXTINF:-1 group-title="地方",砚山电视台
 http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel16/playlist.m3u8
 #EXTINF:-1 group-title="地方",磐石综合
 http://stream5.jlntv.cn/ps/sd/live.m3u8
-#EXTINF:-1 group-title="地方",秦皇岛924欢乐调频 FM92.4
-http://live.xmcdn.com/live/1129/64.m3u8
-#EXTINF:-1 group-title="地方",秦皇岛交通广播 FM100.4
-http://live.xmcdn.com/live/523/64.m3u8
-#EXTINF:-1 group-title="地方",秦皇岛私家车广播 FM103.8
-http://live.xmcdn.com/live/1122/64.m3u8
-#EXTINF:-1 group-title="地方",秦皇岛综合广播 FM89.1
-http://live.xmcdn.com/live/1114/64.m3u8
 #EXTINF:-1 group-title="地方",绍兴公共频道
 http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8
-#EXTINF:-1 group-title="地方",绍兴文化影院
-http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8
 #EXTINF:-1 group-title="地方",绍兴新闻综合
 http://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8
 #EXTINF:-1 group-title="地方",绍兴新闻综合
 http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8
-#EXTINF:-1 group-title="地方",经济之声
-http://ngcdn002.cnr.cn/live/jjzs/index.m3u8
 #EXTINF:-1 group-title="地方",缙云综合频道
 http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8
-#EXTINF:-1 group-title="地方",网络念佛堂(大陆线路)
-https://tw3.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
-#EXTINF:-1 group-title="地方",网络念佛堂(新马线路)
-https://sg1.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
-#EXTINF:-1 group-title="地方",网络念佛堂(欧美线路)
-https://de1.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
-#EXTINF:-1 group-title="地方",罗马尼亚国际广播电台
-http://stream2.srr.ro:8054/stream.mp3
-#EXTINF:-1 group-title="地方",美国30A TV
-http://30a-tv.com/my999.m3u8
-#EXTINF:-1 group-title="地方",美国30A TV Darcizzle
-http://30a-tv.com/darcizzle.m3u8
-#EXTINF:-1 group-title="地方",美国30A TV Music
-http://30a-tv.com/music.m3u8
-#EXTINF:-1 group-title="地方",美国Beach 30A TV
-http://media4.tripsmarter.com:1935/LiveTV/DTVHD/chunklist_w1161018953.m3u8
-#EXTINF:-1 group-title="地方",美国Beach 30A TV
-http://media4.tripsmarter.com:1935/LiveTV/DTVHD/playlist.m3u8
-#EXTINF:-1 group-title="地方",美国Beach TV - Panama City
-http://media4.tripsmarter.com:1935/LiveTV/BTVHD/chucklist.m3u8
-#EXTINF:-1 group-title="地方",美国Beach TV - Pawleys Island
-http://media4.tripsmarter.com:1935/LiveTV/MTVHD/playlist.m3u8
-#EXTINF:-1 group-title="地方",美国Beach TV HD
-http://media4.tripsmarter.com:1935/LiveTV/BTVHD/chunklist_w1824157812.m3u8
-#EXTINF:-1 group-title="地方",美国Beach TV Panama City
-http://media4.tripsmarter.com:1935/LiveTV/BTVHD/chunklist_w1124538585.m3u8
-#EXTINF:-1 group-title="地方",美国Beach TV Panama City
-http://media4.tripsmarter.com:1935/LiveTV/BTVHD/chunklist_w97349464.m3u8
-#EXTINF:-1 group-title="地方",美国CSBN
-https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8?iu=/8264/vaw-can/mobile_web/cbsnews_mobile
-#EXTINF:-1 group-title="地方",美国Channel 7
-http://radio.7chan.org:8000/CH7
-#EXTINF:-1 group-title="地方",美国DC Council Channel
-http://video.oct.dc.gov/out/u/15_12.m3u8
-#EXTINF:-1 group-title="地方",美国Newsmax TV
-http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
-#EXTINF:-1 group-title="地方",美国Newsmax TV
-https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
-#EXTINF:-1 group-title="地方",美国PLUTO TV Black Cinema
-https://stitcher.pluto.tv/stitch/hls/channel/561c5b0dada51f8004c4d855/master.m3u8?deviceType=web&deviceMake=Chrome&deviceModel=Chrome&sid=6e360db0-724b-11e8-be77-bf4d1417b012&deviceId=889540f0-712d-11e8-b9ec-8ba319deeadf&deviceVersion=37.0.2049.0&appVersion=2.0.0&deviceDNT=0&userId=&advertisingId=&deviceLat=38.5783&deviceLon=-90.6666&app_name=&appName=&appStoreUrl=&serverSideAds=true
-#EXTINF:-1 group-title="地方",美国PLUTO TV Classic Movies
-https://stitcher.pluto.tv/stitch/hls/channel/569546031a619b8f07ce6e25/master.m3u8?deviceType=web&deviceMake=Chrome&deviceModel=Chrome&sid=6e360db0-724b-11e8-be77-bf4d1417b012&deviceId=889540f0-712d-11e8-b9ec-8ba319deeadf&deviceVersion=37.0.2049.0&appVersion=2.0.0&deviceDNT=0&userId=&advertisingId=&deviceLat=38.5783&deviceLon=-90.6666&app_name=&appName=&appStoreUrl=&serverSideAds=true
-#EXTINF:-1 group-title="地方",美国PLUTO TV Flicks of Fury
-https://stitcher.pluto.tv/stitch/hls/channel/58e55b14ad8e9c364d55f717/master.m3u8?deviceType=web&deviceMake=Chrome&deviceModel=Chrome&sid=2da9e920-7245-11e8-9b3e-a1006a2fd228&deviceId=889540f0-712d-11e8-b9ec-8ba319deeadf&deviceVersion=37.0.2049.0&appVersion=2.0.0&deviceDNT=0&userId=&advertisingId=&deviceLat=38.5783&deviceLon=-90.6666&app_name=&appName=&appStoreUrl=&serverSideAds=true
-#EXTINF:-1 group-title="地方",美国PLUTO TV Forensic Files
-http://stitcher.pluto.tv/stitch/hls/channel/5bb1af6a268cae539bcedb0a/master.m3u8?sid=web24157571521&deviceType=web&deviceMake=web&deviceVersion=1&deviceId=web24163643069&appVersion=5.2.7&deviceDNT=web&deviceModel=web
-#EXTINF:-1 group-title="地方",美国PLUTO TV FrontDoor
-https://stitcher.pluto.tv/stitch/hls/channel/5938888cd045ffce74cf9048/master.m3u8?deviceType=web&deviceMake=Chrome&deviceModel=Chrome&sid=88958f10-712d-11e8-b9ec-8ba319deeadf&deviceId=889540f0-712d-11e8-b9ec-8ba319deeadf&deviceVersion=37.0.2049.0&appVersion=2.0.0&deviceDNT=0&userId=&advertisingId=&deviceLat=38.5783&deviceLon=-90.6666&app_name=&appName=&appStoreUrl=&serverSideAds=true
-#EXTINF:-1 group-title="地方",美国PLUTO TV Horror
-https://stitcher.pluto.tv/stitch/hls/channel/569546031a619b8f07ce6e25/master.m3u8?deviceType=web&deviceMake=Chrome&deviceModel=Chrome&sid=6e360db0-724b-11e8-be77-bf4d1417b012&deviceId=889540f0-712d-11e8-b9ec-8ba319deeadf&deviceVersion=37.0.2049.0&appVersion=2.0.0&deviceDNT=0&userId=&advertisingId=&deviceLat=38.5783&deviceLon=-90.6666&app_name=&appName=&appStoreUrl=&serverSideAds=true
-#EXTINF:-1 group-title="地方",美国PLUTO TV Movies 1
-http://stitcher.pluto.tv/stitch/hls/channel/564b9ed65fbbbca07e8d09d2/master.m3u8?deviceType=web&deviceMake=Chrome&deviceModel=Chrome&sid=4eeea560-71a7-11e8-bcb5-a1b59b812cd7&deviceId=889540f0-712d-11e8-b9ec-8ba319deeadf&deviceVersion=37.0.2049.0&appVersion=2.0.0&deviceDNT=0&userId=&advertisingId=&deviceLat=38.5783&deviceLon=-90.6666&app_name=&appName=&appStoreUrl=&serverSideAds=true
-#EXTINF:-1 group-title="地方",美国PLUTO TV NBC News
-http://stitcher.pluto.tv/stitch/hls/channel/5268abcd0ce20a8472000114/master.m3u8?sid=web24157571521&deviceType=web&deviceMake=web&deviceVersion=1&deviceId=web24163643069&appVersion=5.2.7&deviceDNT=web&deviceModel=web
-#EXTINF:-1 group-title="地方",美国PLUTO TV News
-http://stitcher.pluto.tv/stitch/hls/channel/5268abcd0ce20a8472000114/master.m3u8?sid=web24157571521&deviceType=web&deviceMake=web&deviceVersion=1&deviceId=web24163643069&appVersion=5.2.7&deviceDNT=web&deviceModel=web
-#EXTINF:-1 group-title="地方",美国SIDEWALKS HD娱乐频道
-http://30a-tv.com/sidewalks.m3u8
-#EXTINF:-1 group-title="地方",美国VTV Channel 6 Colorado
-http://hls.ksl.com/t/strata/playlist.m3u8
-#EXTINF:-1 group-title="地方",美国亚特兰大Atlanta Channel
-http://media4.tripsmarter.com:1935/LiveTV/ACVBHD/chunklist_w1753767985.m3u8
-#EXTINF:-1 group-title="地方",美国亚特兰大Atlanta Channel
-http://media4.tripsmarter.com:1935/LiveTV/ACVBHD/chucklist.m3u8
-#EXTINF:-1 group-title="地方",美国佛罗里达州Key TV
-http://media4.tripsmarter.com:1935/LiveTV/KTVHD/chunklist_w363623166.m3u8
-#EXTINF:-1 group-title="地方",美国加州大学电视台UCTV
-https://59e8e1c60a2b2.streamlock.net/509/509.stream/playlist.m3u8
-#EXTINF:-1 group-title="地方",美国哥伦比亚特区网络电视District of Columbia Network
-http://video.oct.dc.gov/out/u/DCN.m3u8
-#EXTINF:-1 group-title="地方",美国布兰奇电视
-http://livestream.usatv.com/hls/m3u8/ARTN-NET.m3u8
-#EXTINF:-1 group-title="地方",美国路易斯安那州新奥尔良New Orleans TV
-http://media4.tripsmarter.com:1935/LiveTV/NOTVHD/playlist.m3u8
-#EXTINF:-1 group-title="地方",耀才财经
-https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
 #EXTINF:-1 group-title="地方",舒兰新闻综合
 http://stream8.jlntv.cn/shulan/sd/live.m3u8
-#EXTINF:-1 group-title="地方",舞迷心窍
-http://play-radio-stream3.hndt.com/now/WBhgSD3A/playlist.m3u8
 #EXTINF:-1 group-title="地方",苍南新闻综合
 http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8
-#EXTINF:-1 group-title="地方",苏州交通广播 FM104.8
-http://live.xmcdn.com/live/64/64.m3u8
-#EXTINF:-1 group-title="地方",苏州戏曲广播 AM846
-http://live.xmcdn.com/live/576/64.m3u8
-#EXTINF:-1 group-title="地方",苏州新闻广播 FM91.1
-http://live.xmcdn.com/live/63/64.m3u8
-#EXTINF:-1 group-title="地方",苏州汽车广播 FM102.8
-http://live.xmcdn.com/live/66/64.m3u8
-#EXTINF:-1 group-title="地方",苏州生活广播 FM96.5
-http://live.xmcdn.com/live/573/64.m3u8
 #EXTINF:-1 group-title="地方",荆门新闻综合
 http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
 #EXTINF:-1 group-title="地方",荣昌综合
@@ -895,144 +267,46 @@ http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 #EXTINF:-1 group-title="地方",萧山生活频道
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
-#EXTINF:-1 group-title="地方",衡阳交通广播 FM101.8
-http://ls.qingting.fm/live/5079921.m3u8
-#EXTINF:-1 group-title="地方",衡阳交通广播 FM101.8
-http://live.xmcdn.com/live/1181/64.m3u8
-#EXTINF:-1 group-title="地方",衡阳新闻广播 FM98.9
-http://ls.qingting.fm/live/5079970.m3u8
-#EXTINF:-1 group-title="地方",衡阳新闻广播 FM98.9
-http://live.xmcdn.com/live/1185/64.m3u8
 #EXTINF:-1 group-title="地方",衢江新闻综合
 http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8
 #EXTINF:-1 group-title="地方",西宁新闻综合
 https://liveout.xntv.tv/a65jur/96iln2.m3u8
-#EXTINF:-1 group-title="地方",西班牙Alcarria TV
-http://217.182.77.27/live/alcarriatv-livestream.m3u8
-#EXTINF:-1 group-title="地方",西班牙Aliento Vision
-http://livestreamcdn.net:1935/AlientoSD/AlientoSD/chunklist_w544350465.m3u8
-#EXTINF:-1 group-title="地方",西班牙Canal 4 Mancha Centro HD
-https://5924d3ad0efcf.streamlock.net/canal4/canal4live/master.m3u8
-#EXTINF:-1 group-title="地方",西班牙Canal Málaga
-http://canalmalaga-tv-live.flumotion.com/playlist.m3u8
-#EXTINF:-1 group-title="地方",西班牙Extrema Tv-Movies
-http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
-#EXTINF:-1 group-title="地方",西班牙Logos TV
-https://streamer1.streamhost.org/salive/logosH/master.m3u8
-#EXTINF:-1 group-title="地方",西班牙Redbull TV HD(体育)
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
-#EXTINF:-1 group-title="地方",西班牙TeleSafor
-http://video.telesafor.com/hls/video_low.m3u8
-#EXTINF:-1 group-title="地方",西班牙interalmería HD
-http://interalmeria.tv/directo/live.m3u8
-#EXTINF:-1 group-title="地方",西班牙telesafor
-http://video.telesafor.com/hls/video.m3u8
-#EXTINF:-1 group-title="地方",许昌交通广播 FM92.6
-http://ls.qingting.fm/live/3126629.m3u8
-#EXTINF:-1 group-title="地方",许昌新闻广播 FM102
-http://ls.qingting.fm/live/3125648.m3u8
 #EXTINF:-1 group-title="地方",诸暨新闻综合
 http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
-#EXTINF:-1 group-title="地方",贵阳交通广播 FM102.7
-http://live.xmcdn.com/live/366/64.m3u8
-#EXTINF:-1 group-title="地方",贵阳新闻广播 FM88.9
-http://ls.qingting.fm/live/1773.m3u8
-#EXTINF:-1 group-title="地方",赵本山
-http://epg.112114.xyz/douyu/9817716
-#EXTINF:-1 group-title="地方",超高清电影
-http://r.jdshipin.com/5DWJk
 #EXTINF:-1 group-title="地方",辉南新闻综合
 http://stream5.jlntv.cn/hn/sd/live.m3u8
-#EXTINF:-1 group-title="地方",运城交通文艺广播 FM101.9
-http://live.xmcdn.com/live/1251/64.m3u8
-#EXTINF:-1 group-title="地方",运城新闻综合广播 FM93.2
-http://live.xmcdn.com/live/1252/64.m3u8
 #EXTINF:-1 group-title="地方",通化县综合
 http://stream5.jlntv.cn/thx/sd/live.m3u8
 #EXTINF:-1 group-title="地方",通化新闻
 http://stream2.jlntv.cn/tonghua1/sd/live.m3u8
 #EXTINF:-1 group-title="地方",遂昌综合频道
 http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
-#EXTINF:-1 group-title="地方",邢台爱尚986
-http://live.xmcdn.com/live/1126/64.m3u8
 #EXTINF:-1 group-title="地方",邯郸公共频道
 https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="地方",邯郸科技教育
 https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
-#EXTINF:-1 group-title="地方",郑州私家车 FM91.8
-http://ls.qingting.fm/live/1222.m3u8
-#EXTINF:-1 group-title="地方",郑州车道931
-http://ls.qingting.fm/live/1221.m3u8
 #EXTINF:-1 group-title="地方",鄂托克旗电视台
 http://110.19.181.138:10080/hls/F509Rh7GR/F509Rh7GR_live.m3u8
 #EXTINF:-1 group-title="地方",金川新闻综合
 http://live.jinchuanrmt.com:90/live/zhxw.m3u8
-#EXTINF:-1 group-title="地方",金鹰955电台
-http://live.xmcdn.com/live/405/64.m3u8
-#EXTINF:-1 group-title="地方",金鹰955电台
-http://ls.qingting.fm/live/4937.m3u8
 #EXTINF:-1 group-title="地方",铜梁综合
 http://183.64.174.171:40123/ch1.m3u8
-#EXTINF:-1 group-title="地方",长春 FM88.0
-http://ls.qingting.fm/live/4850.m3u8
-#EXTINF:-1 group-title="地方",长春 MYFM88.0
-http://live.xmcdn.com/live/438/64.m3u8
-#EXTINF:-1 group-title="地方",长沙城市之声 FM101.7
-http://ls.qingting.fm/live/4237.m3u8
-#EXTINF:-1 group-title="地方",长治新闻综合广播(幸福广播) FM94.3
-http://ls.qingting.fm/live/2702863.m3u8
 #EXTINF:-1 group-title="地方",长白山电视台
 http://stream8.jlntv.cn/cbstv/sd/live.m3u8
 #EXTINF:-1 group-title="地方",闻喜综合
 https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8
-#EXTINF:-1 group-title="地方",阳信人民广播电台 FM103.4
-http://ls.qingting.fm/live/2915753.m3u8
 #EXTINF:-1 group-title="地方",阳曲综合
 https://83awgyp5.live.sxmty.com/live/hls/6f6f4b36f9bd42628b718b595ba507ed/724b7e8907a8414d873eb2a2f69bfa18.m3u8
-#EXTINF:-1 group-title="地方",阳泉交通广播
-http://ls.qingting.fm/live/4592896.m3u8?aac
-#EXTINF:-1 group-title="地方",阳泉新闻综合广播
-http://ls.qingting.fm/live/5876899.m3u8?aac
-#EXTINF:-1 group-title="地方",陈慧娴-人生何处不相逢
-http://vodcdn.video.taobao.com/oss/ali-video/e45ed62546d055938577994f0c16d2e0/video.m3u8
-#EXTINF:-1 group-title="地方",陈慧娴-千千阙歌
-http://vodcdn.video.taobao.com/oss/ali-video/8f45a35108ebe1b1951d2936007e3cd0/video.m3u8
-#EXTINF:-1 group-title="地方",陈慧娴-孤单背影
-http://vodcdn.video.taobao.com/oss/ali-video/092bc3fac8ea013544a1dda61de41e58/video.m3u8
-#EXTINF:-1 group-title="地方",陈慧娴-归来吧
-http://vodcdn.video.taobao.com/oss/ali-video/c89589fd5809cf6e2f1a4d7a52023733/video.m3u8
-#EXTINF:-1 group-title="地方",陈慧娴-红茶馆
-http://vodcdn.video.taobao.com/oss/ali-video/22ecb463b2e44875b1fa78090d0ffd4e/1460015776/video.m3u8.m3u8
-#EXTINF:-1 group-title="地方",陈慧娴-跳舞街
-http://vodcdn.video.taobao.com/oss/ali-video/5e463c16339f3dd6839e6a7d2074915c/video.m3u8
 #EXTINF:-1 group-title="地方",青田电视台
 http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
 #EXTINF:-1 group-title="地方",靖宇综合
 http://stream8.jlntv.cn/jytv/sd/live.m3u8
 #EXTINF:-1 group-title="地方",靖江新闻综合
 http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8
-#EXTINF:-1 group-title="地方",韩国EBS-1
-http://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/chunklist_w1960240276.m3u8
-#EXTINF:-1 group-title="地方",韩国EBS-1
-http://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8
-#EXTINF:-1 group-title="地方",韩国EBS-2
-http://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
-#EXTINF:-1 group-title="地方",韩国EBS-E
-http://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
-#EXTINF:-1 group-title="地方",马其顿 Sky Folk TV
-http://skyfolk.mk/live.m3u8
-#EXTINF:-1 group-title="地方",鹤山电台104.7
-http://ls.qingting.fm/live/1286.m3u8
 #EXTINF:-1 group-title="地方",麻栗坡电视台
 http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel18/playlist.m3u8
-#EXTINF:-1 group-title="地方",黔西南交通旅游广播 FM88.3
-http://ls.qingting.fm/live/5046.m3u8
-#EXTINF:-1 group-title="地方",黔西南金州之声 FM107.9
-http://ls.qingting.fm/live/5045.m3u8
 #EXTINF:-1 group-title="地方",龙井综合
 http://stream8.jlntv.cn/ljtv/sd/live.m3u8
-#EXTINF:-1 group-title="地方",龙广交通广播 FM99.8
-http://ls.qingting.fm/live/4973.m3u8
 #EXTINF:-1 group-title="地方",龙泉新闻综合
 http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8
 #EXTINF:-1 group-title="地方",龙游新闻综合
@@ -1063,10 +337,24 @@ http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV31.m3u8
 #EXTINF:-1 group-title="华语",Taiwan+
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV78.m3u8
+#EXTINF:-1 group-title="华语",XTR中国台
+https://live.ntdtv.com/cnlive900/playlist.m3u8
+#EXTINF:-1 group-title="华语",XTR亚太台
+https://live.ntdtv.com/aplive200/playlist.m3u8
+#EXTINF:-1 group-title="华语",XTR加东台
+https://live.ntdtv.com/mllive860/playlist.m3u8
+#EXTINF:-1 group-title="华语",XTR加西台
+https://live.ntdtv.com/cwlive220/playlist.m3u8
+#EXTINF:-1 group-title="华语",XTR美东台
+https://ntd02.akamaized.net/HD-NY/index.m3u8
+#EXTINF:-1 group-title="华语",XTR美西台
+https://live.ntdtv.com/uwlive990/playlist.m3u8
 #EXTINF:-1 tvg-id="三立新闻台" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/SETNews.png" group-title="华语",三立NEWS
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV01.m3u8
 #EXTINF:-1 group-title="华语",三立NEWS+
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8
+#EXTINF:-1 group-title="华语",世新综合
+http://61.58.60.230:9319/live/49.m3u8
 #EXTINF:-1 group-title="华语",东森美洲
 http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8
 #EXTINF:-1 group-title="华语",东森美洲
@@ -1081,8 +369,6 @@ https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV28.m3u8
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV49.m3u8
 #EXTINF:-1 tvg-id="中视新闻" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/中视新闻.png" group-title="华语",中视新闻
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV09.m3u8
-#EXTINF:-1 group-title="华语",净空老法师讲经直播台(香港线路)
-https://hk1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
 #EXTINF:-1 group-title="华语",台视新闻
 http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8
 #EXTINF:-1 group-title="华语",台视新闻
@@ -1091,6 +377,8 @@ http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
 #EXTINF:-1 group-title="华语",台视新闻
 http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
+#EXTINF:-1 group-title="华语",嘉义SHOW
+http://61.58.60.230:9319/live/100.m3u8
 #EXTINF:-1 group-title="华语",国会频道1
 http://61.58.60.230:9319/live/123.m3u8
 #EXTINF:-1 group-title="华语",国会频道1
@@ -1099,8 +387,24 @@ https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV56.m3u8
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV57.m3u8
 #EXTINF:-1 group-title="华语",寰宇新闻
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV02.m3u8
-#EXTINF:-1 group-title="华语",悟道法师讲经(香港线路)
-https://hk2.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
+#EXTINF:-1 group-title="华语",新唐人亚太台
+https://live.ntdtv.com/aplive200/playlist.m3u8
+#EXTINF:-1 group-title="华语",新唐人加东台
+https://live.ntdtv.com/mllive860/playlist.m3u8
+#EXTINF:-1 group-title="华语",新唐人加西台
+https://live.ntdtv.com/cwlive220/playlist.m3u8
+#EXTINF:-1 group-title="华语",新唐人美东台
+https://ntd02.akamaized.net/HD-NY/index.m3u8
+#EXTINF:-1 group-title="华语",新唐人美西台
+https://live.ntdtv.com/uwlive990/playlist.m3u8
+#EXTINF:-1 group-title="华语",有线新闻台
+http://cm61-10-2-143.hkcable.com.hk/live_freedirect/freehd209_h.live/playlist.m3u8
+#EXTINF:-1 group-title="华语",有线新闻台
+http://61.10.2.140:80/live_freedirect/freehd209_h.live/chunklist_w135209556.m3u8
+#EXTINF:-1 group-title="华语",有线新闻台
+https://uc6.i-cable.com/live_freedirect/freehd209_h.live/playlist.m3u8
+#EXTINF:-1 group-title="华语",有线财经资讯台
+https://uc6.i-cable.com/live_freedirect/freehd208_h.live/playlist.m3u8
 #EXTINF:-1 group-title="华语",民视新闻
 http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
 #EXTINF:-1 group-title="华语",民视新闻
@@ -1111,18 +415,14 @@ http://38.64.72.148/hls/modn/list/4012/chunklist0.m3u8
 http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
 #EXTINF:-1 group-title="华语",民视新闻
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV17.m3u8
-#EXTINF:-1 group-title="华语",网络念佛堂(香港线路)
-https://hk2.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
+#EXTINF:-1 group-title="华语",港台电视31
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 group-title="华语",热血时报TV
+http://ptmirror3.passiontimes.hk/hls3/stream.m3u8
 #EXTINF:-1 group-title="华语",翡翠台
 http://r.jdshipin.com/62WM7
-#EXTINF:-1 group-title="华语",香港佛陀教育协会(大陆线路)
-http://js1.amtb.cn/liveedge/_definst_/livetv/playlist.m3u8
-#EXTINF:-1 group-title="华语",香港佛陀教育协会(欧美线路)
-http://de1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
-#EXTINF:-1 group-title="华语",香港电台第五台
-https://rthkaudio5-lh.akamaihd.net/i/radio5_1@355868/master.m3u8
-#EXTINF:-1 group-title="华语",香港电台第四台·音乐
-https://rthkaudio4-lh.akamaihd.net/i/radio4_1@355867/master.m3u8
+#EXTINF:-1 group-title="华语",耀才财经
+https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
 #EXTINF:-1 group-title="华语",香港電台RTHK31
 https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/index_810_av-p.m3u8
 #EXTINF:-1 group-title="华语",香港面包台
@@ -1147,8 +447,6 @@ http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/pla
 http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
 #EXTINF:-1 group-title="外语",BBC America
 https://uni8rtmp.tulix.tv/cfntv/cfntv/playlist.m3u8
-#EXTINF:-1 group-title="外语",BBC World Service
-http://wsdownload.bbc.co.uk/worldservice/meta/live/shoutcast/mp3/eieuk.pls
 #EXTINF:-1 group-title="外语",Bloomberg TV
 https://www.bloomberg.com/media-manifest/streams/phoenix-us.m3u8
 #EXTINF:-1 group-title="外语",CBN NEWS
@@ -1159,8 +457,6 @@ https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8
 https://live-ch2.cjonstyle.net/cjosplus/live2/playlist.m3u8
 #EXTINF:-1 group-title="外语",CNA(Channel NewsAsia)
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-#EXTINF:-1 group-title="外语",CRI NEWS Plus AM846
-http://sk.cri.cn/am846.m3u8
 #EXTINF:-1 tvg-id="DW" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/DW.png" group-title="外语",DW NEWS
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV08.m3u8
 #EXTINF:-1 group-title="外语",EBS 키즈
@@ -1211,84 +507,216 @@ http://stream1.shopch.jp/HLS/out2/prog_index.m3u8
 https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
 #EXTINF:-1 group-title="外语",The K-POP
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV16.m3u8
-#EXTINF:-1 group-title="外语",XTR中国台
-https://live.ntdtv.com/cnlive900/playlist.m3u8
-#EXTINF:-1 group-title="外语",XTR亚太台
-https://live.ntdtv.com/aplive200/playlist.m3u8
-#EXTINF:-1 group-title="外语",XTR加东台
-https://live.ntdtv.com/mllive860/playlist.m3u8
-#EXTINF:-1 group-title="外语",XTR加西台
-https://live.ntdtv.com/cwlive220/playlist.m3u8
-#EXTINF:-1 group-title="外语",XTR美东台
-https://ntd02.akamaized.net/HD-NY/index.m3u8
-#EXTINF:-1 group-title="外语",XTR美西台
-https://live.ntdtv.com/uwlive990/playlist.m3u8
+#EXTINF:-1 group-title="外语",乌克兰100% News
+http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
+#EXTINF:-1 group-title="外语",乌克兰100%News
+http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
+#EXTINF:-1 group-title="外语",伊拉克 Al Sharqiya
+http://ns8.indexforce.com:1935/home/mystream/playlist.m3u8
+#EXTINF:-1 group-title="外语",伊拉克Alsharqiya News
+http://ns8.indexforce.com:1935/alsharqiyalive/mystream/chunklist_w426198404.m3u8
+#EXTINF:-1 group-title="外语",伊拉克Alsharqiya News
+http://ns8.indexforce.com:1935/alsharqiyalive/mystream/playlist.m3u8
+#EXTINF:-1 group-title="外语",伊朗PBC Tapesh TV
+http://iptv.tapesh.tv/tapesh/playlist.m3u8
+#EXTINF:-1 group-title="外语",俄罗斯Actpaxahb 24
+http://streaming.astrakhan.ru/astrakhan24/tracks-v3a1/mono.m3u8
+#EXTINF:-1 group-title="外语",俄罗斯Astrakhan 24 (Opt-2)
+http://streaming.astrakhan.ru/astrakhan24/index.m3u8
+#EXTINF:-1 group-title="外语",俄罗斯HTM HD
+http://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
+#EXTINF:-1 group-title="外语",俄罗斯IGITV蓝光
+http://hls-igi.cdnvideo.ru/igi/igi_hq/playlist.m3u8
+#EXTINF:-1 group-title="外语",俄罗斯Mir
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/chunklist.m3u8
+#EXTINF:-1 group-title="外语",俄罗斯Mir
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+#EXTINF:-1 group-title="外语",俄罗斯Mir 24 (Opt-1)
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:-1 group-title="外语",俄罗斯RBC (Opt-2)
+http://online.video.rbc.ru/online/rbctv_480p/index.m3u8
+#EXTINF:-1 group-title="外语",俄罗斯RBC (Opt-3)
+http://online.video.rbc.ru/online/rbctv_576p/index.m3u8
+#EXTINF:-1 group-title="外语",加拿大The Shopping Channel
+http://tscstreaming-lh.akamaihd.net/i/TSCLiveStreaming_1@91031/master.m3u8
 #EXTINF:-1 tvg-id="aljazeera" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/aljazeera.png" group-title="外语",半岛新闻「阿拉伯」
 http://live-hls-web-aja.getaj.net/AJA/02.m3u8?zshijd
+#EXTINF:-1 group-title="外语",半岛新闻频道Al Jazeera(阿拉伯,1080P)
+https://live-hls-web-aja.getaj.net/AJA/01.m3u8
+#EXTINF:-1 group-title="外语",半岛新闻频道Al Jazeera(阿拉伯,720P)
+https://live-hls-web-aja.getaj.net/AJA/02.m3u8
+#EXTINF:-1 group-title="外语",半岛新闻频道Al Jazeera(阿拉伯,Auto)
+https://live-hls-web-aja.getaj.net/AJA/index.m3u8
+#EXTINF:-1 group-title="外语",印尼ANTV
+http://antvlive.ab5c6921.cdnviet.com/antv/playlist.m3u8
+#EXTINF:-1 group-title="外语",印尼ANTV
+http://antvlive.ab5c6921.cdnviet.com/antv/chunklist.m3u8
+#EXTINF:-1 group-title="外语",希腊Ionian Channel
+http://stream.ioniantv.gr:8081/ionian/live/playlist.m3u8
+#EXTINF:-1 group-title="外语",德国Augsburg TV
+https://augsburgtv.iptv-playoutcenter.de/augsburgtv/augsburgtv.stream_1/playlist.m3u8
+#EXTINF:-1 group-title="外语",德国MDF1
+https://58bd5b7a98e04.streamlock.net/medienasa-live/_definst_/mp4:mdf1_high/playlist.m3u8
+#EXTINF:-1 group-title="外语",德国Niederbayern TV
+https://donautv.iptv-playoutcenter.de/donautv/donautv.stream_1/playlist.m3u8
+#EXTINF:-1 group-title="外语",德国Noa 4 Hamburg
+http://hls1.wtnet.de/noa4hh/apple/wifi6500.m3u8
+#EXTINF:-1 group-title="外语",德国Noa 4 Norderstedt
+http://hls1.wtnet.de/noa4/apple/wifi6500.m3u8
+#EXTINF:-1 group-title="外语",德国音乐MVzx
+http://de1se01.v2beat.live/playlist.m3u8
+#EXTINF:-1 group-title="外语",意大利Canale 7
+http://wms.shared.streamshow.it:1935/canale7/canale7/live.m3u8
+#EXTINF:-1 group-title="外语",意大利SuperTV
+http://wms.shared.streamshow.it:1935/supertv/supertv/live.m3u8
+#EXTINF:-1 group-title="外语",意大利V2
+http://de1se01.v2beat.live/playlist.m3u8
+#EXTINF:-1 group-title="外语",意大利教育电视频道UniNettuno University TV
+http://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8
+#EXTINF:-1 group-title="外语",捷克Retro (Opt-1)
+http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
+#EXTINF:-1 group-title="外语",斯洛伐克TV 8
+http://109.74.145.11:1935/tv8/mp4:tv8.stream_360p/chunklist_w974670813.m3u8
 #EXTINF:-1 group-title="外语",日本TBS NEWS
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV45.m3u8
+#EXTINF:-1 group-title="外语",日本购物1
+http://stream1.shopch.jp/HLS/out1/prog_index.m3u8
+#EXTINF:-1 group-title="外语",日本购物2
+http://stream1.shopch.jp/HLS/out2/prog_index.m3u8
+#EXTINF:-1 group-title="外语",日本购物3
+http://stream1.shopch.jp/HLS/out3/prog_index.m3u8
+#EXTINF:-1 group-title="外语",日本购物4
+http://stream1.shopch.jp/HLS/out4/prog_index.m3u8
 #EXTINF:-1 group-title="外语",朝鲜中央台
 http://119.77.96.184:1935/chn05/chn05/chunklist_w644291506.m3u8
+#EXTINF:-1 group-title="外语",法国notélé
+https://streaming01.divercom.be/notele_live/_definst_/direct.stream/chunklist.m3u8
+#EXTINF:-1 group-title="外语",波兰TV Kujawy (Opt-1)
+http://stream.tvkujawy.pl:8080/live/broadcast.m3u8
+#EXTINF:-1 group-title="外语",波兰TV Torun
+http://217.173.176.107:1935/live/ngrp:tvk.stream_all/master.m3u8
+#EXTINF:-1 group-title="外语",美国30A TV
+http://30a-tv.com/my999.m3u8
+#EXTINF:-1 group-title="外语",美国30A TV Darcizzle
+http://30a-tv.com/darcizzle.m3u8
+#EXTINF:-1 group-title="外语",美国30A TV Music
+http://30a-tv.com/music.m3u8
+#EXTINF:-1 group-title="外语",美国Beach 30A TV
+http://media4.tripsmarter.com:1935/LiveTV/DTVHD/chunklist_w1161018953.m3u8
+#EXTINF:-1 group-title="外语",美国Beach 30A TV
+http://media4.tripsmarter.com:1935/LiveTV/DTVHD/playlist.m3u8
+#EXTINF:-1 group-title="外语",美国Beach TV - Panama City
+http://media4.tripsmarter.com:1935/LiveTV/BTVHD/chucklist.m3u8
+#EXTINF:-1 group-title="外语",美国Beach TV - Pawleys Island
+http://media4.tripsmarter.com:1935/LiveTV/MTVHD/playlist.m3u8
+#EXTINF:-1 group-title="外语",美国Beach TV HD
+http://media4.tripsmarter.com:1935/LiveTV/BTVHD/chunklist_w1824157812.m3u8
+#EXTINF:-1 group-title="外语",美国Beach TV Panama City
+http://media4.tripsmarter.com:1935/LiveTV/BTVHD/chunklist_w1124538585.m3u8
+#EXTINF:-1 group-title="外语",美国Beach TV Panama City
+http://media4.tripsmarter.com:1935/LiveTV/BTVHD/chunklist_w97349464.m3u8
+#EXTINF:-1 group-title="外语",美国CSBN
+https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8?iu=/8264/vaw-can/mobile_web/cbsnews_mobile
+#EXTINF:-1 group-title="外语",美国Channel 7
+http://radio.7chan.org:8000/CH7
+#EXTINF:-1 group-title="外语",美国DC Council Channel
+http://video.oct.dc.gov/out/u/15_12.m3u8
+#EXTINF:-1 group-title="外语",美国Newsmax TV
+http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
+#EXTINF:-1 group-title="外语",美国Newsmax TV
+https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
+#EXTINF:-1 group-title="外语",美国PLUTO TV Black Cinema
+https://stitcher.pluto.tv/stitch/hls/channel/561c5b0dada51f8004c4d855/master.m3u8?deviceType=web&deviceMake=Chrome&deviceModel=Chrome&sid=6e360db0-724b-11e8-be77-bf4d1417b012&deviceId=889540f0-712d-11e8-b9ec-8ba319deeadf&deviceVersion=37.0.2049.0&appVersion=2.0.0&deviceDNT=0&userId=&advertisingId=&deviceLat=38.5783&deviceLon=-90.6666&app_name=&appName=&appStoreUrl=&serverSideAds=true
+#EXTINF:-1 group-title="外语",美国PLUTO TV Classic Movies
+https://stitcher.pluto.tv/stitch/hls/channel/569546031a619b8f07ce6e25/master.m3u8?deviceType=web&deviceMake=Chrome&deviceModel=Chrome&sid=6e360db0-724b-11e8-be77-bf4d1417b012&deviceId=889540f0-712d-11e8-b9ec-8ba319deeadf&deviceVersion=37.0.2049.0&appVersion=2.0.0&deviceDNT=0&userId=&advertisingId=&deviceLat=38.5783&deviceLon=-90.6666&app_name=&appName=&appStoreUrl=&serverSideAds=true
+#EXTINF:-1 group-title="外语",美国PLUTO TV Flicks of Fury
+https://stitcher.pluto.tv/stitch/hls/channel/58e55b14ad8e9c364d55f717/master.m3u8?deviceType=web&deviceMake=Chrome&deviceModel=Chrome&sid=2da9e920-7245-11e8-9b3e-a1006a2fd228&deviceId=889540f0-712d-11e8-b9ec-8ba319deeadf&deviceVersion=37.0.2049.0&appVersion=2.0.0&deviceDNT=0&userId=&advertisingId=&deviceLat=38.5783&deviceLon=-90.6666&app_name=&appName=&appStoreUrl=&serverSideAds=true
+#EXTINF:-1 group-title="外语",美国PLUTO TV Forensic Files
+http://stitcher.pluto.tv/stitch/hls/channel/5bb1af6a268cae539bcedb0a/master.m3u8?sid=web24157571521&deviceType=web&deviceMake=web&deviceVersion=1&deviceId=web24163643069&appVersion=5.2.7&deviceDNT=web&deviceModel=web
+#EXTINF:-1 group-title="外语",美国PLUTO TV FrontDoor
+https://stitcher.pluto.tv/stitch/hls/channel/5938888cd045ffce74cf9048/master.m3u8?deviceType=web&deviceMake=Chrome&deviceModel=Chrome&sid=88958f10-712d-11e8-b9ec-8ba319deeadf&deviceId=889540f0-712d-11e8-b9ec-8ba319deeadf&deviceVersion=37.0.2049.0&appVersion=2.0.0&deviceDNT=0&userId=&advertisingId=&deviceLat=38.5783&deviceLon=-90.6666&app_name=&appName=&appStoreUrl=&serverSideAds=true
+#EXTINF:-1 group-title="外语",美国PLUTO TV Horror
+https://stitcher.pluto.tv/stitch/hls/channel/569546031a619b8f07ce6e25/master.m3u8?deviceType=web&deviceMake=Chrome&deviceModel=Chrome&sid=6e360db0-724b-11e8-be77-bf4d1417b012&deviceId=889540f0-712d-11e8-b9ec-8ba319deeadf&deviceVersion=37.0.2049.0&appVersion=2.0.0&deviceDNT=0&userId=&advertisingId=&deviceLat=38.5783&deviceLon=-90.6666&app_name=&appName=&appStoreUrl=&serverSideAds=true
+#EXTINF:-1 group-title="外语",美国PLUTO TV Movies 1
+http://stitcher.pluto.tv/stitch/hls/channel/564b9ed65fbbbca07e8d09d2/master.m3u8?deviceType=web&deviceMake=Chrome&deviceModel=Chrome&sid=4eeea560-71a7-11e8-bcb5-a1b59b812cd7&deviceId=889540f0-712d-11e8-b9ec-8ba319deeadf&deviceVersion=37.0.2049.0&appVersion=2.0.0&deviceDNT=0&userId=&advertisingId=&deviceLat=38.5783&deviceLon=-90.6666&app_name=&appName=&appStoreUrl=&serverSideAds=true
+#EXTINF:-1 group-title="外语",美国PLUTO TV NBC News
+http://stitcher.pluto.tv/stitch/hls/channel/5268abcd0ce20a8472000114/master.m3u8?sid=web24157571521&deviceType=web&deviceMake=web&deviceVersion=1&deviceId=web24163643069&appVersion=5.2.7&deviceDNT=web&deviceModel=web
+#EXTINF:-1 group-title="外语",美国PLUTO TV News
+http://stitcher.pluto.tv/stitch/hls/channel/5268abcd0ce20a8472000114/master.m3u8?sid=web24157571521&deviceType=web&deviceMake=web&deviceVersion=1&deviceId=web24163643069&appVersion=5.2.7&deviceDNT=web&deviceModel=web
+#EXTINF:-1 group-title="外语",美国SIDEWALKS HD娱乐频道
+http://30a-tv.com/sidewalks.m3u8
+#EXTINF:-1 group-title="外语",美国VTV Channel 6 Colorado
+http://hls.ksl.com/t/strata/playlist.m3u8
+#EXTINF:-1 group-title="外语",美国亚特兰大Atlanta Channel
+http://media4.tripsmarter.com:1935/LiveTV/ACVBHD/chunklist_w1753767985.m3u8
+#EXTINF:-1 group-title="外语",美国亚特兰大Atlanta Channel
+http://media4.tripsmarter.com:1935/LiveTV/ACVBHD/chucklist.m3u8
+#EXTINF:-1 group-title="外语",美国佛罗里达州Key TV
+http://media4.tripsmarter.com:1935/LiveTV/KTVHD/chunklist_w363623166.m3u8
+#EXTINF:-1 group-title="外语",美国加州大学电视台UCTV
+https://59e8e1c60a2b2.streamlock.net/509/509.stream/playlist.m3u8
+#EXTINF:-1 group-title="外语",美国哥伦比亚特区网络电视District of Columbia Network
+http://video.oct.dc.gov/out/u/DCN.m3u8
+#EXTINF:-1 group-title="外语",美国布兰奇电视
+http://livestream.usatv.com/hls/m3u8/ARTN-NET.m3u8
+#EXTINF:-1 group-title="外语",美国路易斯安那州新奥尔良New Orleans TV
+http://media4.tripsmarter.com:1935/LiveTV/NOTVHD/playlist.m3u8
+#EXTINF:-1 group-title="外语",西班牙Alcarria TV
+http://217.182.77.27/live/alcarriatv-livestream.m3u8
+#EXTINF:-1 group-title="外语",西班牙Aliento Vision
+http://livestreamcdn.net:1935/AlientoSD/AlientoSD/chunklist_w544350465.m3u8
+#EXTINF:-1 group-title="外语",西班牙Canal 4 Mancha Centro HD
+https://5924d3ad0efcf.streamlock.net/canal4/canal4live/master.m3u8
+#EXTINF:-1 group-title="外语",西班牙Canal Málaga
+http://canalmalaga-tv-live.flumotion.com/playlist.m3u8
+#EXTINF:-1 group-title="外语",西班牙Extrema Tv-Movies
+http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
+#EXTINF:-1 group-title="外语",西班牙Logos TV
+https://streamer1.streamhost.org/salive/logosH/master.m3u8
+#EXTINF:-1 group-title="外语",西班牙Redbull TV HD(体育)
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 group-title="外语",西班牙TeleSafor
+http://video.telesafor.com/hls/video_low.m3u8
+#EXTINF:-1 group-title="外语",西班牙interalmería HD
+http://interalmeria.tv/directo/live.m3u8
+#EXTINF:-1 group-title="外语",西班牙telesafor
+http://video.telesafor.com/hls/video.m3u8
+#EXTINF:-1 group-title="外语",韩国EBS-1
+http://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/chunklist_w1960240276.m3u8
+#EXTINF:-1 group-title="外语",韩国EBS-1
+http://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8
+#EXTINF:-1 group-title="外语",韩国EBS-2
+http://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 group-title="外语",韩国EBS-E
+http://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 group-title="外语",马其顿 Sky Folk TV
+http://skyfolk.mk/live.m3u8
 #EXTINF:-1 group-title="外语",국방国防TV
 http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8
-#EXTINF:-1 group-title="音乐",云南音乐广播
-http://satellitepull.cnr.cn/live/wxynyygb/playlist.m3u8
-#EXTINF:-1 group-title="音乐",保定经典964汽车音乐广播
-http://ls.qingting.fm/live/2227017.m3u8
-#EXTINF:-1 group-title="音乐",保定飞扬1058汽车音乐广播
-http://ls.qingting.fm/live/2604325.m3u8
-#EXTINF:-1 group-title="音乐",动听音乐网络电台
-http://lhttp.qingting.fm/live/5022107/64k.mp3
-#EXTINF:-1 group-title="音乐",包头汽车音乐广播 FM100.1
-http://live.xmcdn.com/live/1103/64.m3u8
-#EXTINF:-1 group-title="音乐",北京好音乐广播
-https://lhttp.qingting.fm/live/5021381/64k.mp3
-#EXTINF:-1 group-title="音乐",北京房山经典音乐 FM96.9
-http://live.xmcdn.com/live/963/64.m3u8
-#EXTINF:-1 group-title="音乐",宁波私家车音乐台 FM98.6
-http://live.xmcdn.com/live/660/64.m3u8
-#EXTINF:-1 group-title="音乐",安徽音乐广播
-http://satellitepull.cnr.cn/live/wxahyygb/playlist.m3u8
-#EXTINF:-1 group-title="音乐",山西音乐广播 FM94
-http://live.xmcdn.com/live/886/64.m3u8
-#EXTINF:-1 group-title="音乐",广东音乐之声
-http://satellitepull.cnr.cn/live/wxgdyyzs/playlist.m3u8
-#EXTINF:-1 group-title="音乐",德国音乐MVzx
-http://de1se01.v2beat.live/playlist.m3u8
-#EXTINF:-1 group-title="音乐",惠州音乐广播 FM90.7
-http://ls.qingting.fm/live/2212959.m3u8
-#EXTINF:-1 group-title="音乐",河南古典音乐天籁广播
-http://stream.hndt.com/live/gudian/chunklist_w1085892077.m3u8
-#EXTINF:-1 group-title="音乐",浙江动听(音乐调频) FM96.8
-http://live.xmcdn.com/live/637/64.m3u8
-#EXTINF:-1 group-title="音乐",浙江动听(音乐调频) FM96.8
-http://ls.qingting.fm/live/4866.m3u8
-#EXTINF:-1 group-title="音乐",海南音乐广播
-http://satellitepull.cnr.cn/live/wxhainyygb/playlist.m3u8
-#EXTINF:-1 group-title="音乐",深圳音乐广播飞扬971
-http://satellitepull.cnr.cn/live/wxszfy971/playlist.m3u8
-#EXTINF:-1 group-title="音乐",深圳飞扬音乐971
-http://ls.qingting.fm/live/1271.m3u8
-#EXTINF:-1 group-title="音乐",温州私家车音乐广播 FM100.3
-http://live.xmcdn.com/live/642/64.m3u8
-#EXTINF:-1 group-title="音乐",温州私家车音乐广播 FM100.3
-http://ls.qingting.fm/live/23865.m3u8
-#EXTINF:-1 group-title="音乐",潍坊音乐优生活 FM90.8
-http://ls.qingting.fm/live/4865.m3u8
-#EXTINF:-1 group-title="音乐",石家庄音乐广播 FM106.7
-http://live.xmcdn.com/live/504/64.m3u8
-#EXTINF:-1 group-title="音乐",秦皇岛体育音乐广播 FM97.3
-http://live.xmcdn.com/live/522/64.m3u8
-#EXTINF:-1 group-title="音乐",苏州音乐广播 动听948 FM94.8
-http://live.xmcdn.com/live/65/64.m3u8
-#EXTINF:-1 group-title="音乐",贵阳音乐之声 动感909 FM90.9
-http://live.xmcdn.com/live/368/64.m3u8
-#EXTINF:-1 group-title="音乐",重庆音乐广播
-http://satellitepull.cnr.cn/live/wxcqyygb/playlist.m3u8
-#EXTINF:-1 group-title="音乐",鹤壁交通音乐广播 FM93.5
-http://ls.qingting.fm/live/3032681.m3u8
-#EXTINF:-1 group-title="音乐",龙广音乐广播 FM95.8
-http://live.xmcdn.com/live/379/64.m3u8
+#EXTINF:-1 group-title="音乐",王菲-容易受伤的女人(国语)
+http://vodcdn.video.taobao.com/oss/ali-video/84722d96b62883dafdcc154afbf0bb03/video.m3u8
+#EXTINF:-1 group-title="音乐",王菲-容易受伤的女人(粤语)
+http://vodcdn.video.taobao.com/oss/ali-video/ed5aed790e002b229c9a8870e900f985/video.m3u8
+#EXTINF:-1 group-title="音乐",王菲-执迷不悔
+http://vodcdn.video.taobao.com/oss/ali-video/15bf7da88b44048edaabe73d6b17c00b/video.m3u8
+#EXTINF:-1 group-title="音乐",王菲-爱与痛的边缘
+http://vodcdn.video.taobao.com/oss/ali-video/f5e79c70df75bdccf2714ed788764f58/video.m3u8
+#EXTINF:-1 group-title="音乐",王菲-笑忘书
+http://vodcdn.video.taobao.com/oss/taobao-ugc/fb7718e75857465eb179e83c8fc45464/1491461356/video.m3u8.m3u8
+#EXTINF:-1 group-title="音乐",舞迷心窍
+http://play-radio-stream3.hndt.com/now/WBhgSD3A/playlist.m3u8
+#EXTINF:-1 group-title="音乐",陈慧娴-人生何处不相逢
+http://vodcdn.video.taobao.com/oss/ali-video/e45ed62546d055938577994f0c16d2e0/video.m3u8
+#EXTINF:-1 group-title="音乐",陈慧娴-千千阙歌
+http://vodcdn.video.taobao.com/oss/ali-video/8f45a35108ebe1b1951d2936007e3cd0/video.m3u8
+#EXTINF:-1 group-title="音乐",陈慧娴-孤单背影
+http://vodcdn.video.taobao.com/oss/ali-video/092bc3fac8ea013544a1dda61de41e58/video.m3u8
+#EXTINF:-1 group-title="音乐",陈慧娴-归来吧
+http://vodcdn.video.taobao.com/oss/ali-video/c89589fd5809cf6e2f1a4d7a52023733/video.m3u8
+#EXTINF:-1 group-title="音乐",陈慧娴-红茶馆
+http://vodcdn.video.taobao.com/oss/ali-video/22ecb463b2e44875b1fa78090d0ffd4e/1460015776/video.m3u8.m3u8
+#EXTINF:-1 group-title="音乐",陈慧娴-跳舞街
+http://vodcdn.video.taobao.com/oss/ali-video/5e463c16339f3dd6839e6a7d2074915c/video.m3u8
 #EXTINF:-1 group-title="宗教",BBS 불교 방송
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist.m3u8
 #EXTINF:-1 tvg-id="GOODTV15台(综合台)" tvg-logo="https://www.goodtv.tv/_nuxt/img/colored.711584b.png" group-title="宗教",GOODTV15台(综合台)
@@ -1325,24 +753,112 @@ http://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/chunklist.m3u8?fbclid=IwAR0tOOH5
 http://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/chunklist.m3u8
 #EXTINF:-1 group-title="宗教",佛卫慈悲台
 http://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/playlist.m3u8
+#EXTINF:-1 group-title="宗教",佛陀
+http://js1.amtb.cn/liveedge/_definst_/livetv/chunklist.m3u8
+#EXTINF:-1 group-title="宗教",佛陀
+https://js1.amtb.cn/liveedge/_definst_/livetv/playlist.m3u8
+#EXTINF:-1 group-title="宗教",净空老法师讲经直播台(台湾线路)
+https://tw1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
+#EXTINF:-1 group-title="宗教",净空老法师讲经直播台(大陆线路)
+https://tw3.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
+#EXTINF:-1 group-title="宗教",净空老法师讲经直播台(新马线路)
+https://sg1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
+#EXTINF:-1 group-title="宗教",净空老法师讲经直播台(香港线路)
+https://hk1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
 #EXTINF:-1 group-title="宗教",唯心
 http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
 #EXTINF:-1 group-title="宗教",唯心
 http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
-#EXTINF:-1 group-title="宗教",基督教福音良友电台
-https://ly729.out.airtime.pro/ly729_b
+#EXTINF:-1 group-title="宗教",唯心+電視
+http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+#EXTINF:-1 group-title="宗教",唯心电视台
+http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+#EXTINF:-1 group-title="宗教",唯心頻道
+http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
+#EXTINF:-1 group-title="宗教",天主教电视网CatholicTV
+https://catholictvhd-lh.akamaized.net/hls/live/2043390/CTVLiveHD/master.m3u8
+#EXTINF:-1 group-title="宗教",好消息1
+http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-1.m3u8
+#EXTINF:-1 group-title="宗教",好消息2
+http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-1.m3u8
+#EXTINF:-1 group-title="宗教",好消息综合台
+https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveevent/live-ch1-2.m3u8
 #EXTINF:-1 group-title="宗教",孝廉
 http://cdn257.ccdntech.com/live-http/_definst_/vod257_Live/live/playlist.m3u8
 #EXTINF:-1 group-title="宗教",安琪TV
 https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
+#EXTINF:-1 group-title="宗教",悟道法师讲经(台湾线路)
+https://tw1.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
+#EXTINF:-1 group-title="宗教",悟道法师讲经(大陆线路)
+https://tw3.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
+#EXTINF:-1 group-title="宗教",悟道法师讲经(新马线路)
+https://sg1.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
+#EXTINF:-1 group-title="宗教",悟道法师讲经(香港线路)
+https://hk2.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
 #EXTINF:-1 group-title="宗教",生命电视台
 http://211.73.19.201/live/AB167E56-808C-81D4-6471-76DC400D5192.m3u8?fmt=x264_1200K_ts&cpid=admin&size=1920X1080
+#EXTINF:-1 group-title="宗教",网络念佛堂(台湾线路)
+https://tw1.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
+#EXTINF:-1 group-title="宗教",网络念佛堂(大陆线路)
+https://tw3.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
+#EXTINF:-1 group-title="宗教",网络念佛堂(新马线路)
+https://sg1.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
+#EXTINF:-1 group-title="宗教",网络念佛堂(欧美线路)
+https://de1.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
+#EXTINF:-1 group-title="宗教",网络念佛堂(香港线路)
+https://hk2.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
 #EXTINF:-1 group-title="宗教",美国福音派基督教电视频道RadiantTV
 http://uni6rtmp.tulix.tv/nrbnetwork/myStream.sdp/playlist.m3u8
 #EXTINF:-1 group-title="宗教",韩国BBS佛教广播
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist_w1403706733.m3u8
 #EXTINF:-1 group-title="宗教",韩国BBS佛教广播
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
+#EXTINF:-1 group-title="宗教",香港佛陀教育协会(大陆线路)
+http://js1.amtb.cn/liveedge/_definst_/livetv/playlist.m3u8
+#EXTINF:-1 group-title="宗教",香港佛陀教育协会(欧美线路)
+http://de1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
+#EXTINF:-1 group-title="轮播",「电影」大卫贝肯倒霉特工熊
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/87f87ba569c147e3805f80e4844d2de9/1200.m3u8
+#EXTINF:-1 group-title="轮播",「电影」昆塔反转星球
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/3ccdecc7d6e341c1920ad4eac5d82f38/1200.m3u8
+#EXTINF:-1 group-title="轮播",「电影」棉花糖和云朵妈妈
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/d8ad434c6b08421a927557a4d98da65c/1200.m3u8
+#EXTINF:-1 group-title="轮播",「电影」熊出没变形记
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/1733da751de64e6e910abda889d87a26/1200.m3u8
+#EXTINF:-1 group-title="轮播",「电影」猪猪侠英雄猪少年
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/0f03b08bc7b042358144617000fd2931/1200.m3u8
+#EXTINF:-1 group-title="轮播",【虎牙】电影解说
+http://tx.hls.huya.com/huyalive/94525224-2583571962-11096357083652554752-3503038830-10057-A-0-1.m3u8
+#EXTINF:-1 group-title="轮播",上虞文化影院
+http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
+#EXTINF:-1 group-title="轮播",养猫吧
+http://epg.112114.xyz/douyu/648814
+#EXTINF:-1 group-title="轮播",句容影院频道
+http://jrlive.jrntv.com/live/_definst_/yingshis/playlist.m3u8
+#EXTINF:-1 group-title="轮播",哈尔滨影
+http://stream.hrbtv.net/yspd/sd/live.m3u8
+#EXTINF:-1 group-title="轮播",宋小宝
+http://epg.112114.xyz/douyu/9817729
+#EXTINF:-1 group-title="轮播",峨嵋电影
+http://vl15191373.imwork.net:8880/udp/239.93.0.252:5140
+#EXTINF:-1 group-title="轮播",峨眉电影
+http://r.jdshipin.com/XIjta
+#EXTINF:-1 group-title="轮播",开心麻花
+http://epg.112114.xyz/douyu/9374862
+#EXTINF:-1 group-title="轮播",斗鱼电影1
+http://epg.112114.xyz/douyu/3637778
+#EXTINF:-1 group-title="轮播",斗鱼电影11
+http://epg.112114.xyz/douyu/20415
+#EXTINF:-1 group-title="轮播",斗鱼电影13
+http://epg.112114.xyz/douyu/747764
+#EXTINF:-1 group-title="轮播",斗鱼电影14
+http://epg.112114.xyz/douyu/85894
+#EXTINF:-1 group-title="轮播",斗鱼电影15
+http://epg.112114.xyz/douyu/122402
+#EXTINF:-1 group-title="轮播",斗鱼电影5
+http://epg.112114.xyz/douyu/1226741
+#EXTINF:-1 group-title="轮播",新昌影视
+http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 #EXTINF:-1 tvg-id="春晚1983" tvg-logo="https://img.whalenas.com:283/file/cw.png" group-title="轮播",春晚1983
 https://vd2.bdstatic.com/mda-nmgf0aiczefpbjyv/360p/h264/1671273368681637465/mda-nmgf0aiczefpbjyv.mp4
 #EXTINF:-1 tvg-id="春晚1984" tvg-logo="https://img.whalenas.com:283/file/cw.png" group-title="轮播",春晚1984
@@ -1357,6 +873,18 @@ https://txmov2.a.kwimgs.com/bs3/video-hls/5216575810935394655_hlsb.m3u8
 http://txmov2.a.kwimgs.com/upic/2022/01/31/16/BMjAyMjAxMzExNjAwMTVfNDAzMDAxOTlfNjYyNzMyNzQ2OTlfMF8z_b_Be477b27b9ce655d2372df56a5a3d96ef.mp4
 #EXTINF:-1 tvg-id="春晚2022" tvg-logo="https://img.whalenas.com:283/file/cw.png" group-title="轮播",春晚2022
 http://txmov2.a.kwimgs.com/upic/2022/02/01/11/BMjAyMjAyMDExMTEwMjNfNDAzMDAxOTlfNjYzNzA4MTk4NzNfMF8z_b_B898cc7ddd0025bf54ddb18ec1f723c84.mp4
+#EXTINF:-1 group-title="轮播",浙江绍兴新昌县休闲影视
+http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
+#EXTINF:-1 group-title="轮播",烟台影视频道
+http://live.yantaitv.cn/live/e9f1d9045d474c31884d13fa4ffbbd16/a4a9b3704d854756907845107cc56129-1.m3u8
+#EXTINF:-1 group-title="轮播",绍兴文化影院
+http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8
+#EXTINF:-1 group-title="轮播",赵本山
+http://epg.112114.xyz/douyu/9817716
+#EXTINF:-1 group-title="轮播",超高清电影
+http://r.jdshipin.com/5DWJk
+#EXTINF:-1 group-title="景观",斗鱼云旅行1
+http://epg.112114.xyz/douyu/9257160
 #EXTINF:-1 tvg-id="A1中文电台" tvg-logo="https://admin.a1chineseradio.ca/wp-content/uploads/2018/04/a1_logo.jpg" group-title="0-Radio#华语",A1中文电台
 http://s2.voscast.com:9530/;
 #EXTINF:-1 group-title="0-Radio#华语",CNR 中国乡村之声
@@ -1395,6 +923,12 @@ http://stream.rcs.revma.com/044q61ha7a0uv/hls.m3u8
 http://stream.rcs.revma.com/55tyxsy4qtzuv
 #EXTINF:-1 group-title="0-Radio#华语",News98 新闻台
 http://n08.rcs.revma.com/55tyxsy4qtzuv?rj-ttl=5&rj-tok=AAABexIiGVkA-wjPtoygVgeNGQ
+#EXTINF:-1 group-title="0-Radio#华语",RFI法国国际广播电台
+http://rfichinois96k.ice.infomaniak.ch/rfichinois-96k.mp3
+#EXTINF:-1 group-title="0-Radio#华语",RFI法国国际广播电台
+http://live02.rfi.fr/rfichinois-96k.mp3
+#EXTINF:-1 group-title="0-Radio#华语",RFI法国国际广播电台
+http://live02.rfi.fr/rfienchinois-64.mp3
 #EXTINF:-1 group-title="0-Radio#华语",RTHK AM621
 https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/index_64_a.m3u8
 #EXTINF:-1 group-title="0-Radio#华语",RTHK AM783
@@ -1511,6 +1045,8 @@ https://rthkaudio2-lh.akamaihd.net/i/radio2_1@355865/master.m3u8
 https://rthkaudio5-lh.akamaihd.net/i/radio5_1@355868/master.m3u8
 #EXTINF:-1 tvg-id="香港电台第四台" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Radio_Television_Hong_Kong_Logo.svg/640px-Radio_Television_Hong_Kong_Logo.svg.png" group-title="0-Radio#华语",香港电台第四台
 https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/master.m3u8
+#EXTINF:-1 group-title="0-Radio#华语",香港电台第四台·音乐
+https://rthkaudio4-lh.akamaihd.net/i/radio4_1@355867/master.m3u8
 #EXTINF:-1 tvg-id="香港电台香港之声" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Radio_Television_Hong_Kong_Logo.svg/640px-Radio_Television_Hong_Kong_Logo.svg.png" group-title="0-Radio#华语",香港电台香港之声
 https://rthkradiocnrhk-live.akamaized.net/hls/live/2046111/radiocnrhk/master.m3u8
 #EXTINF:-1 group-title="1-Radio#Music",24/7 Blues Radio -London
@@ -2041,8 +1577,6 @@ http://live.xmcdn.com/live/812/64.m3u8
 http://ls.qingting.fm/live/5009.m3u8
 #EXTINF:-1 group-title="4-Radio#音乐",青海交通音乐广播 FM97.2
 http://live.xmcdn.com/live/1825/64.m3u8
-#EXTINF:-1 group-title="4-Radio#音乐",香港电台第四台·音乐
-https://rthkaudio4-lh.akamaihd.net/i/radio4_1@355867/master.m3u8
 #EXTINF:-1 group-title="4-Radio#音乐",鹤壁交通音乐广播 FM93.5
 http://ls.qingting.fm/live/3032681.m3u8
 #EXTINF:-1 group-title="4-Radio#音乐",鹤壁交通音乐广播 FM93.5
@@ -2123,12 +1657,6 @@ http://ls.qingting.fm/live/4885.m3u8
 http://live.xmcdn.com/live/870/64.m3u8
 #EXTINF:-1 tvg-logo="https://live.fanmingming.com/radio/My%20Radio.png" group-title="6-Radio#中国",My Radio
 https://stream.hndt.com/live/yingshi/playlist.m3u8
-#EXTINF:-1 group-title="6-Radio#中国",RFI法国国际广播电台
-http://rfichinois96k.ice.infomaniak.ch/rfichinois-96k.mp3
-#EXTINF:-1 group-title="6-Radio#中国",RFI法国国际广播电台
-http://live02.rfi.fr/rfichinois-96k.mp3
-#EXTINF:-1 group-title="6-Radio#中国",RFI法国国际广播电台
-http://live02.rfi.fr/rfienchinois-64.mp3
 #EXTINF:-1 group-title="6-Radio#中国",万州交通广播
 http://live.xmcdn.com/live/1679/64.m3u8
 #EXTINF:-1 group-title="6-Radio#中国",万州综合广播

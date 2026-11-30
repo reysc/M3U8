@@ -37,6 +37,12 @@ http://stream.rcs.revma.com/044q61ha7a0uv/hls.m3u8
 http://stream.rcs.revma.com/55tyxsy4qtzuv
 #EXTINF:-1 group-title="0-Radio#华语",News98 新闻台
 http://n08.rcs.revma.com/55tyxsy4qtzuv?rj-ttl=5&rj-tok=AAABexIiGVkA-wjPtoygVgeNGQ
+#EXTINF:-1 group-title="0-Radio#华语",RFI法国国际广播电台
+http://rfichinois96k.ice.infomaniak.ch/rfichinois-96k.mp3
+#EXTINF:-1 group-title="0-Radio#华语",RFI法国国际广播电台
+http://live02.rfi.fr/rfichinois-96k.mp3
+#EXTINF:-1 group-title="0-Radio#华语",RFI法国国际广播电台
+http://live02.rfi.fr/rfienchinois-64.mp3
 #EXTINF:-1 group-title="0-Radio#华语",RTHK AM621
 https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/index_64_a.m3u8
 #EXTINF:-1 group-title="0-Radio#华语",RTHK AM783
@@ -153,6 +159,8 @@ https://rthkaudio2-lh.akamaihd.net/i/radio2_1@355865/master.m3u8
 https://rthkaudio5-lh.akamaihd.net/i/radio5_1@355868/master.m3u8
 #EXTINF:-1 tvg-id="香港电台第四台" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Radio_Television_Hong_Kong_Logo.svg/640px-Radio_Television_Hong_Kong_Logo.svg.png" group-title="0-Radio#华语",香港电台第四台
 https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/master.m3u8
+#EXTINF:-1 group-title="0-Radio#华语",香港电台第四台·音乐
+https://rthkaudio4-lh.akamaihd.net/i/radio4_1@355867/master.m3u8
 #EXTINF:-1 tvg-id="香港电台香港之声" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Radio_Television_Hong_Kong_Logo.svg/640px-Radio_Television_Hong_Kong_Logo.svg.png" group-title="0-Radio#华语",香港电台香港之声
 https://rthkradiocnrhk-live.akamaized.net/hls/live/2046111/radiocnrhk/master.m3u8
 #EXTINF:-1 group-title="1-Radio#Music",24/7 Blues Radio -London
@@ -683,8 +691,6 @@ http://live.xmcdn.com/live/812/64.m3u8
 http://ls.qingting.fm/live/5009.m3u8
 #EXTINF:-1 group-title="4-Radio#音乐",青海交通音乐广播 FM97.2
 http://live.xmcdn.com/live/1825/64.m3u8
-#EXTINF:-1 group-title="4-Radio#音乐",香港电台第四台·音乐
-https://rthkaudio4-lh.akamaihd.net/i/radio4_1@355867/master.m3u8
 #EXTINF:-1 group-title="4-Radio#音乐",鹤壁交通音乐广播 FM93.5
 http://ls.qingting.fm/live/3032681.m3u8
 #EXTINF:-1 group-title="4-Radio#音乐",鹤壁交通音乐广播 FM93.5
@@ -765,12 +771,6 @@ http://ls.qingting.fm/live/4885.m3u8
 http://live.xmcdn.com/live/870/64.m3u8
 #EXTINF:-1 tvg-logo="https://live.fanmingming.com/radio/My%20Radio.png" group-title="6-Radio#中国",My Radio
 https://stream.hndt.com/live/yingshi/playlist.m3u8
-#EXTINF:-1 group-title="6-Radio#中国",RFI法国国际广播电台
-http://rfichinois96k.ice.infomaniak.ch/rfichinois-96k.mp3
-#EXTINF:-1 group-title="6-Radio#中国",RFI法国国际广播电台
-http://live02.rfi.fr/rfichinois-96k.mp3
-#EXTINF:-1 group-title="6-Radio#中国",RFI法国国际广播电台
-http://live02.rfi.fr/rfienchinois-64.mp3
 #EXTINF:-1 group-title="6-Radio#中国",万州交通广播
 http://live.xmcdn.com/live/1679/64.m3u8
 #EXTINF:-1 group-title="6-Radio#中国",万州综合广播
