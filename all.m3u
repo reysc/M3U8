@@ -143,8 +143,6 @@ http://source07.v.news.cn/live/CNC_EN/playlist.m3u8
 http://39.135.138.59:18890/PLTV/88888910/224/3221225907/index.m3u8
 #EXTINF:-1 group-title="groupName=国内",CGTN
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
-#EXTINF:-1 group-title="groupName=国内",CGTN
-https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 #EXTINF:-1 group-title="groupName=国内",CGTN Documentary
 http://39.135.138.59:18890/PLTV/88888910/224/3221225645/index.m3u8
 #EXTINF:-1 group-title="groupName=国内",纪实人文
@@ -439,7 +437,7 @@ https://rthkvod2022.akamaized.net/mp4/tv/2021/THKCCT2021M06000076.smil/master.m3
 https://rthkaod2022.akamaized.net/m4a/radio/archive/pth/ezone2020/m4a/20221104.m4a/master.m3u8
 #EXTINF:-1 ,东森新闻
 http://seb.sason.top/sc/dsxw_fhd.m3u8
-#EXTINF:-1 ,东森美洲
+#EXTINF:-1 ,华夏电视台
 http://38.64.72.148:80/hls/modn/list/2026/chunklist0.m3u8
 #EXTINF:-1 ,Celestial Classic 天映经典 (Celestial Classic Movies) (Indonesian Subtitle) (576p)
 http://210.210.155.37/qwr9ew/s/s31/index.m3u8
@@ -489,10 +487,6 @@ http://211.73.19.201/live/AB167E56-808C-81D4-6471-76DC400D5192.m3u8?fmt=x264_120
 https://btsu4k5-hisng.cdn.hinet.net/live/pool/btsLive2/hievent-hls/btsLive2.m3u8
 #EXTINF:-1 ,佛卫慈悲台
 https://btsu4k5-hisng.cdn.hinet.net/live/pool/btsLive2/hievent-hls/btsLive2-video=2000000-audio_AACL_und_64000_34=64000.m3u8
-#EXTINF:-1 ,佛卫慈悲台
-http://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/playlist.m3u8
-#EXTINF:-1 ,佛卫慈悲台
-http://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/chunklist.m3u8
 #EXTINF:-1 ,唯心+電視
 http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 #EXTINF:-1 ,GoodTV 真情部落

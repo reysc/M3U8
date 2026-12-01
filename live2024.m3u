@@ -791,8 +791,6 @@ http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist.m3u8
 https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8
 #EXTINF:-1 group-title="TV#Japan",Shop Channel
 http://stream1.shopch.jp/HLS/out2/prog_index.m3u8
-#EXTINF:-1 group-title="TV#Japan",日本TBS NEWS
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV45.m3u8
 #EXTINF:-1 group-title="TV#Korea" tvg-id="ArirangTV" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/ArirangTV.png",Arirang阿里郎
 http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
 #EXTINF:-1 group-title="TV#Korea",CJ OnStyle
@@ -815,8 +813,6 @@ http://mytv.dothome.co.kr/ch/catv/6.php
 http://mytv.dothome.co.kr/ch/catv/5.php
 #EXTINF:-1 group-title="TV#Korea",KBS LiveCam DokDo
 http://kbs-dokdo.gscdn.com/dokdo_300/dokdo_300.stream/playlist.m3u8
-#EXTINF:-1 group-title="TV#Korea",KBS NEWS
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV61.m3u8
 #EXTINF:-1 group-title="TV#Korea",KBS Story
 http://mytv.dothome.co.kr/ch/catv/4.php
 #EXTINF:-1 group-title="TV#Korea",KCTV 광주
@@ -829,8 +825,6 @@ http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
 https://media.joycorp.co.kr:4443/live/live_720p/playlist.m3u8
 #EXTINF:-1 group-title="TV#Korea",TBS Seoul
 https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
-#EXTINF:-1 group-title="TV#Korea",The K-POP
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV16.m3u8
 #EXTINF:-1 group-title="TV#Korea",국방国防TV
 http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8
 #EXTINF:-1 group-title="TV#Music",Retro
@@ -841,26 +835,12 @@ http://de1se01.v2beat.live/chunks.m3u8
 https://shls-wanasah-prod-dub.shahid.net/out/v1/c84ef3128e564b74a6a796e8b6287de6/index.m3u8
 #EXTINF:-1 group-title="TV#国际" tvg-id="Deluxe Lounge HD" tvg-logo="https://www.ifcmedia.sk/wp-content/uploads/2024/07/Deluxe_Lounge.png",Deluxe Lounge HD
 https://d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com/v1/master/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/live-prod/9a087b26-8be4-11eb-a7de-bacfe1f83627/0/master.m3u8?country=DE&optout=0&uid=749544ec3d9a45d48c600d03cac91dfd&vendor=philips&checkedby:iptvcat.com
-#EXTINF:-1 group-title="TV#海外",ABC NEWS
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV24.m3u8
 #EXTINF:-1 group-title="TV#海外",Al Horreya TV
 http://media.smc-host.com:1935/alhorreya.tv/_definst_/mp4:alhorreya3/playlist.m3u8?checkedby:iptvcat.com
-#EXTINF:-1 group-title="TV#海外",ANN NEWS
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV15.m3u8
 #EXTINF:-1 group-title="TV#海外" tvg-id="ANTV HD",ANTV越南公共安全电视台
 http://antvlive.ab5c6921.cdnviet.com/antv/playlist.m3u8
-#EXTINF:-1 group-title="TV#海外",ASTRO AWANI
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV27.m3u8
 #EXTINF:-1 group-title="TV#海外",BBC America
 https://uni8rtmp.tulix.tv/cfntv/cfntv/playlist.m3u8
-#EXTINF:-1 group-title="TV#海外",CBN NEWS
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV33.m3u8
-#EXTINF:-1 group-title="TV#海外" tvg-id="DW" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/DW.png",DW NEWS
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV08.m3u8
-#EXTINF:-1 group-title="TV#海外" tvg-id="france24" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/france24.png",FRANCE 24
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV38.m3u8
-#EXTINF:-1 group-title="TV#海外",INDIA TODAY
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV36.m3u8
 #EXTINF:-1 group-title="TV#海外",XTR加东台
 https://live.ntdtv.com/mllive860/playlist.m3u8
 #EXTINF:-1 group-title="TV#海外",XTR加西台
@@ -881,8 +861,6 @@ https://live-hls-aje-ak.getaj.net/AJE/01.m3u8?zshijd
 http://119.77.96.184:1935/chn05/chn05/chunklist_w644291506.m3u8
 #EXTINF:-1 group-title="TV#华语",RTHK31
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/stream5/streamPlaylist.m3u8
-#EXTINF:-1 group-title="TV#华语",RTHK31
-https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 group-title="TV#华语",RTHK32
 https://rthktv32-vos-live.akamaized.net/Content/HLS/Live/channel(rthk_ch32)/index.m3u8
 #EXTINF:-1 group-title="TV#华语",RTHK32
@@ -891,54 +869,18 @@ https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/stream5/streamPlay
 http://ptmirror3.passiontimes.hk/hls3/582000/stream.m3u8
 #EXTINF:-1 group-title="TV#华语",香港面包台
 https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
-#EXTINF:-1 group-title="TV#台灣",EF运通
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV06.m3u8
-#EXTINF:-1 group-title="TV#台灣",HOY TV
-https://hoytv-live-stream.hoy.tv/ch77/index-fhd.m3u8
-#EXTINF:-1 group-title="TV#台灣",HOY国际财经
-https://hoytv-live-stream.hoy.tv/ch76/va2-index.m3u8
-#EXTINF:-1 group-title="TV#台灣",HOY资讯台
-https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
-#EXTINF:-1 group-title="TV#台灣",Taiwan+
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV78.m3u8
 #EXTINF:-1 group-title="TV#台灣",TVBS
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 group-title="TV#台灣",TVBS新闻
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV31.m3u8
 #EXTINF:-1 group-title="TV#台灣",TVBS亚洲
 http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8
-#EXTINF:-1 group-title="TV#台灣",东森财经新闻
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV03.m3u8
 #EXTINF:-1 group-title="TV#台灣",东森美洲
 http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8
 #EXTINF:-1 group-title="TV#台灣",国会频道1
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV56.m3u8
-#EXTINF:-1 group-title="TV#台灣",国会频道1
 http://61.58.60.230:9319/live/123.m3u8
-#EXTINF:-1 group-title="TV#台灣",国会频道2
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV57.m3u8
-#EXTINF:-1 group-title="TV#台灣",寰宇新闻
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV02.m3u8
-#EXTINF:-1 group-title="TV#台灣",民视新闻
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV17.m3u8
 #EXTINF:-1 group-title="TV#台灣",民视新闻
 http://38.64.72.148/hls/modn/list/4012/chunklist0.m3u8
-#EXTINF:-1 group-title="TV#台灣" tvg-id="三立新闻台" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/SETNews.png",三立NEWS
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV01.m3u8
-#EXTINF:-1 group-title="TV#台灣",三立NEWS+
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8
 #EXTINF:-1 group-title="TV#台灣",台视新闻
 http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
-#EXTINF:-1 group-title="TV#台灣" tvg-id="中视新闻" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/中视新闻.png",中视新闻
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV09.m3u8
-#EXTINF:-1 group-title="TV#台灣",中天新闻
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV28.m3u8
-#EXTINF:-1 group-title="TV#台灣",中天新闻2台
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV49.m3u8
-#EXTINF:-1 group-title="TV#臺港娛樂",天才冲冲冲
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV26.m3u8
-#EXTINF:-1 group-title="TV#臺港娛樂",信大
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV07.m3u8
 #EXTINF:-1 group-title="TV#游戏",「虎牙」UFC
 https://tv.iill.top/huya/880223
 #EXTINF:-1 group-title="TV#游戏",「虎牙」王者荣耀-1
@@ -967,14 +909,8 @@ https://pulltv2.wanfudaluye.com/live/tv2.m3u8
 https://pulltv1.wanfudaluye.com/live/tv2.m3u8
 #EXTINF:-1 group-title="TV#宗教",安琪TV
 https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
-#EXTINF:-1 group-title="TV#宗教" tvg-id="佛卫慈悲台",佛卫慈悲台
-http://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/playlist.m3u8
-#EXTINF:-1 group-title="TV#宗教" tvg-id="佛卫慈悲台",佛卫慈悲台
-http://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/chunklist.m3u8?fbclid=IwAR0tOOH5nMOCvkCFTXbHgyO6P95nuOS3MNCfYDflXYkqsUVGfApmPOLWeR0
 #EXTINF:-1 group-title="TV#宗教" tvg-id="人间卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/BeautifulLife.png",人间卫视
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w614428743.m3u8
-#EXTINF:-1 group-title="TV#宗教" tvg-id="人间卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/BeautifulLife.png",人间卫视
-http://61.216.67.119:1935/lifetv/lifetv.stream/manifest.mpd
 #EXTINF:-1 group-title="TV#宗教" tvg-id="人间卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/BeautifulLife.png",人间卫视
 http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
 #EXTINF:-1 group-title="TV#宗教" tvg-id="生命电视台" tvg-logo="https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/348495412_187462063801684_4328089658422070976_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=lgDFx-hC9-0Q7kNvgFMTkli&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=AQVTwLzziiudinI3RD8AkjY&oh=00_AYCRDcZ6bDhCjt6CCpo-WCHa3YGYSlwGbm3iknaTXe_MRw&oe=67684028",生命电视台

@@ -1,26 +1,6 @@
 #EXTM3U
-#EXTINF:-1 group-title="CCTV",CCTV_4K
-https://epg.pw/stream/d927980725ee233b8b989e637788d4f9551c5f841300d015a8afb274aaf80ab4.ctv
-#EXTINF:-1 group-title="CCTV",CCTV_4K
-https://epg.pw/stream/b44e4515b1326987d183c6ec4f8ef4247fb4d5cfd621442f6714c0bf46a40dc8.m3u8
-#EXTINF:-1 group-title="CCTV",CGTN
-https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 #EXTINF:-1 group-title="CCTV",CGTN
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
-#EXTINF:-1 group-title="华语",EF运通
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV06.m3u8
-#EXTINF:-1 group-title="华语",HOY TV
-http://uc6.i-cable.com/live_freedirect/opentvhd001_h.live/playlist.m3u8
-#EXTINF:-1 group-title="华语",HOY TV
-https://hoytv-live-stream.hoy.tv/ch77/index-fhd.m3u8
-#EXTINF:-1 group-title="华语",HOY78
-http://r.jdshipin.com/XIjta
-#EXTINF:-1 group-title="华语",HOY国际财经
-https://hoytv-live-stream.hoy.tv/ch76/va2-index.m3u8
-#EXTINF:-1 group-title="华语",HOY资讯台
-https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
-#EXTINF:-1 group-title="华语",RTHK31
-https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 group-title="华语",TVBS
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 group-title="华语",TVBS亚洲
@@ -29,10 +9,6 @@ http://38.64.72.148:80/hls/modn/list/4005/chunklist1.m3u8
 http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8
 #EXTINF:-1 group-title="华语",TVBS亚洲
 http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8
-#EXTINF:-1 group-title="华语",TVBS新闻
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV31.m3u8
-#EXTINF:-1 group-title="华语",Taiwan+
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV78.m3u8
 #EXTINF:-1 group-title="华语",XTR中国台
 https://live.ntdtv.com/cnlive900/playlist.m3u8
 #EXTINF:-1 group-title="华语",XTR亚太台
@@ -45,26 +21,14 @@ https://live.ntdtv.com/cwlive220/playlist.m3u8
 https://ntd02.akamaized.net/HD-NY/index.m3u8
 #EXTINF:-1 group-title="华语",XTR美西台
 https://live.ntdtv.com/uwlive990/playlist.m3u8
-#EXTINF:-1 tvg-id="三立新闻台" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/SETNews.png" group-title="华语",三立NEWS
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV01.m3u8
-#EXTINF:-1 group-title="华语",三立NEWS+
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8
 #EXTINF:-1 group-title="华语",世新综合
 http://61.58.60.230:9319/live/49.m3u8
 #EXTINF:-1 group-title="华语",东森美洲
 http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8
-#EXTINF:-1 group-title="华语",东森美洲
+#EXTINF:-1 group-title="华语",华夏电视台
 http://38.64.72.148:80/hls/modn/list/2026/chunklist0.m3u8
 #EXTINF:-1 group-title="华语",东森美洲
 http://38.64.72.148:80/hls/modn/list/2015/chunklist1.m3u8
-#EXTINF:-1 group-title="华语",东森财经新闻
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV03.m3u8
-#EXTINF:-1 group-title="华语",中天新闻
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV28.m3u8
-#EXTINF:-1 group-title="华语",中天新闻2台
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV49.m3u8
-#EXTINF:-1 tvg-id="中视新闻" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/中视新闻.png" group-title="华语",中视新闻
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV09.m3u8
 #EXTINF:-1 group-title="华语",台视新闻
 http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8
 #EXTINF:-1 group-title="华语",台视新闻
@@ -77,14 +41,6 @@ http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
 http://61.58.60.230:9319/live/100.m3u8
 #EXTINF:-1 group-title="华语",国会频道1
 http://61.58.60.230:9319/live/123.m3u8
-#EXTINF:-1 group-title="华语",国会频道1
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV56.m3u8
-#EXTINF:-1 group-title="华语",国会频道2
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV57.m3u8
-#EXTINF:-1 group-title="华语",国际财经台
-http://uc6.i-cable.com/live_freedirect/opentvhd002_h.live/playlist.m3u8
-#EXTINF:-1 group-title="华语",寰宇新闻
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV02.m3u8
 #EXTINF:-1 group-title="华语",新唐人亚太台
 https://live.ntdtv.com/aplive200/playlist.m3u8
 #EXTINF:-1 group-title="华语",新唐人加东台
@@ -95,14 +51,6 @@ https://live.ntdtv.com/cwlive220/playlist.m3u8
 https://ntd02.akamaized.net/HD-NY/index.m3u8
 #EXTINF:-1 group-title="华语",新唐人美西台
 https://live.ntdtv.com/uwlive990/playlist.m3u8
-#EXTINF:-1 group-title="华语",有线新闻台
-http://cm61-10-2-143.hkcable.com.hk/live_freedirect/freehd209_h.live/playlist.m3u8
-#EXTINF:-1 group-title="华语",有线新闻台
-http://61.10.2.140:80/live_freedirect/freehd209_h.live/chunklist_w135209556.m3u8
-#EXTINF:-1 group-title="华语",有线新闻台
-https://uc6.i-cable.com/live_freedirect/freehd209_h.live/playlist.m3u8
-#EXTINF:-1 group-title="华语",有线财经资讯台
-https://uc6.i-cable.com/live_freedirect/freehd208_h.live/playlist.m3u8
 #EXTINF:-1 group-title="华语",民视新闻
 http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
 #EXTINF:-1 group-title="华语",民视新闻
@@ -111,48 +59,12 @@ http://38.64.72.148:80/hls/modn/list/4012/chunklist0.m3u8
 http://38.64.72.148/hls/modn/list/4012/chunklist0.m3u8
 #EXTINF:-1 group-title="华语",民视新闻
 http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
-#EXTINF:-1 group-title="华语",民视新闻
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV17.m3u8
-#EXTINF:-1 group-title="华语",港台电视31
-https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 group-title="华语",热血时报TV
 http://ptmirror3.passiontimes.hk/hls3/stream.m3u8
-#EXTINF:-1 group-title="华语",翡翠台
-http://r.jdshipin.com/62WM7
 #EXTINF:-1 group-title="华语",耀才财经
 https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
-#EXTINF:-1 group-title="华语",香港電台RTHK31
-https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/index_810_av-p.m3u8
 #EXTINF:-1 group-title="华语",香港面包台
 https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
-#EXTINF:-1 group-title="臺港娛樂",信大
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV07.m3u8
-#EXTINF:-1 group-title="臺港娛樂",天才冲冲冲
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV26.m3u8
-#EXTINF:-1 group-title="音乐",王菲-容易受伤的女人(国语)
-http://vodcdn.video.taobao.com/oss/ali-video/84722d96b62883dafdcc154afbf0bb03/video.m3u8
-#EXTINF:-1 group-title="音乐",王菲-容易受伤的女人(粤语)
-http://vodcdn.video.taobao.com/oss/ali-video/ed5aed790e002b229c9a8870e900f985/video.m3u8
-#EXTINF:-1 group-title="音乐",王菲-执迷不悔
-http://vodcdn.video.taobao.com/oss/ali-video/15bf7da88b44048edaabe73d6b17c00b/video.m3u8
-#EXTINF:-1 group-title="音乐",王菲-爱与痛的边缘
-http://vodcdn.video.taobao.com/oss/ali-video/f5e79c70df75bdccf2714ed788764f58/video.m3u8
-#EXTINF:-1 group-title="音乐",王菲-笑忘书
-http://vodcdn.video.taobao.com/oss/taobao-ugc/fb7718e75857465eb179e83c8fc45464/1491461356/video.m3u8.m3u8
-#EXTINF:-1 group-title="音乐",舞迷心窍
-http://play-radio-stream3.hndt.com/now/WBhgSD3A/playlist.m3u8
-#EXTINF:-1 group-title="音乐",陈慧娴-人生何处不相逢
-http://vodcdn.video.taobao.com/oss/ali-video/e45ed62546d055938577994f0c16d2e0/video.m3u8
-#EXTINF:-1 group-title="音乐",陈慧娴-千千阙歌
-http://vodcdn.video.taobao.com/oss/ali-video/8f45a35108ebe1b1951d2936007e3cd0/video.m3u8
-#EXTINF:-1 group-title="音乐",陈慧娴-孤单背影
-http://vodcdn.video.taobao.com/oss/ali-video/092bc3fac8ea013544a1dda61de41e58/video.m3u8
-#EXTINF:-1 group-title="音乐",陈慧娴-归来吧
-http://vodcdn.video.taobao.com/oss/ali-video/c89589fd5809cf6e2f1a4d7a52023733/video.m3u8
-#EXTINF:-1 group-title="音乐",陈慧娴-红茶馆
-http://vodcdn.video.taobao.com/oss/ali-video/22ecb463b2e44875b1fa78090d0ffd4e/1460015776/video.m3u8.m3u8
-#EXTINF:-1 group-title="音乐",陈慧娴-跳舞街
-http://vodcdn.video.taobao.com/oss/ali-video/5e463c16339f3dd6839e6a7d2074915c/video.m3u8
 #EXTINF:-1 group-title="宗教",BBS 불교 방송
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist.m3u8
 #EXTINF:-1 tvg-id="GOODTV15台(综合台)" tvg-logo="https://www.goodtv.tv/_nuxt/img/colored.711584b.png" group-title="宗教",GOODTV15台(综合台)
@@ -180,19 +92,7 @@ http://live.streamingfast.net/osmflivech2.m3u8
 #EXTINF:-1 tvg-id="人间卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/BeautifulLife.png" group-title="宗教",人间卫视
 http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
 #EXTINF:-1 tvg-id="人间卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/BeautifulLife.png" group-title="宗教",人间卫视
-http://61.216.67.119:1935/lifetv/lifetv.stream/manifest.mpd
-#EXTINF:-1 tvg-id="人间卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/BeautifulLife.png" group-title="宗教",人间卫视
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w614428743.m3u8
-#EXTINF:-1 tvg-id="佛卫慈悲台" group-title="宗教",佛卫慈悲台
-http://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/chunklist.m3u8?fbclid=IwAR0tOOH5nMOCvkCFTXbHgyO6P95nuOS3MNCfYDflXYkqsUVGfApmPOLWeR0
-#EXTINF:-1 group-title="宗教",佛卫慈悲台
-http://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/chunklist.m3u8
-#EXTINF:-1 group-title="宗教",佛卫慈悲台
-http://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/playlist.m3u8
-#EXTINF:-1 group-title="宗教",佛陀
-http://js1.amtb.cn/liveedge/_definst_/livetv/chunklist.m3u8
-#EXTINF:-1 group-title="宗教",佛陀
-https://js1.amtb.cn/liveedge/_definst_/livetv/playlist.m3u8
 #EXTINF:-1 group-title="宗教",净空老法师讲经直播台(台湾线路)
 https://tw1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
 #EXTINF:-1 group-title="宗教",净空老法师讲经直播台(大陆线路)
@@ -249,20 +149,12 @@ http://uni6rtmp.tulix.tv/nrbnetwork/myStream.sdp/playlist.m3u8
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist_w1403706733.m3u8
 #EXTINF:-1 group-title="宗教",韩国BBS佛教广播
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
-#EXTINF:-1 group-title="宗教",香港佛陀教育协会(大陆线路)
-http://js1.amtb.cn/liveedge/_definst_/livetv/playlist.m3u8
 #EXTINF:-1 group-title="宗教",香港佛陀教育协会(欧美线路)
 http://de1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
-#EXTINF:-1 group-title="外语",ABC NEWS
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV24.m3u8
-#EXTINF:-1 group-title="外语",ANN NEWS
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV15.m3u8
 #EXTINF:-1 group-title="外语",ANTV
 http://antvlive.ab5c6921.cdnviet.com/antv/playlist.m3u8
 #EXTINF:-1 tvg-id="ANTV HD" group-title="外语",ANTV越南公共安全电视台
 http://antvlive.ab5c6921.cdnviet.com/antv/playlist.m3u8
-#EXTINF:-1 group-title="外语",ASTRO AWANI
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV27.m3u8
 #EXTINF:-1 group-title="外语",Afrobeats 24/7
 https://stream.ecable.tv/afrobeats/index.m3u8
 #EXTINF:-1 group-title="外语",Al Horreya TV
@@ -275,34 +167,24 @@ http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/
 https://uni8rtmp.tulix.tv/cfntv/cfntv/playlist.m3u8
 #EXTINF:-1 group-title="外语",Bloomberg TV
 https://www.bloomberg.com/media-manifest/streams/phoenix-us.m3u8
-#EXTINF:-1 group-title="外语",CBN NEWS
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV33.m3u8
 #EXTINF:-1 group-title="外语",CJ OnStyle
 https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8
 #EXTINF:-1 group-title="外语",CJ OnStyle Plus
 https://live-ch2.cjonstyle.net/cjosplus/live2/playlist.m3u8
 #EXTINF:-1 group-title="外语",CNA(Channel NewsAsia)
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-#EXTINF:-1 tvg-id="DW" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/DW.png" group-title="外语",DW NEWS
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV08.m3u8
 #EXTINF:-1 group-title="外语",EBS 키즈
 http://ebsonairios.ebs.co.kr/ebsutablet500k/_definst_/tablet500k/chunklist_w1965791004.m3u8?zshijd
 #EXTINF:-1 group-title="外语",EBS+ 1
 http://ebsonairios.ebs.co.kr/plus1tablet500k/tablet500k/plus1tablet500k.index.m3u8
-#EXTINF:-1 tvg-id="france24" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/france24.png" group-title="外语",FRANCE 24
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV38.m3u8
 #EXTINF:-1 tvg-id="FashionTV" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/faguoshishang.png" group-title="外语",Fashion 4K
 http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
 #EXTINF:-1 group-title="外语",GS Shop
 https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8
-#EXTINF:-1 group-title="外语",INDIA TODAY
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV36.m3u8
 #EXTINF:-1 group-title="外语",India Today
 https://feeds.intoday.in/hltapps/api/master.m3u8
 #EXTINF:-1 group-title="外语",KBS LiveCam DokDo
 http://kbs-dokdo.gscdn.com/dokdo_300/dokdo_300.stream/playlist.m3u8
-#EXTINF:-1 group-title="外语",KBS NEWS
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV61.m3u8
 #EXTINF:-1 group-title="外语",KCTV 광주
 http://119.77.96.184:1935/chn05/chn05/chunklist_w1306745753.m3u8
 #EXTINF:-1 group-title="外语",Korea TV
@@ -331,8 +213,6 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
 http://stream1.shopch.jp/HLS/out2/prog_index.m3u8
 #EXTINF:-1 group-title="外语",TBS Seoul
 https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
-#EXTINF:-1 group-title="外语",The K-POP
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV16.m3u8
 #EXTINF:-1 group-title="外语",乌克兰100% News
 http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
 #EXTINF:-1 group-title="外语",乌克兰100%News
@@ -405,8 +285,6 @@ http://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8
 http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 #EXTINF:-1 group-title="外语",斯洛伐克TV 8
 http://109.74.145.11:1935/tv8/mp4:tv8.stream_360p/chunklist_w974670813.m3u8
-#EXTINF:-1 group-title="外语",日本TBS NEWS
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV45.m3u8
 #EXTINF:-1 group-title="外语",日本购物1
 http://stream1.shopch.jp/HLS/out1/prog_index.m3u8
 #EXTINF:-1 group-title="外语",日本购物2
@@ -841,36 +719,6 @@ http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8
 http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8
 #EXTINF:-1 group-title="地方",龙游生活娱乐
 http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
-#EXTINF:-1 group-title="轮播",「电影」大卫贝肯倒霉特工熊
-https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/87f87ba569c147e3805f80e4844d2de9/1200.m3u8
-#EXTINF:-1 group-title="轮播",「电影」昆塔反转星球
-https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/3ccdecc7d6e341c1920ad4eac5d82f38/1200.m3u8
-#EXTINF:-1 group-title="轮播",「电影」棉花糖和云朵妈妈
-https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/d8ad434c6b08421a927557a4d98da65c/1200.m3u8
-#EXTINF:-1 group-title="轮播",「电影」熊出没变形记
-https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/1733da751de64e6e910abda889d87a26/1200.m3u8
-#EXTINF:-1 group-title="轮播",「电影」猪猪侠英雄猪少年
-https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/0f03b08bc7b042358144617000fd2931/1200.m3u8
-#EXTINF:-1 group-title="轮播",【虎牙】电影解说
-http://tx.hls.huya.com/huyalive/94525224-2583571962-11096357083652554752-3503038830-10057-A-0-1.m3u8
-#EXTINF:-1 group-title="轮播",养猫吧
-http://epg.112114.xyz/douyu/648814
-#EXTINF:-1 group-title="轮播",宋小宝
-http://epg.112114.xyz/douyu/9817729
-#EXTINF:-1 group-title="轮播",开心麻花
-http://epg.112114.xyz/douyu/9374862
-#EXTINF:-1 group-title="轮播",斗鱼电影1
-http://epg.112114.xyz/douyu/3637778
-#EXTINF:-1 group-title="轮播",斗鱼电影11
-http://epg.112114.xyz/douyu/20415
-#EXTINF:-1 group-title="轮播",斗鱼电影13
-http://epg.112114.xyz/douyu/747764
-#EXTINF:-1 group-title="轮播",斗鱼电影14
-http://epg.112114.xyz/douyu/85894
-#EXTINF:-1 group-title="轮播",斗鱼电影15
-http://epg.112114.xyz/douyu/122402
-#EXTINF:-1 group-title="轮播",斗鱼电影5
-http://epg.112114.xyz/douyu/1226741
 #EXTINF:-1 tvg-id="春晚1983" tvg-logo="https://img.whalenas.com:283/file/cw.png" group-title="轮播",春晚1983
 https://vd2.bdstatic.com/mda-nmgf0aiczefpbjyv/360p/h264/1671273368681637465/mda-nmgf0aiczefpbjyv.mp4
 #EXTINF:-1 tvg-id="春晚1984" tvg-logo="https://img.whalenas.com:283/file/cw.png" group-title="轮播",春晚1984
@@ -885,12 +733,6 @@ https://txmov2.a.kwimgs.com/bs3/video-hls/5216575810935394655_hlsb.m3u8
 http://txmov2.a.kwimgs.com/upic/2022/01/31/16/BMjAyMjAxMzExNjAwMTVfNDAzMDAxOTlfNjYyNzMyNzQ2OTlfMF8z_b_Be477b27b9ce655d2372df56a5a3d96ef.mp4
 #EXTINF:-1 tvg-id="春晚2022" tvg-logo="https://img.whalenas.com:283/file/cw.png" group-title="轮播",春晚2022
 http://txmov2.a.kwimgs.com/upic/2022/02/01/11/BMjAyMjAyMDExMTEwMjNfNDAzMDAxOTlfNjYzNzA4MTk4NzNfMF8z_b_B898cc7ddd0025bf54ddb18ec1f723c84.mp4
-#EXTINF:-1 group-title="轮播",赵本山
-http://epg.112114.xyz/douyu/9817716
-#EXTINF:-1 group-title="轮播",超高清电影
-http://r.jdshipin.com/5DWJk
-#EXTINF:-1 group-title="景观",斗鱼云旅行1
-http://epg.112114.xyz/douyu/9257160
 #EXTINF:-1 tvg-id="A1中文电台" tvg-logo="https://admin.a1chineseradio.ca/wp-content/uploads/2018/04/a1_logo.jpg" group-title="0-Radio#华语",A1中文电台
 http://s2.voscast.com:9530/;
 #EXTINF:-1 tvg-id="CityFM|城市广播" group-title="0-Radio#华语",CityFM|城市广播
