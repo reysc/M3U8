@@ -1,1 +1,1079 @@
-
+#EXTM3U
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-logo="" group-title="01#央视",CCTV-8K
+http://192.151.150.154/live/cctv8k.m3u8
+#EXTINF:-1 tvg-id="CCTV-1" tvg-logo="" group-title="01#央视",CCTV-1
+http://74.91.26.218:82/live/cctv1hd.m3u8
+#EXTINF:-1 tvg-id="CCTV+ 2" tvg-logo="" group-title="01#央视",CCTV+ 2
+https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV-2" tvg-logo="" group-title="01#央视",CCTV-2
+http://74.91.26.218:82/live/cctv2hd.m3u8
+#EXTINF:-1 tvg-id="CCTV-3" tvg-logo="" group-title="01#央视",CCTV-3
+http://74.91.26.218:82/live/cctv3hd.m3u8
+#EXTINF:-1 tvg-id="CCTV-4 America" tvg-logo="" group-title="01#央视",CCTV-4 America
+https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
+#EXTINF:-1 tvg-id="CCTV-4 Asia" tvg-logo="" group-title="01#央视",CCTV-4 Asia
+http://74.91.26.218:82/live/cctv4hd.m3u8
+#EXTINF:-1 tvg-id="CCTV-4 Europe" tvg-logo="" group-title="01#央视",CCTV-4 Europe
+https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV-4 Europe" tvg-logo="" group-title="01#央视",CCTV-4 Europe
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV-6" tvg-logo="" group-title="01#央视",CCTV-6
+http://198.204.240.250:82/live/cctv6.m3u8
+#EXTINF:-1 tvg-id="CCTV-6" tvg-logo="" group-title="01#央视",CCTV-6
+http://69.30.245.50/live/cctv6.m3u8
+#EXTINF:-1 tvg-id="CCTV-7" tvg-logo="" group-title="01#央视",CCTV-7
+http://74.91.26.218:82/live/cctv7hd.m3u8
+#EXTINF:-1 tvg-id="CCTV-8" tvg-logo="" group-title="01#央视",CCTV-8
+http://74.91.26.218:82/live/cctv8hd.m3u8
+#EXTINF:-1 tvg-id="CCTV-10" tvg-logo="" group-title="01#央视",CCTV-10
+http://74.91.26.218:82/live/cctv10hd.m3u8
+#EXTINF:-1 tvg-id="CCTV-10" tvg-logo="" group-title="01#央视",CCTV-10
+https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
+#EXTINF:-1 tvg-id="CCTV-11" tvg-logo="" group-title="01#央视",CCTV-11
+http://74.91.26.218:82/live/cctv11hd.m3u8
+#EXTINF:-1 tvg-id="CCTV-12" tvg-logo="" group-title="01#央视",CCTV-12
+http://74.91.26.218:82/live/cctv12hd.m3u8
+#EXTINF:-1 tvg-id="CCTV-13" tvg-logo="" group-title="01#央视",CCTV-13
+http://74.91.26.218:82/live/cctv13hd.m3u8
+#EXTINF:-1 tvg-id="CCTV-14" tvg-logo="" group-title="01#央视",CCTV-14
+http://74.91.26.218:82/live/cctv14hd.m3u8
+#EXTINF:-1 tvg-id="CCTV-15" tvg-logo="" group-title="01#央视",CCTV-15
+http://74.91.26.218:82/live/cctv15hd.m3u8
+#EXTINF:-1 tvg-id="CCTV-16" tvg-logo="" group-title="01#央视",CCTV-16
+http://74.91.26.218:82/live/cctv16hd.m3u8
+#EXTINF:-1 tvg-id="CCTV-17" tvg-logo="" group-title="01#央视",CCTV-17
+http://74.91.26.218:82/live/cctv17hd.m3u8
+#EXTINF:-1 tvg-id="CCTV-Billiards" tvg-logo="" group-title="01#央视",CCTV-Billiards
+http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTV-Culture of Quality" tvg-logo="" group-title="01#央视",CCTV-Culture of Quality
+http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTV-Golf & Tennis" tvg-logo="" group-title="01#央视",CCTV-Golf & Tennis
+http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTV-Health" tvg-logo="" group-title="01#央视",CCTV-Health
+http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTV-Nostalgia Theater" tvg-logo="" group-title="01#央视",CCTV-Nostalgia Theater
+http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTV-Storm Football" tvg-logo="" group-title="01#央视",CCTV-Storm Football
+http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTV-Storm Music" tvg-logo="" group-title="01#央视",CCTV-Storm Music
+http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTV-Storm Theater" tvg-logo="" group-title="01#央视",CCTV-Storm Theater
+http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTV-The First Theater" tvg-logo="" group-title="01#央视",CCTV-The First Theater
+http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTV-Weapon & Technology" tvg-logo="" group-title="01#央视",CCTV-Weapon & Technology
+http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTV-World Geography" tvg-logo="" group-title="01#央视",CCTV-World Geography
+http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="Ando TV" tvg-logo="" group-title="02#卫视",Ando TV
+http://play.kankanlive.com/live/1711956137852982.m3u8
+#EXTINF:-1 tvg-id="Anhui TV" tvg-logo="" group-title="02#卫视",Anhui TV
+https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
+#EXTINF:-1 tvg-id="Guangdong Satellite TV" tvg-logo="" group-title="02#卫视",Guangdong Satellite TV
+https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
+#EXTINF:-1 tvg-id="Hebei TV" tvg-logo="" group-title="02#卫视",Hebei TV
+https://event.pull.hebtv.com/live/live101.m3u8
+#EXTINF:-1 tvg-id="Hunan TV" tvg-logo="" group-title="02#卫视",Hunan TV
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 tvg-id="Kangba TV" tvg-logo="" group-title="02#卫视",Kangba TV
+http://110.185.237.164:8888/hls/30/index.m3u8
+#EXTINF:-1 tvg-id="Nei Monggol TV" tvg-logo="" group-title="02#卫视",Nei Monggol TV
+https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
+#EXTINF:-1 tvg-id="Xizang TV Chinese" tvg-logo="" group-title="02#卫视",Xizang TV Chinese
+https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
+#EXTINF:-1 tvg-id="Xizang TV Tibetan" tvg-logo="" group-title="02#卫视",Xizang TV Tibetan
+http://php.jdshipin.com:8880/xztv.php?id=zy
+#EXTINF:-1 tvg-id="Xizang TV Tibetan" tvg-logo="" group-title="02#卫视",Xizang TV Tibetan
+https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
+#EXTINF:-1 tvg-id="Yanbian Cinese Comprehensive Channel" tvg-logo="" group-title="02#卫视",Yanbian Cinese Comprehensive Channel
+https://srs.iybtv.cn/video/YBTV11/index.m3u8
+#EXTINF:-1 tvg-id="Zhejiang International Channel" tvg-logo="" group-title="02#卫视",Zhejiang International Channel
+https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
+#EXTINF:-1 tvg-id="Channel 8" tvg-logo="" group-title="03#华语",Channel 8
+https://cdn.qd.je/163189/ch8
+#EXTINF:-1 tvg-id="Channel U" tvg-logo="" group-title="03#华语",Channel U
+https://cdn.qd.je/163189/chu
+#EXTINF:-1 tvg-id="Hakka TV" tvg-logo="" group-title="03#华语",Hakka TV
+https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
+#EXTINF:-1 tvg-id="meWATCH LIVE 1" tvg-logo="" group-title="03#华语",meWATCH LIVE 1
+https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
+#EXTINF:-1 tvg-id="RTHK TV 31" tvg-logo="" group-title="03#华语",RTHK TV 31
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 tvg-id="Taiwan Indigenous TV" tvg-logo="" group-title="03#华语",Taiwan Indigenous TV
+https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+#EXTINF:-1 tvg-id="TTV News" tvg-logo="" group-title="03#华语",TTV News
+https://live.wcetv.com/hls/master-ttvnews.m3u8
+#EXTINF:-1 tvg-id="TV BRICS Chinese" tvg-logo="" group-title="03#华语",TV BRICS Chinese
+https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
+#EXTINF:-1 tvg-id="VoA TV China" tvg-logo="" group-title="03#华语",VoA TV China
+https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
+#EXTINF:-1 tvg-id="9X Jalwa" tvg-logo="" group-title="04#音乐",9X Jalwa
+https://fta.ektv.in/live/161/master.m3u8
+#EXTINF:-1 tvg-id="9XM" tvg-logo="" group-title="04#音乐",9XM
+https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8
+#EXTINF:-1 tvg-id="9X Tashan" tvg-logo="" group-title="04#音乐",9X Tashan
+http://107.167.16.138/9xtashan/index.m3u8?token=test
+#EXTINF:-1 tvg-id="FMTV" tvg-logo="" group-title="04#音乐",FMTV
+https://s2.tvdatta.com:3307/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="Movie Music by Stingray" tvg-logo="" group-title="04#音乐",Movie Music by Stingray
+https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="MTV Live" tvg-logo="" group-title="04#音乐",MTV Live
+http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+#EXTINF:-1 tvg-id="Now 70s" tvg-logo="" group-title="04#音乐",Now 70s
+https://lightning-now70s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now70s-rakuten/CDN/playlist.m3u8
+#EXTINF:-1 tvg-id="Now 80s" tvg-logo="" group-title="04#音乐",Now 80s
+https://lightning-now80s-samsungnz.amagi.tv/playlist720p.m3u8
+#EXTINF:-1 tvg-id="Qello Concerts by Stingray" tvg-logo="" group-title="04#音乐",Qello Concerts by Stingray
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883052
+#EXTINF:-1 tvg-id="Qmusic" tvg-logo="" group-title="04#音乐",Qmusic
+https://stream.qmusic.nl/qmusic/videohls.m3u8
+#EXTINF:-1 tvg-id="Stingray Classica" tvg-logo="" group-title="04#音乐",Stingray Classica
+https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="Stingray Classic Rock" tvg-logo="" group-title="04#音乐",Stingray Classic Rock
+https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="Stingray DJAZZ" tvg-logo="" group-title="04#音乐",Stingray DJAZZ
+https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="Stingray Hot Country" tvg-logo="" group-title="04#音乐",Stingray Hot Country
+https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="Stingray iConcerts" tvg-logo="" group-title="04#音乐",Stingray iConcerts
+https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
+#EXTINF:-1 tvg-id="Stingray Smooth Jazz" tvg-logo="" group-title="04#音乐",Stingray Smooth Jazz
+https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="Stingray Today's K-Pop" tvg-logo="" group-title="04#音乐",Stingray Today's K-Pop
+https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="Trace UK" tvg-logo="" group-title="04#音乐",Trace UK
+https://channels.trace.plus/Traceprod/UK_FAST_hd/index.m3u8
+#EXTINF:-1 tvg-id="Trace Urban" tvg-logo="" group-title="04#音乐",Trace Urban
+https://amg01131-tracetv-traceurban-klowdtv-utiqd.amagi.tv/playlist/amg01131-tracetv-traceurban-klowdtv/playlist.m3u8
+#EXTINF:-1 tvg-id="Vevo Latino" tvg-logo="" group-title="04#音乐",Vevo Latino
+https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="VH1" tvg-logo="" group-title="04#音乐",VH1
+http://23.237.104.106:8080/USA_VH1/index.m3u8
+#EXTINF:-1 tvg-id="3ABN English" tvg-logo="" group-title="05#宗教",3ABN English
+https://3abn.bozztv.com/3abn2/3abn_live/smil:3abn_live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="3ABN International" tvg-logo="" group-title="05#宗教",3ABN International
+https://3abn.bozztv.com/3abn2/Int_live/smil:Int_live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Aastha" tvg-logo="" group-title="05#宗教",Aastha
+https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/index.m3u8
+#EXTINF:-1 tvg-id="ABN China" tvg-logo="" group-title="05#宗教",ABN China
+https://mediaserver.abnvideos.com/streams/abnchina.m3u8
+#EXTINF:-1 tvg-id="Akaal Channel" tvg-logo="" group-title="05#宗教",Akaal Channel
+https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.m3u8
+#EXTINF:-1 tvg-id="Amazing Facts TV" tvg-logo="" group-title="05#宗教",Amazing Facts TV
+https://hlspackager.akamaized.net/live/DB/AMAZING_FACTS/HLS/AMAZING_FACTS.m3u8
+#EXTINF:-1 tvg-id="Angel TV" tvg-logo="" group-title="05#宗教",Angel TV
+https://janya-digimix.akamaized.net/vglive-sk-904559/africa/ngrp:angelafrica_all/playlist.m3u8
+#EXTINF:-1 tvg-id="Beautiful Life TV" tvg-logo="" group-title="05#宗教",Beautiful Life TV
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 tvg-id="CBN Family" tvg-logo="" group-title="05#宗教",CBN Family
+https://fastly.live.brightcove.com/6380399588112/us-east-1/734546207001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiczFpM3ZpLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiNzM0NTQ2MjA3MDAxIiwiZWhuIjoiZmFzdGx5LmxpdmUuYnJpZ2h0Y292ZS5jb20iLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjczNDU0NjIwNzAwMSJdLCJqdGkiOiI2MzgwMzk5NTg4MTEyIn0.LYfIeObmX4AEStY_xCnPZwMJHXgOAPFMTKfztq-9F8U/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="CGNTV Chinese" tvg-logo="" group-title="05#宗教",CGNTV Chinese
+https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+#EXTINF:-1 tvg-id="CGNTV Japan" tvg-logo="" group-title="05#宗教",CGNTV Japan
+https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
+#EXTINF:-1 tvg-id="CTN" tvg-logo="" group-title="05#宗教",CTN
+https://d3k5y954fiztgy.cloudfront.net/FREECAST/CTN-2b0dd347-f7b0-e7ed-9096-68966d29db50/index.m3u8
+#EXTINF:-1 tvg-id="EWTN" tvg-logo="" group-title="05#宗教",EWTN
+https://cdn3.wowza.com/1/ZUkxSDBrZHlMbjVn/ZkhNRFNZ/hls/live/playlist.m3u8
+#EXTINF:-1 tvg-id="EWTN" tvg-logo="" group-title="05#宗教",EWTN
+https://cdn3.wowza.com/1/ZVBYYXFLLzE0c3NC/Qk1FMURC/hls/live/playlist.m3u8
+#EXTINF:-1 tvg-id="GOD TV" tvg-logo="" group-title="05#宗教",GOD TV
+https://cdn.pishow.tv/ott/live/1391/master.m3u8
+#EXTINF:-1 tvg-id="GOD TV Asia" tvg-logo="" group-title="05#宗教",GOD TV Asia
+https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
+#EXTINF:-1 tvg-id="Good 2" tvg-logo="" group-title="05#宗教",Good 2
+https://live.streamingfast.net/osmflivech2.m3u8
+#EXTINF:-1 tvg-id="Good TV" tvg-logo="" group-title="05#宗教",Good TV
+https://live.streamingfast.net/osmflivech1.m3u8
+#EXTINF:-1 tvg-id="Hope Channel International" tvg-logo="" group-title="05#宗教",Hope Channel International
+https://jstre.am/live/jsl:cZXINbwrFj6.m3u8
+#EXTINF:-1 tvg-id="Hope Channel North America" tvg-logo="" group-title="05#宗教",Hope Channel North America
+https://jstre.am/live/jsl:0sUSK6VA7GT.m3u8
+#EXTINF:-1 tvg-id="Iqraa Arabic" tvg-logo="" group-title="05#宗教",Iqraa Arabic
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8
+#EXTINF:-1 tvg-id="It Is Written TV" tvg-logo="" group-title="05#宗教",It Is Written TV
+https://itiswrittentv.akamaized.net/xR8gyATuHMVx69u9G79DXnpNRL/playlist.m3u8
+#EXTINF:-1 tvg-id="JBS" tvg-logo="" group-title="05#宗教",JBS
+https://rpn3.bozztv.com/jbstv-srt/srt-push/jbstv/playlist.m3u8
+#EXTINF:-1 tvg-id="Jinvani Channel" tvg-logo="" group-title="05#宗教",Jinvani Channel
+https://cdn.pishow.tv/ott/live/989/master.m3u8
+#EXTINF:-1 tvg-id="LLBN TV Chinese" tvg-logo="" group-title="05#宗教",LLBN TV Chinese
+https://brightstar-chinese-pull-secure.akamaized.net/brightstarchinese/stream.m3u8
+#EXTINF:-1 tvg-id="Mission Asia" tvg-logo="" group-title="05#宗教",Mission Asia
+https://livecdn.live247stream.com/missionasia/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Padre Pio TV" tvg-logo="" group-title="05#宗教",Padre Pio TV
+https://600f07e114306.streamlock.net/PadrePioTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="Peace TV Chinese" tvg-logo="" group-title="05#宗教",Peace TV Chinese
+https://dzkyvlfyge.erbvr.com/PeaceTvChinese/index.m3u8
+#EXTINF:-1 tvg-id="Peace TV English" tvg-logo="" group-title="05#宗教",Peace TV English
+https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
+#EXTINF:-1 tvg-id="RadiantTV" tvg-logo="" group-title="05#宗教",RadiantTV
+https://rpn.bozztv.com/radiant/radiant/radiant/index.m3u8
+#EXTINF:-1 tvg-id="Sanskar TV" tvg-logo="" group-title="05#宗教",Sanskar TV
+https://fta.ektv.in/live/165/master.m3u8
+#EXTINF:-1 tvg-id="SBN TV" tvg-logo="" group-title="05#宗教",SBN TV
+https://watch.sardius.media/channels/Ea867F3e1F56B06/site_c5402f016A/live.m3u8
+#EXTINF:-1 tvg-id="Supreme Master TV" tvg-logo="" group-title="05#宗教",Supreme Master TV
+https://lbs-us1.suprememastertv.com/720p.m3u8
+#EXTINF:-1 tvg-id="Telepace 1" tvg-logo="" group-title="05#宗教",Telepace 1
+https://jk3lz2bwlw79-hls-live.mariatvcdn.it/teleradiopace1/efcc8fc46cab26315ce3f5845d76008f.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="The Word Network" tvg-logo="" group-title="05#宗教",The Word Network
+https://clouditize.piksel.tech/hls/live/2043070/ClouditizeStream1/playlist.m3u8
+#EXTINF:-1 tvg-id="WXTV" tvg-logo="" group-title="05#宗教",WXTV
+https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+#EXTINF:-1 tvg-id="AMC Europe" tvg-logo="" group-title="06#轮播",AMC Europe
+https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/amece/usergenrx3oq1kr.m3u8
+#EXTINF:-1 tvg-id="Asianet Movies" tvg-logo="" group-title="06#轮播",Asianet Movies
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
+#EXTINF:-1 tvg-id="AXN" tvg-logo="" group-title="06#轮播",AXN
+http://170.83.16.50/AXN/index.m3u8
+#EXTINF:-1 tvg-id="AXN Movies" tvg-logo="" group-title="06#轮播",AXN Movies
+http://50.7.120.34:8080/AXN_BLACK/index.m3u8
+#EXTINF:-1 tvg-id="Cinemax" tvg-logo="" group-title="06#轮播",Cinemax
+http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
+#EXTINF:-1 tvg-id="Cinemax Classics" tvg-logo="" group-title="06#轮播",Cinemax Classics
+http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
+#EXTINF:-1 tvg-id="Cine Sony" tvg-logo="" group-title="06#轮播",Cine Sony
+http://186.148.196.82:8001/play/a0a4
+#EXTINF:-1 tvg-id="CND Film Middle School Channel" tvg-logo="" group-title="06#轮播",CND Film Middle School Channel
+http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
+#EXTINF:-1 tvg-id="Colors Cineplex" tvg-logo="" group-title="06#轮播",Colors Cineplex
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
+#EXTINF:-1 tvg-id="FILMBOX+ Action" tvg-logo="" group-title="06#轮播",FILMBOX+ Action
+http://92.114.85.87:8008/play/a007/index.m3u8
+#EXTINF:-1 tvg-id="FILMBOX+ Hits" tvg-logo="" group-title="06#轮播",FILMBOX+ Hits
+https://webtvstream.bhtelecom.ba/filmbox_premium.m3u8
+#EXTINF:-1 tvg-id="Jilin Movie Channel" tvg-logo="" group-title="06#轮播",Jilin Movie Channel
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8
+#EXTINF:-1 tvg-id="KCM" tvg-logo="" group-title="06#轮播",KCM
+https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="Kinomix" tvg-logo="" group-title="06#轮播",Kinomix
+http://93.170.254.17/Kinomiks/index.m3u8
+#EXTINF:-1 tvg-id="Paramount Network" tvg-logo="" group-title="06#轮播",Paramount Network
+http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+#EXTINF:-1 tvg-id="Sony Max" tvg-logo="" group-title="06#轮播",Sony Max
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
+#EXTINF:-1 tvg-id="TV1000 Russian Kino Global" tvg-logo="" group-title="06#轮播",TV1000 Russian Kino Global
+http://213.91.179.28:8000/play/a0bx
+#EXTINF:-1 tvg-id="Viasat Kino" tvg-logo="" group-title="06#轮播",Viasat Kino
+http://91.235.165.117:8001/play/a055/index.m3u8
+#EXTINF:-1 tvg-id="Warner Channel" tvg-logo="" group-title="06#轮播",Warner Channel
+http://181.78.197.59:8000/play/a07s/index.m3u8
+#EXTINF:-1 tvg-id="Warner TV Asia" tvg-logo="" group-title="06#轮播",Warner TV Asia
+https://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8
+#EXTINF:-1 tvg-id="Zee Action" tvg-logo="" group-title="06#轮播",Zee Action
+http://103.175.73.12:8080/live/270/270_0.m3u8
+#EXTINF:-1 tvg-id="Animax Asia" tvg-logo="" group-title="07#外语",Animax Asia
+https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="Aniplus Asia" tvg-logo="" group-title="07#外语",Aniplus Asia
+https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8
+#EXTINF:-1 tvg-id="Asian Food Network" tvg-logo="" group-title="07#外语",Asian Food Network
+https://freem3u.xyz/api/live/play.m3u8?vid=215
+#EXTINF:-1 tvg-id="AXN Asia" tvg-logo="" group-title="07#外语",AXN Asia
+http://103.165.207.108:8000/play/a00n/index.m3u8
+#EXTINF:-1 tvg-id="AXN Asia" tvg-logo="" group-title="07#外语",AXN Asia
+http://antm.dynu.net:14285/rtp/232.84.1.14:8058
+#EXTINF:-1 tvg-id="Cartoonito Asia" tvg-logo="" group-title="07#外语",Cartoonito Asia
+http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
+#EXTINF:-1 tvg-id="Cartoon Network Asia" tvg-logo="" group-title="07#外语",Cartoon Network Asia
+http://antm.dynu.net:14285/rtp/232.84.1.16:8070
+#EXTINF:-1 tvg-id="Cartoon Network Asia" tvg-logo="" group-title="07#外语",Cartoon Network Asia
+https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
+#EXTINF:-1 tvg-id="CGTN" tvg-logo="" group-title="07#外语",CGTN
+https://0472.org/hls/cgtn.m3u8
+#EXTINF:-1 tvg-id="CGTN Arabic" tvg-logo="" group-title="07#外语",CGTN Arabic
+https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="CGTN Documentary" tvg-logo="" group-title="07#外语",CGTN Documentary
+https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-id="CGTN French" tvg-logo="" group-title="07#外语",CGTN French
+https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="CGTN Global Biz" tvg-logo="" group-title="07#外语",CGTN Global Biz
+https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
+#EXTINF:-1 tvg-id="CGTN Russian" tvg-logo="" group-title="07#外语",CGTN Russian
+https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="CGTN Spanish" tvg-logo="" group-title="07#外语",CGTN Spanish
+http://45.186.106.147:8880/play/a06f/index.m3u8
+#EXTINF:-1 tvg-id="Channel 5" tvg-logo="" group-title="07#外语",Channel 5
+https://cdn.qd.je/163189/ch5
+#EXTINF:-1 tvg-id="China Travel" tvg-logo="" group-title="07#外语",China Travel
+https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
+#EXTINF:-1 tvg-id="Cinemax Asia" tvg-logo="" group-title="07#外语",Cinemax Asia
+http://antm.dynu.net:14285/rtp/232.84.1.20:8094
+#EXTINF:-1 tvg-id="CNA" tvg-logo="" group-title="07#外语",CNA
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+#EXTINF:-1 tvg-id="CNA Originals" tvg-logo="" group-title="07#外语",CNA Originals
+https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CNA Originals" tvg-logo="" group-title="07#外语",CNA Originals
+https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Crime + Investigation Asia" tvg-logo="" group-title="07#外语",Crime + Investigation Asia
+https://cdn09jtedge.indihometv.com/joss/133/crimeinvestigation/index.m3u8
+#EXTINF:-1 tvg-id="Discovering China" tvg-logo="" group-title="07#外语",Discovering China
+https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
+#EXTINF:-1 tvg-id="Discovery Channel Southeast Asia" tvg-logo="" group-title="07#外语",Discovery Channel Southeast Asia
+http://antm.dynu.net:14285/rtp/232.84.1.47:8262
+#EXTINF:-1 tvg-id="HBO Asia" tvg-logo="" group-title="07#外语",HBO Asia
+http://antm.dynu.net:14285/rtp/232.84.1.19:8088
+#EXTINF:-1 tvg-id="Nickelodeon Asia" tvg-logo="" group-title="07#外语",Nickelodeon Asia
+http://103.165.207.108:8000/play/a00v/index.m3u8
+#EXTINF:-1 tvg-id="Pet Club TV" tvg-logo="" group-title="07#外语",Pet Club TV
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="Pet Club TV" tvg-logo="" group-title="07#外语",Pet Club TV
+https://petclub-samsungaus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ZooMoo" tvg-logo="" group-title="07#外语",ZooMoo
+https://amg01553-blueantmediaasi-zoomoonz-samsungnz-rdufn.amagi.tv/playlist/amg01553-blueantmediaasi-zoomoonz-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="ZooMoo" tvg-logo="" group-title="07#外语",ZooMoo
+https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Baicheng TV" tvg-logo="" group-title="08#地方",Baicheng TV
+https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+#EXTINF:-1 tvg-id="Chaozhou Public Channel" tvg-logo="" group-title="08#地方",Chaozhou Public Channel
+http://113.64.146.48:1688/hls/4/index.m3u8
+#EXTINF:-1 tvg-id="Chifeng Comprehensive News Chanel" tvg-logo="" group-title="08#地方",Chifeng Comprehensive News Chanel
+http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
+#EXTINF:-1 tvg-id="Chuxiong News Channel" tvg-logo="" group-title="08#地方",Chuxiong News Channel
+http://hwapi.yntv.net/ew265l/848y54.m3u8
+#EXTINF:-1 tvg-id="Dongguan Comprehensive News Channel" tvg-logo="" group-title="08#地方",Dongguan Comprehensive News Channel
+http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
+#EXTINF:-1 tvg-id="Dongguan Comprehensive News Channel" tvg-logo="" group-title="08#地方",Dongguan Comprehensive News Channel
+https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
+#EXTINF:-1 tvg-id="Guangxi Variety & Travel Channel" tvg-logo="" group-title="08#地方",Guangxi Variety & Travel Channel
+http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
+#EXTINF:-1 tvg-id="Guangzhou TV" tvg-logo="" group-title="08#地方",Guangzhou TV
+https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
+#EXTINF:-1 tvg-id="Hunan Economy Channel" tvg-logo="" group-title="08#地方",Hunan Economy Channel
+https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
+#EXTINF:-1 tvg-id="Jiangsu Public & News Channel" tvg-logo="" group-title="08#地方",Jiangsu Public & News Channel
+https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8
+#EXTINF:-1 tvg-id="Jilin City Channel" tvg-logo="" group-title="08#地方",Jilin City Channel
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8
+#EXTINF:-1 tvg-id="Jilin Lifestyle Channel" tvg-logo="" group-title="08#地方",Jilin Lifestyle Channel
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8
+#EXTINF:-1 tvg-id="Jilin Rural Channel" tvg-logo="" group-title="08#地方",Jilin Rural Channel
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8
+#EXTINF:-1 tvg-id="Jingmen Comprehensive News Channel" tvg-logo="" group-title="08#地方",Jingmen Comprehensive News Channel
+https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
+#EXTINF:-1 tvg-id="Lanzhou Comprehensive News Channel" tvg-logo="" group-title="08#地方",Lanzhou Comprehensive News Channel
+https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
+#EXTINF:-1 tvg-id="Lanzhou Culture & Tourism Channel" tvg-logo="" group-title="08#地方",Lanzhou Culture & Tourism Channel
+https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
+#EXTINF:-1 tvg-id="Nei Monggol TV 2 Mongolian Culture Channel" tvg-logo="" group-title="08#地方",Nei Monggol TV 2 Mongolian Culture Channel
+http://play1-qk.nmtv.cn/live/1769652109096027.m3u8
+#EXTINF:-1 tvg-id="NewsWorld" tvg-logo="" group-title="08#地方",NewsWorld
+https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-id="QTV-1" tvg-logo="" group-title="08#地方",QTV-1
+http://video10.qtv.com.cn/drm/qtv1at/manifest.m3u8
+#EXTINF:-1 tvg-id="QTV-2" tvg-logo="" group-title="08#地方",QTV-2
+http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8
+#EXTINF:-1 tvg-id="QTV-4" tvg-logo="" group-title="08#地方",QTV-4
+http://video10.qtv.com.cn/drm/qtv4at/manifest.m3u8
+#EXTINF:-1 tvg-id="QTV-5" tvg-logo="" group-title="08#地方",QTV-5
+http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8
+#EXTINF:-1 tvg-id="QTV-6" tvg-logo="" group-title="08#地方",QTV-6
+http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8
+#EXTINF:-1 tvg-id="Siping TV" tvg-logo="" group-title="08#地方",Siping TV
+http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
+#EXTINF:-1 tvg-id="Tonghua TV" tvg-logo="" group-title="08#地方",Tonghua TV
+http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
+#EXTINF:-1 tvg-id="Tonghua TV" tvg-logo="" group-title="08#地方",Tonghua TV
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
+#EXTINF:-1 tvg-id="Xinjiang TV 3" tvg-logo="" group-title="08#地方",Xinjiang TV 3
+http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?authid=0&key=txiptv&playlive=1
+#EXTINF:-1 tvg-id="Xinjiang TV 8" tvg-logo="" group-title="08#地方",Xinjiang TV 8
+http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
+#EXTINF:-1 tvg-id="Yichang Sanxia General Channel" tvg-logo="" group-title="08#地方",Yichang Sanxia General Channel
+https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
+#EXTINF:-1 tvg-id="Yichang Sanxia Travel & Life Channel" tvg-logo="" group-title="08#地方",Yichang Sanxia Travel & Life Channel
+https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+#EXTINF:-1 tvg-id="1766线上电台-百家知识" tvg-logo="" group-title="09-Radio#华语",1766线上电台-百家知识
+http://livestream.1766.today:1768/live1.mp3
+#EXTINF:-1 tvg-id="Ai Radio TAIWAN 台湾AI电台" tvg-logo="" group-title="09-Radio#华语",Ai Radio TAIWAN 台湾AI电台
+https://n10.rcs.revma.com/h4ta80hbqwuvv
+#EXTINF:-1 tvg-id="A-Line Radio" tvg-logo="" group-title="09-Radio#华语",A-Line Radio
+http://202.39.43.67:1935/live/RA000001/chunklist.m3u8
+#EXTINF:-1 tvg-id="AsiaFM 亚太电台" tvg-logo="" group-title="09-Radio#华语",AsiaFM 亚太电台
+https://n13.rcs.revma.com/kydend74hv8uv
+#EXTINF:-1 tvg-id="AsiaFM 亚洲电台" tvg-logo="" group-title="09-Radio#华语",AsiaFM 亚洲电台
+https://n13.rcs.revma.com/xpgtqc74hv8uv
+#EXTINF:-1 tvg-id="AXR" tvg-logo="" group-title="09-Radio#华语",AXR
+https://hongkongstream.axr.online/
+#EXTINF:-1 tvg-id="B&B RADIO 帮帮广播网" tvg-logo="" group-title="09-Radio#华语",B&B RADIO 帮帮广播网
+https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/bb/playlist.m3u8
+#EXTINF:-1 tvg-id="Boss Online Radio" tvg-logo="" group-title="09-Radio#华语",Boss Online Radio
+https://stream.radiojar.com/ehzvurp9tv8uv
+#EXTINF:-1 tvg-id="Bridge Radio - 华语 HITS" tvg-logo="" group-title="09-Radio#华语",Bridge Radio - 华语 HITS
+https://das-edge11-live365-dal03.cdnstream.com/a57743
+#EXTINF:-1 tvg-id="CAPITAL 958" tvg-logo="" group-title="09-Radio#华语",CAPITAL 958
+https://playerservices.streamtheworld.com/api/livestream-redirect/CAPITAL958FM_PREM.aac
+#EXTINF:-1 tvg-id="Capital 958 Radio" tvg-logo="" group-title="09-Radio#华语",Capital 958 Radio
+http://playerservices.streamtheworld.com/api/livestream-redirect/CAPITAL958FMAAC.aac
+#EXTINF:-1 tvg-id="CNR-14 香港之声" tvg-logo="" group-title="09-Radio#华语",CNR-14 香港之声
+http://ngcdn002.cnr.cn/live/xgzs/index.m3u8
+#EXTINF:-1 tvg-id="CNR-14 香港之声" tvg-logo="" group-title="09-Radio#华语",CNR-14 香港之声
+https://satellitepull.cnr.cn/live/wxxgzs/playlist.m3u8?wsSession=5849bb6c90cf7fc1a7e3eae9-174908181231216&wsIPSercert=f7b6cfa8467acd0836b62cf14aa786d3
+#EXTINF:-1 tvg-id="Fing Radio" tvg-logo="" group-title="09-Radio#华语",Fing Radio
+https://bluesfan.stream.laut.fm/bluesfan?t302=2020-11-06_13-46-59&uuid=28a2f040-51e1-44fe-899f-3519cbd5d4e9
+#EXTINF:-1 tvg-id="FM 90.5 大树下电台" tvg-logo="" group-title="09-Radio#华语",FM 90.5 大树下电台
+http://60.250.148.112:8000/live
+#EXTINF:-1 tvg-id="Hong Kong Community Radio" tvg-logo="" group-title="09-Radio#华语",Hong Kong Community Radio
+https://stream-test.hkcr.live/hls/main.m3u8
+#EXTINF:-1 tvg-id="https://www.csbc.com.tw" tvg-logo="" group-title="09-Radio#华语",https://www.csbc.com.tw
+http://flv.ccdntech.com/live/_definst_/mp4:vod117_Live/live1/playlist.m3u8
+#EXTINF:-1 tvg-id="Ifeng (Phoenix)" tvg-logo="" group-title="09-Radio#华语",Ifeng (Phoenix)
+http://playtv-live.ifeng.com/live/06OLEEWQKN4_audio.m3u8
+#EXTINF:-1 tvg-id="Jia 883 Radio" tvg-logo="" group-title="09-Radio#华语",Jia 883 Radio
+http://playerservices.streamtheworld.com/api/livestream-redirect/883JIAAAC.aac
+#EXTINF:-1 tvg-id="KVTO AM1400 FM93.7 旧金山湾区中文电台" tvg-logo="" group-title="09-Radio#华语",KVTO AM1400 FM93.7 旧金山湾区中文电台
+https://us2.maindigitalstream.com/ssl/KVTO
+#EXTINF:-1 tvg-id="La French Radio Honk-Kong et Macao" tvg-logo="" group-title="09-Radio#华语",La French Radio Honk-Kong et Macao
+https://listen.radioking.com/radio/333865/stream/382282
+#EXTINF:-1 tvg-id="LOVE 972" tvg-logo="" group-title="09-Radio#华语",LOVE 972
+https://playerservices.streamtheworld.com/api/livestream-redirect/LOVE972FM_PREM.aac
+#EXTINF:-1 tvg-id="Love 972 Radio" tvg-logo="" group-title="09-Radio#华语",Love 972 Radio
+http://playerservices.streamtheworld.com/api/livestream-redirect/LOVE972FMAAC.aac
+#EXTINF:-1 tvg-id="M Radio 全国广播" tvg-logo="" group-title="09-Radio#华语",M Radio 全国广播
+https://n03.rcs.revma.com/044q61ha7a0uv
+#EXTINF:-1 tvg-id="Needs Radio 全球华语广播网" tvg-logo="" group-title="09-Radio#华语",Needs Radio 全球华语广播网
+https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/needs/chunklist.m3u8
+#EXTINF:-1 tvg-id="Originalradio" tvg-logo="" group-title="09-Radio#华语",Originalradio
+https://stream.zeno.fm/rzwzgu0dd8zuv
+#EXTINF:-1 tvg-id="Phate" tvg-logo="" group-title="09-Radio#华语",Phate
+http://phate.io/listen
+#EXTINF:-1 tvg-id="RTHK Putonghua Channel" tvg-logo="" group-title="09-Radio#华语",RTHK Putonghua Channel
+http://stm.rthk.hk/radiopth
+#EXTINF:-1 tvg-id="RTHK Radio 1" tvg-logo="" group-title="09-Radio#华语",RTHK Radio 1
+http://stm1.rthk.hk/radio1
+#EXTINF:-1 tvg-id="RTHK Radio-1" tvg-logo="" group-title="09-Radio#华语",RTHK Radio-1
+http://stm.rthk.hk/radio1
+#EXTINF:-1 tvg-id="RTHK Radio-2" tvg-logo="" group-title="09-Radio#华语",RTHK Radio-2
+http://stm.rthk.hk/radio2
+#EXTINF:-1 tvg-id="RTHK radio 2" tvg-logo="" group-title="09-Radio#华语",RTHK radio 2
+https://rthkaudio2-lh.akamaihd.net/i/radio2_1@355865/index_56_a-p.m3u8
+#EXTINF:-1 tvg-id="RTHK Radio-3" tvg-logo="" group-title="09-Radio#华语",RTHK Radio-3
+http://stm.rthk.hk/radio3
+#EXTINF:-1 tvg-id="RTHK radio 3" tvg-logo="" group-title="09-Radio#华语",RTHK radio 3
+https://rthkaudio3-lh.akamaihd.net/i/radio3_1@355866/index_56_a-p.m3u8
+#EXTINF:-1 tvg-id="RTHK Radio-4" tvg-logo="" group-title="09-Radio#华语",RTHK Radio-4
+http://stm.rthk.hk/radio4
+#EXTINF:-1 tvg-id="RTHK Radio 5" tvg-logo="" group-title="09-Radio#华语",RTHK Radio 5
+https://rthkaudio5-lh.akamaihd.net/i/radio5_1@355868/index_56_a-p.m3u8
+#EXTINF:-1 tvg-id="RTHK Radio-5" tvg-logo="" group-title="09-Radio#华语",RTHK Radio-5
+http://stm1.rthk.hk/radio5
+#EXTINF:-1 tvg-id="SPH 963 Radio" tvg-logo="" group-title="09-Radio#华语",SPH 963 Radio
+http://playerservices.streamtheworld.com/api/livestream-redirect/HAO_963AAC.aac
+#EXTINF:-1 tvg-id="Stars RADIO星踪之爱广播网" tvg-logo="" group-title="09-Radio#华语",Stars RADIO星踪之爱广播网
+https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/stars/playlist.m3u8
+#EXTINF:-1 tvg-id="UFM 100.3 Radio" tvg-logo="" group-title="09-Radio#华语",UFM 100.3 Radio
+http://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC.aac
+#EXTINF:-1 tvg-id="Universal Health Radio (粤语)" tvg-logo="" group-title="09-Radio#华语",Universal Health Radio (粤语)
+https://radio.universalhealthradio.org/uhr-yue.mp3
+#EXTINF:-1 tvg-id="VOA Macau" tvg-logo="" group-title="09-Radio#华语",VOA Macau
+https://voa-ingest.akamaized.net/hls/live/2035206/151_124L/playlist.m3u8
+#EXTINF:-1 tvg-id="WKDM 纽约华语广播国语台" tvg-logo="" group-title="09-Radio#华语",WKDM 纽约华语广播国语台
+https://video1.getstreamhosting.com:8292/stream?.mp3
+#EXTINF:-1 tvg-id="YES 933 Radio" tvg-logo="" group-title="09-Radio#华语",YES 933 Radio
+http://playerservices.streamtheworld.com/api/livestream-redirect/YES933AAC.aac
+#EXTINF:-1 tvg-id="ZENO FM 良友同行频道" tvg-logo="" group-title="09-Radio#华语",ZENO FM 良友同行频道
+https://stream.zeno.fm/2uvcyzjw38ivv
+#EXTINF:-1 tvg-id="三时系念" tvg-logo="" group-title="09-Radio#华语",三时系念
+https://v.hwadzan.info/liveedge/_definst_/smil:sanshi_720p.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="下港之声FM90.5" tvg-logo="" group-title="09-Radio#华语",下港之声FM90.5
+http://59.120.255.155:8081/
+#EXTINF:-1 tvg-id="世新广播电台-1" tvg-logo="" group-title="09-Radio#华语",世新广播电台-1
+https://stream.ginnet.cloud/live0115lo-89xv/_definst_/fm881/playlist.m3u8
+#EXTINF:-1 tvg-id="世新广播电台-2" tvg-logo="" group-title="09-Radio#华语",世新广播电台-2
+https://stream.ginnet.cloud/live0115lo-89xv/_definst_/am729/playlist.m3u8
+#EXTINF:-1 tvg-id="中国华艺广播公司 AM873" tvg-logo="" group-title="09-Radio#华语",中国华艺广播公司 AM873
+https://lhttp-hw.qtfm.cn/live/20500139/64k.mp3
+#EXTINF:-1 tvg-id="中山环保旅游之声" tvg-logo="" group-title="09-Radio#华语",中山环保旅游之声
+https://lhttp.qingting.fm/live/1278/64k.mp3
+#EXTINF:-1 tvg-id="中山综合广播" tvg-logo="" group-title="09-Radio#华语",中山综合广播
+https://lhttp.qingting.fm/live/1277/64k.mp3
+#EXTINF:-1 tvg-id="中广新闻网" tvg-logo="" group-title="09-Radio#华语",中广新闻网
+https://n03.rcs.revma.com/78fm9wyy2tzuv
+#EXTINF:-1 tvg-id="中广流行网" tvg-logo="" group-title="09-Radio#华语",中广流行网
+https://n03.rcs.revma.com/aw9uqyxy2tzuv
+#EXTINF:-1 tvg-id="中广音乐网" tvg-logo="" group-title="09-Radio#华语",中广音乐网
+https://n03.rcs.revma.com/ndk05tyy2tzuv
+#EXTINF:-1 tvg-id="九八新闻台" tvg-logo="" group-title="09-Radio#华语",九八新闻台
+https://n17a-eu.rcs.revma.com/pntx1639ntzuv
+#EXTINF:-1 tvg-id="云端新广播" tvg-logo="" group-title="09-Radio#华语",云端新广播
+http://test.taiwan-radio.tw:8000/KS.FM99.5
+#EXTINF:-1 tvg-id="人人电台 好事联播网FM98.9" tvg-logo="" group-title="09-Radio#华语",人人电台 好事联播网FM98.9
+http://202.39.43.67:1935/live/RA000013/chunklist.m3u8
+#EXTINF:-1 tvg-id="佳音经典音乐网" tvg-logo="" group-title="09-Radio#华语",佳音经典音乐网
+https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/classic/playlist.m3u8
+#EXTINF:-1 tvg-id="农乡广播电台" tvg-logo="" group-title="09-Radio#华语",农乡广播电台
+http://test.taiwan-radio.tw:8000/YL.FM106.3
+#EXTINF:-1 tvg-id="凯旋广播电台" tvg-logo="" group-title="09-Radio#华语",凯旋广播电台
+http://59.125.209.209:8081/
+#EXTINF:-1 tvg-id="华语 HITS" tvg-logo="" group-title="09-Radio#华语",华语 HITS
+https://das-edge14-live365-dal02.cdnstream.com/a57743_2
+#EXTINF:-1 tvg-id="南方之音" tvg-logo="" group-title="09-Radio#华语",南方之音
+http://43.254.16.40:8000/KS.FM89.3
+#EXTINF:-1 tvg-id="双溪法会" tvg-logo="" group-title="09-Radio#华语",双溪法会
+https://v.hwadzan.info/liveedge/_definst_/smil:sx.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="台中广播" tvg-logo="" group-title="09-Radio#华语",台中广播
+http://211.20.119.101:8081/
+#EXTINF:-1 tvg-id="台中欢喜之声FM105.5" tvg-logo="" group-title="09-Radio#华语",台中欢喜之声FM105.5
+http://59.125.41.65:8081/
+#EXTINF:-1 tvg-id="台北古典广播" tvg-logo="" group-title="09-Radio#华语",台北古典广播
+https://stream.zeno.fm/w66d3dp6ynhvv
+#EXTINF:-1 tvg-id="台北流行音乐广播" tvg-logo="" group-title="09-Radio#华语",台北流行音乐广播
+http://202.39.43.67:1935/live/RA000080/chunklist.m3u8
+#EXTINF:-1 tvg-id="台南建国广播公司" tvg-logo="" group-title="09-Radio#华语",台南建国广播公司
+http://test.taiwan-radio.tw:8000/TN.AM801
+#EXTINF:-1 tvg-id="台山电台" tvg-logo="" group-title="09-Radio#华语",台山电台
+https://lhttp-hw.qtfm.cn/live/5022062/64k.mp3
+#EXTINF:-1 tvg-id="台海之声" tvg-logo="" group-title="09-Radio#华语",台海之声
+https://satellitepull.cnr.cn/live/wxzhzs/playlist.m3u8?wsSession=c650605f64c6488d38b66982-174761774475052&wsIPSercert=270c8446fe14303f2433a2f164ccd9e5
+#EXTINF:-1 tvg-id="台湾广播 中兴台" tvg-logo="" group-title="09-Radio#华语",台湾广播 中兴台
+http://test.taiwan-radio.tw:8000/NT.AM963
+#EXTINF:-1 tvg-id="台湾广播 台中台" tvg-logo="" group-title="09-Radio#华语",台湾广播 台中台
+http://test.taiwan-radio.tw:8000/TC.AM774
+#EXTINF:-1 tvg-id="台湾广播 台北一台" tvg-logo="" group-title="09-Radio#华语",台湾广播 台北一台
+http://test.taiwan-radio.tw:8000/TP.AM1323
+#EXTINF:-1 tvg-id="台湾广播 台北二台" tvg-logo="" group-title="09-Radio#华语",台湾广播 台北二台
+http://test.taiwan-radio.tw:8000/TP.AM1188
+#EXTINF:-1 tvg-id="台湾广播 松岭台" tvg-logo="" group-title="09-Radio#华语",台湾广播 松岭台
+http://test.taiwan-radio.tw:8000/NT.AM630
+#EXTINF:-1 tvg-id="嘉义之音" tvg-logo="" group-title="09-Radio#华语",嘉义之音
+http://test.taiwan-radio.tw:8000/CY.FM91.3
+#EXTINF:-1 tvg-id="嘉义环球广播" tvg-logo="" group-title="09-Radio#华语",嘉义环球广播
+http://60.248.53.115:8081/
+#EXTINF:-1 tvg-id="噶玛兰广播电台" tvg-logo="" group-title="09-Radio#华语",噶玛兰广播电台
+http://61.220.209.152:8081/
+#EXTINF:-1 tvg-id="夜空传情" tvg-logo="" group-title="09-Radio#华语",夜空传情
+http://procyon.shoutca.st:8492/listen.mp3
+#EXTINF:-1 tvg-id="大千电台" tvg-logo="" group-title="09-Radio#华语",大千电台
+http://taiwan-radio.tw:8000/ML.FM97.1
+#EXTINF:-1 tvg-id="大连都市之声广播" tvg-logo="" group-title="09-Radio#华语",大连都市之声广播
+https://lhttp-hw.qtfm.cn/live/1086/64k.mp3
+#EXTINF:-1 tvg-id="天声AM1215" tvg-logo="" group-title="09-Radio#华语",天声AM1215
+http://test.taiwan-radio.tw:8000/ML.AM1215
+#EXTINF:-1 tvg-id="天声AM1314" tvg-logo="" group-title="09-Radio#华语",天声AM1314
+http://test.taiwan-radio.tw:8000/ML.AM1314
+#EXTINF:-1 tvg-id="太阳电台" tvg-logo="" group-title="09-Radio#华语",太阳电台
+http://211.20.119.102:8081/
+#EXTINF:-1 tvg-id="好事联播网 莲花电台" tvg-logo="" group-title="09-Radio#华语",好事联播网 莲花电台
+http://202.39.43.67:1935/live/RA000011/chunklist.m3u8
+#EXTINF:-1 tvg-id="好事联播网 高雄港都" tvg-logo="" group-title="09-Radio#华语",好事联播网 高雄港都
+http://202.39.43.67:1935/live/RA000012/chunklist.m3u8
+#EXTINF:-1 tvg-id="好家庭广播电台（Classical 台中古典音乐台）" tvg-logo="" group-title="09-Radio#华语",好家庭广播电台（Classical 台中古典音乐台）
+http://test.taiwan-radio.tw:8000/TC.FM97.7
+#EXTINF:-1 tvg-id="宝岛客家广播电台" tvg-logo="" group-title="09-Radio#华语",宝岛客家广播电台
+http://taiwan-radio.tw:8000/TP.FM93.7
+#EXTINF:-1 tvg-id="宝岛联播网" tvg-logo="" group-title="09-Radio#华语",宝岛联播网
+http://125.227.87.206:8000/FM98.5
+#EXTINF:-1 tvg-id="屏东之声广播电台FM92.5" tvg-logo="" group-title="09-Radio#华语",屏东之声广播电台FM92.5
+http://59.120.255.169:8081/
+#EXTINF:-1 tvg-id="屏东大武山广播" tvg-logo="" group-title="09-Radio#华语",屏东大武山广播
+http://59.120.255.171:8081/
+#EXTINF:-1 tvg-id="幸福广播电台TR Radio FM102.5" tvg-logo="" group-title="09-Radio#华语",幸福广播电台TR Radio FM102.5
+http://61.218.61.251:8080/
+#EXTINF:-1 tvg-id="彰化关怀电台" tvg-logo="" group-title="09-Radio#华语",彰化关怀电台
+http://test.taiwan-radio.tw:8000/CH.FM91.1
+#EXTINF:-1 tvg-id="彰化花园广播电台" tvg-logo="" group-title="09-Radio#华语",彰化花园广播电台
+http://test.taiwan-radio.tw:8000/CH.FM88.7
+#EXTINF:-1 tvg-id="新声广播FM99.3" tvg-logo="" group-title="09-Radio#华语",新声广播FM99.3
+http://test.taiwan-radio.tw:8000/HC.FM99.3
+#EXTINF:-1 tvg-id="新客家广播电台" tvg-logo="" group-title="09-Radio#华语",新客家广播电台
+http://live.fm935newhakka.com.tw:5006/live
+#EXTINF:-1 tvg-id="新竹劳工之声" tvg-logo="" group-title="09-Radio#华语",新竹劳工之声
+http://202.39.43.67:1935/live/RA000101/chunklist.m3u8
+#EXTINF:-1 tvg-id="新竹好听广播电台" tvg-logo="" group-title="09-Radio#华语",新竹好听广播电台
+http://202.39.43.67:1935/live/RA000124/chunklist.m3u8
+#EXTINF:-1 tvg-id="桃园GO GO104.3" tvg-logo="" group-title="09-Radio#华语",桃园GO GO104.3
+https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm1043/chunklist_w1108784103.m3u8
+#EXTINF:-1 tvg-id="桃园先声广播AM774" tvg-logo="" group-title="09-Radio#华语",桃园先声广播AM774
+http://test.taiwan-radio.tw:8000/TY.AM774
+#EXTINF:-1 tvg-id="正声台北调幅台 AM819" tvg-logo="" group-title="09-Radio#华语",正声台北调幅台 AM819
+http://test.taiwan-radio.tw:8000/TP.AM819
+#EXTINF:-1 tvg-id="正声广播公司" tvg-logo="" group-title="09-Radio#华语",正声广播公司
+https://flv.ccdntech.com/live/_definst_/mp4:vod117_Live/live1/playlist.m3u8
+#EXTINF:-1 tvg-id="正声广播电台FM104" tvg-logo="" group-title="09-Radio#华语",正声广播电台FM104
+https://flv.ccdntech.com/live/_definst_/mp4:vod117_Live/live1/chunklist_w872521607.m3u8
+#EXTINF:-1 tvg-id="正声综合" tvg-logo="" group-title="09-Radio#华语",正声综合
+http://flv.ccdntech.com/live/_definst_/mp4:vod117_Live/live2/playlist.m3u8
+#EXTINF:-1 tvg-id="每日广播公司SAKURA RADIO" tvg-logo="" group-title="09-Radio#华语",每日广播公司SAKURA RADIO
+http://test.taiwan-radio.tw:8000/TC.FM98.7
+#EXTINF:-1 tvg-id="民本电台-1" tvg-logo="" group-title="09-Radio#华语",民本电台-1
+https://streamak0134.akamaized.net/live0134lh-5gst/_definst_/am1296/chunklist.m3u8
+#EXTINF:-1 tvg-id="民本电台-2" tvg-logo="" group-title="09-Radio#华语",民本电台-2
+https://streamak0134.akamaized.net/live0134lh-5gst/_definst_/am855/chunklist.m3u8
+#EXTINF:-1 tvg-id="汉声中波" tvg-logo="" group-title="09-Radio#华语",汉声中波
+http://202.39.43.67:1935/live/RA000074/chunklist.m3u8
+#EXTINF:-1 tvg-id="汉声调频" tvg-logo="" group-title="09-Radio#华语",汉声调频
+http://202.39.43.67:1935/live/RA000076/chunklist.m3u8
+#EXTINF:-1 tvg-id="浊水溪FM90.1" tvg-logo="" group-title="09-Radio#华语",浊水溪FM90.1
+http://test.taiwan-radio.tw:8000/YL.FM90.1
+#EXTINF:-1 tvg-id="海峡之声广播电台" tvg-logo="" group-title="09-Radio#华语",海峡之声广播电台
+http://ls.qingting.fm/live/1744.m3u8
+#EXTINF:-1 tvg-id="深圳交通广播" tvg-logo="" group-title="09-Radio#华语",深圳交通广播
+https://lhttp-hw.qtfm.cn/live/1272/64k.mp3
+#EXTINF:-1 tvg-id="深圳新闻广播" tvg-logo="" group-title="09-Radio#华语",深圳新闻广播
+http://lhttp.qingting.fm/live/1270/64k.mp3
+#EXTINF:-1 tvg-id="渔业广播电台" tvg-logo="" group-title="09-Radio#华语",渔业广播电台
+http://n03.rcs.revma.com/mk0c5vq122hvv
+#EXTINF:-1 tvg-id="潮州之声" tvg-logo="" group-title="09-Radio#华语",潮州之声
+http://59.120.255.170:8081/
+#EXTINF:-1 tvg-id="燕声AM1044" tvg-logo="" group-title="09-Radio#华语",燕声AM1044
+http://test.taiwan-radio.tw:8000/HL.AM1044
+#EXTINF:-1 tvg-id="牵手之声网路台" tvg-logo="" group-title="09-Radio#华语",牵手之声网路台
+http://us3.internet-radio.com:8232/stream
+#EXTINF:-1 tvg-id="环宇广播电台" tvg-logo="" group-title="09-Radio#华语",环宇广播电台
+https://n06.rcs.revma.com/srn5f9kmwxhvv
+#EXTINF:-1 tvg-id="珠海环保经济广播" tvg-logo="" group-title="09-Radio#华语",珠海环保经济广播
+https://lhttp-hw.qtfm.cn/live/1275/64k.mp3
+#EXTINF:-1 tvg-id="珠海综合广播" tvg-logo="" group-title="09-Radio#华语",珠海综合广播
+https://lhttp-hw.qtfm.cn/live/1274/64k.mp3
+#EXTINF:-1 tvg-id="生命之光广播电台" tvg-logo="" group-title="09-Radio#华语",生命之光广播电台
+https://stream.radiojar.com/z3ctv2zxm2zuv.m4a
+#EXTINF:-1 tvg-id="电台测试2" tvg-logo="" group-title="09-Radio#华语",电台测试2
+http://125.227.87.206:8000/SuperUS
+#EXTINF:-1 tvg-id="电声电台" tvg-logo="" group-title="09-Radio#华语",电声电台
+http://test.taiwan-radio.tw:8000/TN.AM1071
+#EXTINF:-1 tvg-id="益世广播电台" tvg-logo="" group-title="09-Radio#华语",益世广播电台
+http://210.209.16.1:1935/YSLive/YSLive/playlist.m3u8
+#EXTINF:-1 tvg-id="神州之声" tvg-logo="" group-title="09-Radio#华语",神州之声
+https://satellitepull.cnr.cn/live/wxszzs/playlist.m3u8?wsSession=d966c1f28016a758d88ba0c2-174761731342853&wsIPSercert=270c8446fe14303f2433a2f164ccd9e5
+#EXTINF:-1 tvg-id="竹堑广播电台" tvg-logo="" group-title="09-Radio#华语",竹堑广播电台
+http://211.72.230.118:8081/
+#EXTINF:-1 tvg-id="美国中文电台-旧金山" tvg-logo="" group-title="09-Radio#华语",美国中文电台-旧金山
+http://radiokest.serverroom.us:6670/;?type=http&nocache=3295
+#EXTINF:-1 tvg-id="美国中文电台-西雅图" tvg-logo="" group-title="09-Radio#华语",美国中文电台-西雅图
+http://kxparadio.serverroom.us:5852/stream.mp3
+#EXTINF:-1 tvg-id="美国之音" tvg-logo="" group-title="09-Radio#华语",美国之音
+https://stream.zeno.fm/hy8okpwdybntv
+#EXTINF:-1 tvg-id="美国之音" tvg-logo="" group-title="09-Radio#华语",美国之音
+https://stream.zeno.fm/u87dfeeyk2zuv
+#EXTINF:-1 tvg-id="美声广播电台" tvg-logo="" group-title="09-Radio#华语",美声广播电台
+http://1.34.23.16:8080/broadwavehigh.mp3
+#EXTINF:-1 tvg-id="胜利之声AM756" tvg-logo="" group-title="09-Radio#华语",胜利之声AM756
+http://test.taiwan-radio.tw:8000/PH.AM756
+#EXTINF:-1 tvg-id="胜利之声台南1台AM774" tvg-logo="" group-title="09-Radio#华语",胜利之声台南1台AM774
+http://test.taiwan-radio.tw:8000/TN.AM774
+#EXTINF:-1 tvg-id="胜利之声台南2台AM1188" tvg-logo="" group-title="09-Radio#华语",胜利之声台南2台AM1188
+http://test.taiwan-radio.tw:8000/TN.AM1188
+#EXTINF:-1 tvg-id="自由亚洲" tvg-logo="" group-title="09-Radio#华语",自由亚洲
+https://stream-283.surfernetwork.com/ub3pfplpqbktv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1YjNwZnBscHFia3R2IiwiaG9zdCI6InN0cmVhbS0yODMuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjU4T3M3T1F2UUtTbzV5R3BYNUZUUFEiLCJpYXQiOjE3OTU3NzQzNzEsImV4cCI6MTc5NTc3NDQzMX0.C5eNhJEanQKP0tAwDGxCE1cfBN0cBWv_nwZHEB16Kxk
+#EXTINF:-1 tvg-id="苗栗正义电台" tvg-logo="" group-title="09-Radio#华语",苗栗正义电台
+http://211.20.119.103:8081/
+#EXTINF:-1 tvg-id="警察广播电台 - 宜兰台" tvg-logo="" group-title="09-Radio#华语",警察广播电台 - 宜兰台
+http://stream.pbs.gov.tw:1935/live/ELS/playlist.m3u8
+#EXTINF:-1 tvg-id="警察广播电台 - 花莲台" tvg-logo="" group-title="09-Radio#华语",警察广播电台 - 花莲台
+http://stream.pbs.gov.tw:1935/live/HLS/playlist.m3u8
+#EXTINF:-1 tvg-id="讲台Talkonly" tvg-logo="" group-title="09-Radio#华语",讲台Talkonly
+https://live.talkonly.net:8443/talkonly.mp3
+#EXTINF:-1 tvg-id="资悠网路广播实验电台" tvg-logo="" group-title="09-Radio#华语",资悠网路广播实验电台
+http://test.taiwan-radio.tw:8000/GUIDECast.AH
+#EXTINF:-1 tvg-id="都会声音FM99.7" tvg-logo="" group-title="09-Radio#华语",都会声音FM99.7
+http://test.taiwan-radio.tw:8000/TN.FM99.7
+#EXTINF:-1 tvg-id="金声广播电台" tvg-logo="" group-title="09-Radio#华语",金声广播电台
+http://60.249.186.105:9000/;
+#EXTINF:-1 tvg-id="阳光电台" tvg-logo="" group-title="09-Radio#华语",阳光电台
+http://202.39.43.67:1935/live/RA000079/chunklist.m3u8
+#EXTINF:-1 tvg-id="飞扬调频FM89.5" tvg-logo="" group-title="09-Radio#华语",飞扬调频FM89.5
+https://n13.rcs.revma.com/e0tdah74hv8uv
+#EXTINF:-1 tvg-id="飞碟联播网 南台湾之声" tvg-logo="" group-title="09-Radio#华语",飞碟联播网 南台湾之声
+http://cast.uforadio.com.tw:8000/kao-stream
+#EXTINF:-1 tvg-id="飞碟联播网 台中真善美" tvg-logo="" group-title="09-Radio#华语",飞碟联播网 台中真善美
+http://cast.uforadio.com.tw:8000/tai-stream
+#EXTINF:-1 tvg-id="飞碟联播网 飞碟电台" tvg-logo="" group-title="09-Radio#华语",飞碟联播网 飞碟电台
+https://n10.rcs.revma.com/em90w4aeewzuv
+#EXTINF:-1 tvg-id="香港新城电台知讯台" tvg-logo="" group-title="09-Radio#华语",香港新城电台知讯台
+https://1603884249.rsc.cdn77.org/1603884249/index.m3u8
+#EXTINF:-1 tvg-id="香港新城电台财经台" tvg-logo="" group-title="09-Radio#华语",香港新城电台财经台
+https://1716664847.rsc.cdn77.org/1716664847/tracks-a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="香港新城电台采讯台" tvg-logo="" group-title="09-Radio#华语",香港新城电台采讯台
+https://1946218710.rsc.cdn77.org/1946218710/index.m3u8
+#EXTINF:-1 tvg-id="香港普通话台" tvg-logo="" group-title="09-Radio#华语",香港普通话台
+https://rthkaudio6-lh.akamaihd.net/i/radiopth_1@355869/index_56_a-p.m3u8
+#EXTINF:-1 tvg-id="香港普通话台" tvg-logo="" group-title="09-Radio#华语",香港普通话台
+https://rthkaudio6-lh.akamaihd.net/i/radiopth_1@355869/master.m3u8
+#EXTINF:-1 tvg-id="香港普通话台" tvg-logo="" group-title="09-Radio#华语",香港普通话台
+https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8
+#EXTINF:-1 tvg-id="香港电台第八台" tvg-logo="" group-title="09-Radio#华语",香港电台第八台
+https://rthkradiocmgrgb-live.akamaized.net/hls/live/2046112/radiocmgrgb/index_64_a.m3u8
+#EXTINF:-1 tvg-id="香港电台第六台" tvg-logo="" group-title="09-Radio#华语",香港电台第六台
+https://rthkradiocnrhk-live.akamaized.net/hls/live/2046111/radiocnrhk/index_64_a.m3u8
+#EXTINF:-1 tvg-id="高雄广播电台" tvg-logo="" group-title="09-Radio#华语",高雄广播电台
+https://n13.rcs.revma.com/pet2dvug1bkvv
+#EXTINF:-1 tvg-id="高雄港都广播" tvg-logo="" group-title="09-Radio#华语",高雄港都广播
+https://n10.rcs.revma.com/q2m07dc59duvv
+#EXTINF:-1 tvg-id="AXR Hong Kong" tvg-logo="" group-title="11-Radio#E",AXR Hong Kong
+http://hongkongstream.axr.online/
+#EXTINF:-1 tvg-id="CGTN - English" tvg-logo="" group-title="11-Radio#E",CGTN - English
+https://english-livetx.cgtn.com/hls/yypdyyctzb_sd.m3u8
+#EXTINF:-1 tvg-id="Culture Failure" tvg-logo="" group-title="11-Radio#E",Culture Failure
+http://culturefailure.com:8000/;
+#EXTINF:-1 tvg-id="FM Belowground" tvg-logo="" group-title="11-Radio#E",FM Belowground
+https://listen.belowground.fm/radio/8000/radio.mp3
+#EXTINF:-1 tvg-id="Highfun Radios ( shows)" tvg-logo="" group-title="11-Radio#E",Highfun Radios ( shows)
+https://stream.zeno.fm/vzgtzzs0x68uv
+#EXTINF:-1 tvg-id="ICRT" tvg-logo="" group-title="11-Radio#E",ICRT
+http://n03.rcs.revma.com/x27mfpztxp3vv
+#EXTINF:-1 tvg-id="Radio ICRT" tvg-logo="" group-title="11-Radio#E",Radio ICRT
+https://n27a-eu.rcs.revma.com/nkdfurztxp3vv
+#EXTINF:-1 tvg-id="Radio Mast Chinese" tvg-logo="" group-title="11-Radio#E",Radio Mast Chinese
+https://streams.radiomast.io/ce298b32-8776-4192-9900-092f44b63e7f
+#EXTINF:-1 tvg-id="夜愿电台Nightwish Radio" tvg-logo="" group-title="11-Radio#E",夜愿电台Nightwish Radio
+https://stream.zeno.fm/98wt67yfky8uv
+#EXTINF:-1 tvg-id="大屿山广播电台 RADIO LANTAU" tvg-logo="" group-title="11-Radio#E",大屿山广播电台 RADIO LANTAU
+https://radio.dripfeed.net/listen/radiolantau/radio.mp3
+#EXTINF:-1 tvg-id="星岛中文电台国语广播" tvg-logo="" group-title="12-Radio#Chicago",星岛中文电台国语广播
+http://nap.casthost.net:8759/;?icy=http
+#EXTINF:-1 tvg-id="人间卫视" tvg-logo="" group-title="13-Radio#宗教",人间卫视
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
+#EXTINF:-1 tvg-id="华藏净宗弘化网净空老法师" tvg-logo="" group-title="13-Radio#宗教",华藏净宗弘化网净空老法师
+https://vod.amtb.de/liveedge/_definst_/smil:livetv.smil/chunklist_b828000.m3u8
+#EXTINF:-1 tvg-id="华藏多元文化台" tvg-logo="" group-title="13-Radio#宗教",华藏多元文化台
+https://v.hwadzan.info/liveedge/_definst_/education/playlist.m3u8
+#EXTINF:-1 tvg-id="大爱网路电台" tvg-logo="" group-title="13-Radio#宗教",大爱网路电台
+http://test.taiwan-radio.tw:8000/DaAiRadio
+#EXTINF:-1 tvg-id="悟道法师讲经台" tvg-logo="" group-title="13-Radio#宗教",悟道法师讲经台
+https://v.hwadzan.info/liveedge/_definst_/smil:wdmaster.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="网络念佛堂" tvg-logo="" group-title="13-Radio#宗教",网络念佛堂
+https://js1.hwadzan.info/liveedge/_definst_/smil:amtb.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Canton News Radio China" tvg-logo="" group-title="14-Radio#音乐",Canton News Radio China
+http://ls.qingting.fm/live/4848.m3u8
+#EXTINF:-1 tvg-id="Eight无限 FM" tvg-logo="" group-title="14-Radio#音乐",Eight无限 FM
+https://stream.rcs.revma.com/qp0xrd9mtd3vv
+#EXTINF:-1 tvg-id="fairchildren radio" tvg-logo="" group-title="14-Radio#音乐",fairchildren radio
+http://icecast01.eseenet.com:8000/am1430
+#EXTINF:-1 tvg-id="Gachi Station #1" tvg-logo="" group-title="14-Radio#音乐",Gachi Station #1
+https://stream.zeno.fm/y513614qvzzuv
+#EXTINF:-1 tvg-id="Music of China 中国音乐" tvg-logo="" group-title="14-Radio#音乐",Music of China 中国音乐
+https://vip.wongsong.cn/proxy/wongsong/stream-mp3-WongSong
+#EXTINF:-1 tvg-id="RADIO CLUB DJ" tvg-logo="" group-title="14-Radio#音乐",RADIO CLUB DJ
+http://4stream.pl:18272/stream
+#EXTINF:-1 tvg-id="全澳华语广播华厦之声" tvg-logo="" group-title="14-Radio#音乐",全澳华语广播华厦之声
+http://46.4.40.246:8059/stream
+#EXTINF:-1 tvg-id="华夏之声China FM·意大利罗马FM89.5" tvg-logo="" group-title="14-Radio#音乐",华夏之声China FM·意大利罗马FM89.5
+https://radioserver12.profesionalhosting.com/proxy/pkg152492/stream
+#EXTINF:-1 tvg-id="华夏之声China FM·西班牙马德里FM92.9" tvg-logo="" group-title="14-Radio#音乐",华夏之声China FM·西班牙马德里FM92.9
+https://radioserver12.profesionalhosting.com/proxy/pkg152387/stream
+#EXTINF:-1 tvg-id="塞浦路斯CCN欧洲中国平台" tvg-logo="" group-title="14-Radio#音乐",塞浦路斯CCN欧洲中国平台
+https://cdn.istoikona.com/ccnrtv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="大富ラジオ" tvg-logo="" group-title="14-Radio#音乐",大富ラジオ
+https://stream.zeno.fm/oaxp6mswcqltv
+#EXTINF:-1 tvg-id="新西兰中文广播电台 FM90.6 Radio Chinese" tvg-logo="" group-title="14-Radio#音乐",新西兰中文广播电台 FM90.6 Radio Chinese
+https://s26.myradiostream.com:20274/listen.mp3
+#EXTINF:-1 tvg-id="北京BTV新闻伴音" tvg-logo="" group-title="15-Radio#大陆",北京BTV新闻伴音
+https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv9_1/index.m3u8?adapt=0&BR=audio
+#EXTINF:-1 tvg-id="北京交通广播" tvg-logo="" group-title="15-Radio#大陆",北京交通广播
+https://lhttp.qingting.fm/live/336/64k.mp3
+#EXTINF:-1 tvg-id="北京卫视伴音" tvg-logo="" group-title="15-Radio#大陆",北京卫视伴音
+https://piccpndali.v.myalicdn.com/audio/btv1_2.m3u8
+#EXTINF:-1 tvg-id="北京古典音乐广播" tvg-logo="" group-title="15-Radio#大陆",北京古典音乐广播
+https://stream.zeno.fm/qa9punk6ynhvv
+#EXTINF:-1 tvg-id="北京新闻广播" tvg-logo="" group-title="15-Radio#大陆",北京新闻广播
+https://lhttp.qtfm.cn/live/339/64k.mp3
+#EXTINF:-1 tvg-id="北京音乐广播" tvg-logo="" group-title="15-Radio#大陆",北京音乐广播
+https://lhttp.qtfm.cn/live/332/64k.mp3
+#EXTINF:-1 tvg-id="天津卫视伴音" tvg-logo="" group-title="15-Radio#大陆",天津卫视伴音
+https://piccpndali.v.myalicdn.com/audio/tianjin_2.m3u8
+#EXTINF:-1 tvg-id="沧州长书文艺广播" tvg-logo="" group-title="15-Radio#大陆",沧州长书文艺广播
+https://lhttp.qingting.fm/live/5021902/64k.mp3
+#EXTINF:-1 tvg-id="河北交通广播" tvg-logo="" group-title="15-Radio#大陆",河北交通广播
+https://radio.pull.hebtv.com/live/hebjt.m3u8
+#EXTINF:-1 tvg-id="河北汽车音乐台" tvg-logo="" group-title="15-Radio#大陆",河北汽车音乐台
+https://radio.pull.hebtv.com/live/hebqcyy.m3u8
+#EXTINF:-1 tvg-id="河北经济广播（故事广播）" tvg-logo="" group-title="15-Radio#大陆",河北经济广播（故事广播）
+https://radio.pull.hebtv.com/live/hebjj.m3u8
+#EXTINF:-1 tvg-id="河北音乐广播" tvg-logo="" group-title="15-Radio#大陆",河北音乐广播
+https://radio.pull.hebtv.com/live/hebyy.m3u8
+#EXTINF:-1 tvg-id="沈阳经典音乐广播" tvg-logo="" group-title="15-Radio#大陆",沈阳经典音乐广播
+http://lhttp.qingting.fm/live/5022520/64k.mp3
+#EXTINF:-1 tvg-id="辽宁卫视伴音" tvg-logo="" group-title="15-Radio#大陆",辽宁卫视伴音
+https://piccpndali.v.myalicdn.com/audio/liaoning_2.m3u8
+#EXTINF:-1 tvg-id="辽宁广播电视台音乐广播" tvg-logo="" group-title="15-Radio#大陆",辽宁广播电视台音乐广播
+http://lhttp.qingting.fm/live/1101/64k.mp3
+#EXTINF:-1 tvg-id="辽宁经典流行音乐广播" tvg-logo="" group-title="15-Radio#大陆",辽宁经典流行音乐广播
+http://lhttp.qingting.fm/live/20021/64k.mp3
+#EXTINF:-1 tvg-id="哈尔滨古典音乐广播" tvg-logo="" group-title="15-Radio#大陆",哈尔滨古典音乐广播
+http://lhttp.qingting.fm/live/5022338/64k.mp3
+#EXTINF:-1 tvg-id="上海戏剧曲艺广播" tvg-logo="" group-title="15-Radio#大陆",上海戏剧曲艺广播
+https://lhttp.qingting.fm/live/269/64k.mp3
+#EXTINF:-1 tvg-id="上海新闻广播 FM93.4 AM990" tvg-logo="" group-title="15-Radio#大陆",上海新闻广播 FM93.4 AM990
+https://lhttp-hw.qtfm.cn/live/270/64k.mp3
+#EXTINF:-1 tvg-id="上海流行音乐广播 动感101 FM101.7" tvg-logo="" group-title="15-Radio#大陆",上海流行音乐广播 动感101 FM101.7
+https://lhttp-hw.qtfm.cn/live/274/64k.mp3
+#EXTINF:-1 tvg-id="上海第一财经广播 FM90.9" tvg-logo="" group-title="15-Radio#大陆",上海第一财经广播 FM90.9
+https://lhttp-hw.qtfm.cn/live/276/64k.mp3
+#EXTINF:-1 tvg-id="上海经典金曲广播 FM103.7" tvg-logo="" group-title="15-Radio#大陆",上海经典金曲广播 FM103.7
+https://lhttp-hw.qtfm.cn/live/273/64k.mp3
+#EXTINF:-1 tvg-id="上海经典音乐广播 FM94.7" tvg-logo="" group-title="15-Radio#大陆",上海经典音乐广播 FM94.7
+https://lhttp-hw.qtfm.cn/live/267/64k.mp3
+#EXTINF:-1 tvg-id="第一财经（一财官网线路）" tvg-logo="" group-title="15-Radio#大陆",第一财经（一财官网线路）
+https://a1live.livecdn.yicai.com/live/yicai_radio.m3u8
+#EXTINF:-1 tvg-id="第一财经电视伴音" tvg-logo="" group-title="15-Radio#大陆",第一财经电视伴音
+http://a1live.livecdn.yicai.com/live/radio_tv.m3u8
+#EXTINF:-1 tvg-id="江苏经典流行音乐广播" tvg-logo="" group-title="15-Radio#大陆",江苏经典流行音乐广播
+https://lhttp.qtfm.cn/live/4938/64k.mp3
+#EXTINF:-1 tvg-id="苏州新闻广播" tvg-logo="" group-title="15-Radio#大陆",苏州新闻广播
+http://lhttp.qingting.fm/live/2808/64k.mp3
+#EXTINF:-1 tvg-id="苏州都市音乐广播" tvg-logo="" group-title="15-Radio#大陆",苏州都市音乐广播
+http://lhttp.qingting.fm/live/2803/64k.mp3
+#EXTINF:-1 tvg-id="浙江城市之声" tvg-logo="" group-title="15-Radio#大陆",浙江城市之声
+http://ali-m-l.cztv.com/channels/lantian/fm107/128k.m3u8
+#EXTINF:-1 tvg-id="安徽交通广播" tvg-logo="" group-title="15-Radio#大陆",安徽交通广播
+https://lhttp.qtfm.cn/live/1949/64k.mp3
+#EXTINF:-1 tvg-id="安徽卫视伴音" tvg-logo="" group-title="15-Radio#大陆",安徽卫视伴音
+https://piccpndali.v.myalicdn.com/audio/anhui_2.m3u8
+#EXTINF:-1 tvg-id="安徽小说评书广播" tvg-logo="" group-title="15-Radio#大陆",安徽小说评书广播
+https://lhttp.qtfm.cn/live/1951/64k.mp3
+#EXTINF:-1 tvg-id="安徽音乐广播" tvg-logo="" group-title="15-Radio#大陆",安徽音乐广播
+https://lhttp.qtfm.cn/live/1947/64k.mp3
+#EXTINF:-1 tvg-id="厦门综合广播" tvg-logo="" group-title="15-Radio#大陆",厦门综合广播
+http://lhttp.qingting.fm/live/1737/64k.mp3
+#EXTINF:-1 tvg-id="厦门音乐广播" tvg-logo="" group-title="15-Radio#大陆",厦门音乐广播
+https://lhttp.qtfm.cn/live/1739/64k.mp3
+#EXTINF:-1 tvg-id="山东交通广播" tvg-logo="" group-title="15-Radio#大陆",山东交通广播
+http://audiolive302.iqilu.com/sdradioJiaotong/sdradio05/playlist.m3u8
+#EXTINF:-1 tvg-id="山东卫视伴音" tvg-logo="" group-title="15-Radio#大陆",山东卫视伴音
+https://piccpndali.v.myalicdn.com/audio/shandong_2.m3u8
+#EXTINF:-1 tvg-id="山东音乐广播" tvg-logo="" group-title="15-Radio#大陆",山东音乐广播
+http://audiolive302.iqilu.com/sdradioYinyue/sdradio07/playlist.m3u8
+#EXTINF:-1 tvg-id="济南故事广播" tvg-logo="" group-title="15-Radio#大陆",济南故事广播
+https://lhttp.qtfm.cn/live/1672/64k.mp3
+#EXTINF:-1 tvg-id="青岛新闻广播" tvg-logo="" group-title="15-Radio#大陆",青岛新闻广播
+http://lhttp.qingting.fm/live/1673/64k.mp3
+#EXTINF:-1 tvg-id="河南交通广播" tvg-logo="" group-title="15-Radio#大陆",河南交通广播
+https://stream.hndt.com/live/jiaotong/playlist.m3u8
+#EXTINF:-1 tvg-id="河南戏曲广播" tvg-logo="" group-title="15-Radio#大陆",河南戏曲广播
+https://stream.hndt.com/live/yule/playlist.m3u8
+#EXTINF:-1 tvg-id="河南音乐广播" tvg-logo="" group-title="15-Radio#大陆",河南音乐广播
+https://stream.hndt.com/live/yinyue/playlist.m3u8
+#EXTINF:-1 tvg-id="郑州人民广播电台 新闻广播" tvg-logo="" group-title="15-Radio#大陆",郑州人民广播电台 新闻广播
+http://lhttp.qingting.fm/live/1220/64k.mp3
+#EXTINF:-1 tvg-id="湖北之声（调频版）（2）" tvg-logo="" group-title="15-Radio#大陆",湖北之声（调频版）（2）
+https://lhttp.qingting.fm/live/1303/64k.mp3
+#EXTINF:-1 tvg-id="湖北卫视伴音" tvg-logo="" group-title="15-Radio#大陆",湖北卫视伴音
+https://piccpndali.v.myalicdn.com/audio/hubei_2.m3u8
+#EXTINF:-1 tvg-id="湖北经典音乐广播" tvg-logo="" group-title="15-Radio#大陆",湖北经典音乐广播
+https://lhttp.qtfm.cn/live/1296/64k.mp3
+#EXTINF:-1 tvg-id="湖南金鹰之声" tvg-logo="" group-title="15-Radio#大陆",湖南金鹰之声
+http://a.live.hnradio.com/jypd/radio120k_jypd.m3u8?auth_key=1588751199-0-0-e412c6c15ca2bf1ad6f0833c2bd73bb2
+#EXTINF:-1 tvg-id="广东交通之声" tvg-logo="" group-title="15-Radio#大陆",广东交通之声
+https://lhttp.qtfm.cn/live/1262/64k.mp3
+#EXTINF:-1 tvg-id="广东南粤之声" tvg-logo="" group-title="15-Radio#大陆",广东南粤之声
+https://lhttp.qtfm.cn/live/470/64k.mp3
+#EXTINF:-1 tvg-id="广东城市之声" tvg-logo="" group-title="15-Radio#大陆",广东城市之声
+https://lhttp.qtfm.cn/live/469/64k.mp3
+#EXTINF:-1 tvg-id="广东股市广播" tvg-logo="" group-title="15-Radio#大陆",广东股市广播
+https://lhttp.qtfm.cn/live/4847/64k.mp3
+#EXTINF:-1 tvg-id="广东音乐之声" tvg-logo="" group-title="15-Radio#大陆",广东音乐之声
+https://lhttp.qtfm.cn/live/1260/64k.mp3
+#EXTINF:-1 tvg-id="广州市番禺区广播电台" tvg-logo="" group-title="15-Radio#大陆",广州市番禺区广播电台
+https://lhttp.qtfm.cn/live/20212427/64k.mp3
+#EXTINF:-1 tvg-id="广州经济交通广播" tvg-logo="" group-title="15-Radio#大陆",广州经济交通广播
+http://lhttp.qingting.fm/live/4955/64k.mp3
+#EXTINF:-1 tvg-id="深圳交通广播" tvg-logo="" group-title="15-Radio#大陆",深圳交通广播
+http://lhttp.qingting.fm/live/1272/64k.mp3
+#EXTINF:-1 tvg-id="深圳生活广播" tvg-logo="" group-title="15-Radio#大陆",深圳生活广播
+http://lhttp.qingting.fm/live/1273/64k.mp3
+#EXTINF:-1 tvg-id="深圳综艺广播" tvg-logo="" group-title="15-Radio#大陆",深圳综艺广播
+http://lhttp.qingting.fm/live/1271/64k.mp3
+#EXTINF:-1 tvg-id="四川交通广播" tvg-logo="" group-title="15-Radio#大陆",四川交通广播
+https://lhttp.qtfm.cn/live/4886/64k.mp3
+#EXTINF:-1 tvg-id="四川卫视伴音" tvg-logo="" group-title="15-Radio#大陆",四川卫视伴音
+https://piccpndali.v.myalicdn.com/audio/sichuan_2.m3u8
+#EXTINF:-1 tvg-id="四川新闻广播" tvg-logo="" group-title="15-Radio#大陆",四川新闻广播
+https://lhttp.qtfm.cn/live/4906/64k.mp3
+#EXTINF:-1 tvg-id="四川音乐广播" tvg-logo="" group-title="15-Radio#大陆",四川音乐广播
+https://lhttp.qtfm.cn/live/1110/64k.mp3
+#EXTINF:-1 tvg-id="50首经典古典音乐" tvg-logo="" group-title="15-Radio#大陆",50首经典古典音乐
+https://lhttp-hw.qtfm.cn/live/5022308/64k.mp3
+#EXTINF:-1 tvg-id="90.7mixfm" tvg-logo="" group-title="15-Radio#大陆",90.7mixfm
+https://lhttp.qingting.fm/live/15318146/64k.mp3
+#EXTINF:-1 tvg-id="Alxa Chinese Radio" tvg-logo="" group-title="15-Radio#大陆",Alxa Chinese Radio
+http://lhttp.qingting.fm/live/5022521/64k.mp3
+#EXTINF:-1 tvg-id="Anison动漫音乐台" tvg-logo="" group-title="15-Radio#大陆",Anison动漫音乐台
+http://pool.anison.fm:9000/AniSonFM(320)?
+#EXTINF:-1 tvg-id="AsiaFM亚洲天空台" tvg-logo="" group-title="15-Radio#大陆",AsiaFM亚洲天空台
+http://funradio.cn:8000/funradio
+#EXTINF:-1 tvg-id="AsiaFM 亚洲热歌台【2023.10.17】" tvg-logo="" group-title="15-Radio#大陆",AsiaFM 亚洲热歌台【2023.10.17】
+http://hot.asiafm.net:8000/asiafm
+#EXTINF:-1 tvg-id="AsiaFM 亚洲粤语台【2023.10.18】" tvg-logo="" group-title="15-Radio#大陆",AsiaFM 亚洲粤语台【2023.10.18】
+http://yyt.asiafm.net:8000/asiafm
+#EXTINF:-1 tvg-id="AsiaFM亚洲经典台" tvg-logo="" group-title="15-Radio#大陆",AsiaFM亚洲经典台
+https://lhttp.qingting.fm/live/5021912/64k.mp3
+#EXTINF:-1 tvg-id="AsiaFM 亚洲经典台【2023.10.17】" tvg-logo="" group-title="15-Radio#大陆",AsiaFM 亚洲经典台【2023.10.17】
+http://goldfm.cn:8000/goldfm
+#EXTINF:-1 tvg-id="AsiaFM亚洲音乐台(新)" tvg-logo="" group-title="15-Radio#大陆",AsiaFM亚洲音乐台(新)
+https://live.xmcdn.com/live/764/64.m3u8
+#EXTINF:-1 tvg-id="AsiaFM HD音乐台" tvg-logo="" group-title="15-Radio#大陆",AsiaFM HD音乐台
+http://asiafm.hk:8000/asiahd
+#EXTINF:-1 tvg-id="Auto FM汽车联播网" tvg-logo="" group-title="15-Radio#大陆",Auto FM汽车联播网
+https://lhttp.qtfm.cn/live/15318569/64k.mp3
+#EXTINF:-1 tvg-id="BRTV北京文艺广播" tvg-logo="" group-title="15-Radio#大陆",BRTV北京文艺广播
+https://brtv-radiolive.rbc.cn/alive/fm876.m3u8
+#EXTINF:-1 tvg-id="BRTV北京新闻广播" tvg-logo="" group-title="15-Radio#大陆",BRTV北京新闻广播
+https://brtv-radiolive.rbc.cn/alive/fm945.m3u8
+#EXTINF:-1 tvg-id="BRTV北京音乐广播" tvg-logo="" group-title="15-Radio#大陆",BRTV北京音乐广播
+https://brtv-radiolive.rbc.cn/alive/fm974.m3u8
+#EXTINF:-1 tvg-id="BTV文艺伴音" tvg-logo="" group-title="15-Radio#大陆",BTV文艺伴音
+https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv2_1/index.m3u8?adapt=0&BR=audio
+#EXTINF:-1 tvg-id="BTV生活伴音" tvg-logo="" group-title="15-Radio#大陆",BTV生活伴音
+https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv7_1/index.m3u8?adapt=0&BR=audio
+#EXTINF:-1 tvg-id="BTV科教伴音" tvg-logo="" group-title="15-Radio#大陆",BTV科教伴音
+https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv3_1/index.m3u8?adapt=0&BR=audio
+#EXTINF:-1 tvg-id="BTV财经伴音" tvg-logo="" group-title="15-Radio#大陆",BTV财经伴音
+https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv5_1/index.m3u8?adapt=0&BR=audio
+#EXTINF:-1 tvg-id="CCTV-1综合伴音" tvg-logo="" group-title="15-Radio#大陆",CCTV-1综合伴音
+https://piccpndali.v.myalicdn.com/audio/cctv1_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-2财经伴音" tvg-logo="" group-title="15-Radio#大陆",CCTV-2财经伴音
+https://piccpndali.v.myalicdn.com/audio/cctv2_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-3综艺伴音" tvg-logo="" group-title="15-Radio#大陆",CCTV-3综艺伴音
+https://piccpndali.v.myalicdn.com/audio/cctv3_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-4中文国际伴音" tvg-logo="" group-title="15-Radio#大陆",CCTV-4中文国际伴音
+https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-4中文国际欧洲伴音" tvg-logo="" group-title="15-Radio#大陆",CCTV-4中文国际欧洲伴音
+https://piccpndali.v.myalicdn.com/audio/cctveurope_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-4中文国际美洲伴音" tvg-logo="" group-title="15-Radio#大陆",CCTV-4中文国际美洲伴音
+https://piccpndali.v.myalicdn.com/audio/cctvamerica_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-5体育伴音" tvg-logo="" group-title="15-Radio#大陆",CCTV-5体育伴音
+https://piccpndali.v.myalicdn.com/audio/cctv5_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-5+体育赛事伴音" tvg-logo="" group-title="15-Radio#大陆",CCTV-5+体育赛事伴音
+https://piccpndali.v.myalicdn.com/audio/cctv5plus_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-6电影频道伴音" tvg-logo="" group-title="15-Radio#大陆",CCTV-6电影频道伴音
+https://piccpndali.v.myalicdn.com/audio/cctv6_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-8电视剧伴音" tvg-logo="" group-title="15-Radio#大陆",CCTV-8电视剧伴音
+https://piccpndali.v.myalicdn.com/audio/cctv8_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-10科教伴音" tvg-logo="" group-title="15-Radio#大陆",CCTV-10科教伴音
+https://piccpndali.v.myalicdn.com/audio/cctv10_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-11戏曲伴音" tvg-logo="" group-title="15-Radio#大陆",CCTV-11戏曲伴音
+https://piccpndali.v.myalicdn.com/audio/cctv11_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-12社会与法伴音" tvg-logo="" group-title="15-Radio#大陆",CCTV-12社会与法伴音
+https://piccpndali.v.myalicdn.com/audio/cctv12_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-13 新闻（伴音）" tvg-logo="" group-title="15-Radio#大陆",CCTV-13 新闻（伴音）
+https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-15音乐伴音" tvg-logo="" group-title="15-Radio#大陆",CCTV-15音乐伴音
+https://piccpndali.v.myalicdn.com/audio/cctv15_2.m3u8
+#EXTINF:-1 tvg-id="CCTV农业节目伴音" tvg-logo="" group-title="15-Radio#大陆",CCTV农业节目伴音
+https://piccpndali.v.myalicdn.com/audio/cctv17_2.m3u8
+#EXTINF:-1 tvg-id="CCTV奥林匹克伴音" tvg-logo="" group-title="15-Radio#大陆",CCTV奥林匹克伴音
+https://piccpndali.v.myalicdn.com/audio/cctv16_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-少儿伴音" tvg-logo="" group-title="15-Radio#大陆",CCTV-少儿伴音
+https://piccpndali.v.myalicdn.com/audio/cctv14_2.m3u8
+#EXTINF:-1 tvg-id="China Plus" tvg-logo="" group-title="15-Radio#大陆",China Plus
+https://sk.cri.cn/am846.m3u8
+#EXTINF:-1 tvg-id="Chinese Music World" tvg-logo="" group-title="15-Radio#大陆",Chinese Music World
+http://radio.chinesemusicworld.com/chinesemusic.ogg
+#EXTINF:-1 tvg-id="CNR-1 中国之声" tvg-logo="" group-title="15-Radio#大陆",CNR-1 中国之声
+http://ngcdn002.cnr.cn/live/zgzs/index.m3u8
+#EXTINF:-1 tvg-id="CNR-1 中国之声" tvg-logo="" group-title="15-Radio#大陆",CNR-1 中国之声
+https://satellitepull.cnr.cn/live/wxzgzs/playlist.m3u8?wsSession=28e11e3debee46427a9d53dc-174908087306150&wsIPSercert=f7b6cfa8467acd0836b62cf14aa786d3
+#EXTINF:-1 tvg-id="CNR-2 经济之声" tvg-logo="" group-title="15-Radio#大陆",CNR-2 经济之声
+https://satellitepull.cnr.cn/live/wxjjzs/playlist.m3u8?wsSession=5849bb6c90cf7fc1a7e3eae9-174908108209742&wsIPSercert=f7b6cfa8467acd0836b62cf14aa786d3
+#EXTINF:-1 tvg-id="CNR-3 音乐之声" tvg-logo="" group-title="15-Radio#大陆",CNR-3 音乐之声
+http://antiserver.kuwo.cn/anti.s?rid=MUSIC_190038250&response=res&format=mp3|aac&type=convert_url&br=128kmp3&agent=iPhone&callback=getlink&jpcallback=getlink.mp3
+#EXTINF:-1 tvg-id="CNR-3 音乐之声" tvg-logo="" group-title="15-Radio#大陆",CNR-3 音乐之声
+https://ngcdn001.cnr.cn/live/yyzs/index.m3u8
+#EXTINF:-1 tvg-id="CNR-3 音乐之声" tvg-logo="" group-title="15-Radio#大陆",CNR-3 音乐之声
+https://satellitepull.cnr.cn/live/wxyyzs/playlist.m3u8?wsSession=28e11e3debee46427a9d53dc-174908117055114&wsIPSercert=f7b6cfa8467acd0836b62cf14aa786d3
+#EXTINF:-1 tvg-id="CNR-4 经典音乐广播" tvg-logo="" group-title="15-Radio#大陆",CNR-4 经典音乐广播
+http://satellitepull.cnr.cn/live/wxdszs/playlist.m3u8?wsSession=d8a4b41c6557ba30cfeebcdb-174709298057895&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6
+#EXTINF:-1 tvg-id="CNR-9 文艺之声" tvg-logo="" group-title="15-Radio#大陆",CNR-9 文艺之声
+http://satellitepull.cnr.cn/live/wxwyzs/playlist.m3u8?wsSession=d8b4488aebb72eb396f72a83-174705706427289&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6
+#EXTINF:-1 tvg-id="CNR-10 老年之声" tvg-logo="" group-title="15-Radio#大陆",CNR-10 老年之声
+http://satellitepull.cnr.cn/live/wxlnzs/playlist.m3u8?wsSession=b560e2b8d5c24aef0be2a5c7-174709253203252&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6
+#EXTINF:-1 tvg-id="Fenghuang" tvg-logo="" group-title="15-Radio#大陆",Fenghuang
+http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8
+#EXTINF:-1 tvg-id="Fm891线上音乐台" tvg-logo="" group-title="15-Radio#大陆",Fm891线上音乐台
+https://lhttp.qtfm.cn/live/20500215/64k.mp3
+#EXTINF:-1 tvg-id="Fred Film Radio(中文)" tvg-logo="" group-title="15-Radio#大陆",Fred Film Radio(中文)
+https://s10.webradio-hosting.com/proxy/fredradiocn/stream
+#EXTINF:-1 tvg-id="KBS韩国国际广播电台" tvg-logo="" group-title="15-Radio#大陆",KBS韩国国际广播电台
+https://api.xmgspace.me/api/kbs-stream/
+#EXTINF:-1 tvg-id="Lam Rim" tvg-logo="" group-title="15-Radio#大陆",Lam Rim
+http://199.180.72.2:9097/lamrim
+#EXTINF:-1 tvg-id="LA SALSERA Solo salsa...." tvg-logo="" group-title="15-Radio#大陆",LA SALSERA Solo salsa....
+https://stream.zeno.fm/vqnryd9b2wzuv
+#EXTINF:-1 tvg-id="MY FM全国音乐频道——FM106.3  长春少儿与老年生活广播" tvg-logo="" group-title="15-Radio#大陆",MY FM全国音乐频道——FM106.3  长春少儿与老年生活广播
+http://lhttp.qingting.fm/live/4984/64k.mp3
+#EXTINF:-1 tvg-id="MY FM全国音乐频道·广州" tvg-logo="" group-title="15-Radio#大陆",MY FM全国音乐频道·广州
+http://lhttp.qingting.fm/live/20194/64k.mp3
+#EXTINF:-1 tvg-id="Radio Maria Chinese" tvg-logo="" group-title="15-Radio#大陆",Radio Maria Chinese
+https://onair7.xdevel.com/proxy/xautocloud_nwct_1310?mp=/;stream/
+#EXTINF:-1 tvg-id="REPLAY NEWS - 中文 每5分钟播报一次新闻的电台" tvg-logo="" group-title="15-Radio#大陆",REPLAY NEWS - 中文 每5分钟播报一次新闻的电台
+https://replaynewszh.ice.infomaniak.ch/replaynewszh-128.mp3
+#EXTINF:-1 tvg-id="Russian Chinese Music Radio 俄中音乐台" tvg-logo="" group-title="15-Radio#大陆",Russian Chinese Music Radio 俄中音乐台
+https://stream.zeno.fm/txtltqtgns3vv
+#EXTINF:-1 tvg-id="Shanghai FM 101 上海动感101" tvg-logo="" group-title="15-Radio#大陆",Shanghai FM 101 上海动感101
+https://lhttp.qingting.fm/live/274/64k.mp3
+#EXTINF:-1 tvg-id="Urumtsi Uyghur Radio" tvg-logo="" group-title="15-Radio#大陆",Urumtsi Uyghur Radio
+http://ls.qingting.fm/live/1923.m3u8
+#EXTINF:-1 tvg-id="东方卫视伴音" tvg-logo="" group-title="15-Radio#大陆",东方卫视伴音
+https://piccpndali.v.myalicdn.com/audio/dongfang_2.m3u8
+#EXTINF:-1 tvg-id="两广之声音乐台" tvg-logo="" group-title="15-Radio#大陆",两广之声音乐台
+https://lhttp.qtfm.cn/live/20500149/64k.mp3
+#EXTINF:-1 tvg-id="中国之声" tvg-logo="" group-title="15-Radio#大陆",中国之声
+https://ngcdn001.cnr.cn/live/zgzs/index.m3u8
+#EXTINF:-1 tvg-id="中国宣泄情感摇滚" tvg-logo="" group-title="15-Radio#大陆",中国宣泄情感摇滚
+https://stream.zeno.fm/epio7gie1y7uv
+#EXTINF:-1 tvg-id="云梦音乐台" tvg-logo="" group-title="15-Radio#大陆",云梦音乐台
+https://lhttp.qtfm.cn/live/20500187/64k.mp3
+#EXTINF:-1 tvg-id="休息音乐🎶" tvg-logo="" group-title="15-Radio#大陆",休息音乐🎶
+https://az1.mediacp.eu/listen/airport-lounge-radio/radio.mp3
+#EXTINF:-1 tvg-id="健康广播" tvg-logo="" group-title="15-Radio#大陆",健康广播
+https://lhttp-hw.qtfm.cn/live/20470/64k.mp3
+#EXTINF:-1 tvg-id="动听音乐台" tvg-logo="" group-title="15-Radio#大陆",动听音乐台
+https://lhttp-hw.qtfm.cn/live/5022107/64k.mp3
+#EXTINF:-1 tvg-id="南方生活广播" tvg-logo="" group-title="15-Radio#大陆",南方生活广播
+https://lhttp.qtfm.cn/live/468/64k.mp3
+#EXTINF:-1 tvg-id="合肥故事广播" tvg-logo="" group-title="15-Radio#大陆",合肥故事广播
+http://lhttp.qingting.fm/live/1961/64k.mp3
+#EXTINF:-1 tvg-id="听·越剧" tvg-logo="" group-title="15-Radio#大陆",听·越剧
+https://lhttp.qtfm.cn/live/20500178/64k.mp3
+#EXTINF:-1 tvg-id="和谐铁路之声" tvg-logo="" group-title="15-Radio#大陆",和谐铁路之声
+https://stream.zeno.fm/gzsk9r47sc9uv
+#EXTINF:-1 tvg-id="国际新闻" tvg-logo="" group-title="15-Radio#大陆",国际新闻
+https://lhttp.qtfm.cn/live/20500172/64k.mp3
+#EXTINF:-1 tvg-id="复兴电台（测试）" tvg-logo="" group-title="15-Radio#大陆",复兴电台（测试）
+http://202.39.43.67:1935/live/RA000024/chunklist.m3u8
+#EXTINF:-1 tvg-id="天籁之音 - 经典正流行" tvg-logo="" group-title="15-Radio#大陆",天籁之音 - 经典正流行
+http://play-radio-stream3.hndt.com/now/WUBA5hW2/chunklist.m3u8
+#EXTINF:-1 tvg-id="安丘924(FM92.4)" tvg-logo="" group-title="15-Radio#大陆",安丘924(FM92.4)
+http://lhttp.qingting.fm/live/20212216/64k.mp3
+#EXTINF:-1 tvg-id="幻想乡电台Gensokyo Radio" tvg-logo="" group-title="15-Radio#大陆",幻想乡电台Gensokyo Radio
+https://stream.gensokyoradio.net/3
+#EXTINF:-1 tvg-id="心灵音乐馆" tvg-logo="" group-title="15-Radio#大陆",心灵音乐馆
+http://stream3.hndt.com/now/AFqvb0VX/playlist.m3u8
+#EXTINF:-1 tvg-id="怀旧音乐广播" tvg-logo="" group-title="15-Radio#大陆",怀旧音乐广播
+https://live.ximalaya.com/radio-first-page-app/live/2629/64.m3u8
+#EXTINF:-1 tvg-id="怀集音乐之声" tvg-logo="" group-title="15-Radio#大陆",怀集音乐之声
+https://lhttp.qingting.fm/live/4804/64k.mp3
+#EXTINF:-1 tvg-id="恐怖在线（周一至周五23:11）" tvg-logo="" group-title="15-Radio#大陆",恐怖在线（周一至周五23:11）
+https://acast01.kolorboxlab.com/radio/8010/radio.mp3
+#EXTINF:-1 tvg-id="故事广播-阿基米德故事会" tvg-logo="" group-title="15-Radio#大陆",故事广播-阿基米德故事会
+https://lhttp.qtfm.cn/live/20500182/64k.mp3
+#EXTINF:-1 tvg-id="星空电台 STAR RADIO" tvg-logo="" group-title="15-Radio#大陆",星空电台 STAR RADIO
+https://lhttp-hw.qtfm.cn/live/5022379/64k.mp3
+#EXTINF:-1 tvg-id="格莱美音乐台" tvg-logo="" group-title="15-Radio#大陆",格莱美音乐台
+http://play-radio-stream3.hndt.com/now/yorSd1X2/chunklist.m3u8
+#EXTINF:-1 tvg-id="武汉新闻广播" tvg-logo="" group-title="15-Radio#大陆",武汉新闻广播
+http://lhttp.qingting.fm/live/20198/64k.mp3
+#EXTINF:-1 tvg-id="武汉经典音乐广播·岁月悠长，听见好时光" tvg-logo="" group-title="15-Radio#大陆",武汉经典音乐广播·岁月悠长，听见好时光
+http://ls.qingting.fm/live/1297.m3u8
+#EXTINF:-1 tvg-id="民谣·蓝调" tvg-logo="" group-title="15-Radio#大陆",民谣·蓝调
+http://stream3.hndt.com/now/XWfN89gh/playlist.m3u8
+#EXTINF:-1 tvg-id="泉州刺桐之声" tvg-logo="" group-title="15-Radio#大陆",泉州刺桐之声
+https://lhttp.qingting.fm/live/5022360/64k.mp3
+#EXTINF:-1 tvg-id="海上财经" tvg-logo="" group-title="15-Radio#大陆",海上财经
+https://lhttp.qtfm.cn/live/20500170/64k.mp3
+#EXTINF:-1 tvg-id="涿州综合广播年代音乐959" tvg-logo="" group-title="15-Radio#大陆",涿州综合广播年代音乐959
+https://lhttp.qtfm.cn/live/5021381/64k.mp3
+#EXTINF:-1 tvg-id="福州新闻广播" tvg-logo="" group-title="15-Radio#大陆",福州新闻广播
+http://lhttp.qingting.fm/live/5025/64k.mp3
+#EXTINF:-1 tvg-id="经典105·山东经典音乐广播" tvg-logo="" group-title="15-Radio#大陆",经典105·山东经典音乐广播
+http://audiolive302.iqilu.com/sdradioShenghuo/sdradio04/playlist.m3u8
+#EXTINF:-1 tvg-id="经济之声" tvg-logo="" group-title="15-Radio#大陆",经济之声
+https://ngcdn002.cnr.cn/live/jjzs/index.m3u8
+#EXTINF:-1 tvg-id="蒙古之声" tvg-logo="" group-title="15-Radio#大陆",蒙古之声
+https://api.xmgspace.me/api/vom-latest/
+#EXTINF:-1 tvg-id="衡水交通评书广播" tvg-logo="" group-title="15-Radio#大陆",衡水交通评书广播
+https://lhttp.qtfm.cn/live/5021940/64k.mp3
+#EXTINF:-1 tvg-id="顺德音乐之声" tvg-logo="" group-title="15-Radio#大陆",顺德音乐之声
+https://lhttp.qtfm.cn/live/20500150/64k.mp3
+#EXTINF:-1 tvg-id="高阳县怀旧金曲964" tvg-logo="" group-title="15-Radio#大陆",高阳县怀旧金曲964
+http://lhttp.qingting.fm/live/5021555/64k.mp3?
