@@ -1897,6 +1897,8 @@ http://ls.qingting.fm/live/1674.m3u8
 http://live.xmcdn.com/live/816/64.m3u8
 #EXTINF:-1 group-title="15-Radio#大陆",青岛西海岸城市生活广播 FM92.6
 http://ls.qingting.fm/live/33446.m3u8
+#EXTINF:-1 tvg-logo="https://live.fanmingming.com/radio/My%20Radio.png" group-title="15-Radio#大陆",My Radio
+https://stream.hndt.com/live/yingshi/playlist.m3u8
 #EXTINF:-1 group-title="15-Radio#大陆",大象资讯台
 https://stream.hndt.com/live/nongcun/playlist.m3u8
 #EXTINF:-1 group-title="15-Radio#大陆",天籁之音-国风
@@ -2265,5 +2267,3 @@ http://ls.qingting.fm/live/1909.m3u8
 http://ls.qingting.fm/live/78923.m3u8
 #EXTINF:-1 group-title="15-Radio#大陆",新疆蒙古语广播
 http://ls.qingting.fm/live/1903.m3u8
-#EXTINF:-1 tvg-logo="https://live.fanmingming.com/radio/My%20Radio.png" group-title="15-Radio#大陆",My Radio
-https://stream.hndt.com/live/yingshi/playlist.m3u8
