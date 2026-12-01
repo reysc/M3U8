@@ -247,8 +247,6 @@ https://webtvstream.bhtelecom.ba/filmbox_premium.m3u8
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8
 #EXTINF:-1 tvg-id="KCM" tvg-logo="" group-title="06#轮播",KCM
 https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8
-#EXTINF:-1 tvg-id="Kinomix" tvg-logo="" group-title="06#轮播",Kinomix
-http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 tvg-id="Paramount Network" tvg-logo="" group-title="06#轮播",Paramount Network
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="Sony Max" tvg-logo="" group-title="06#轮播",Sony Max
@@ -271,8 +269,6 @@ https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-a
 https://freem3u.xyz/api/live/play.m3u8?vid=215
 #EXTINF:-1 tvg-id="AXN Asia" tvg-logo="" group-title="07#外语",AXN Asia
 http://103.165.207.108:8000/play/a00n/index.m3u8
-#EXTINF:-1 tvg-id="AXN Asia" tvg-logo="" group-title="07#外语",AXN Asia
-http://antm.dynu.net:14285/rtp/232.84.1.14:8058
 #EXTINF:-1 tvg-id="Cartoonito Asia" tvg-logo="" group-title="07#外语",Cartoonito Asia
 http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
 #EXTINF:-1 tvg-id="Cartoon Network Asia" tvg-logo="" group-title="07#外语",Cartoon Network Asia
@@ -297,16 +293,12 @@ http://45.186.106.147:8880/play/a06f/index.m3u8
 https://cdn.qd.je/163189/ch5
 #EXTINF:-1 tvg-id="China Travel" tvg-logo="" group-title="07#外语",China Travel
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
-#EXTINF:-1 tvg-id="Cinemax Asia" tvg-logo="" group-title="07#外语",Cinemax Asia
-http://antm.dynu.net:14285/rtp/232.84.1.20:8094
 #EXTINF:-1 tvg-id="CNA" tvg-logo="" group-title="07#外语",CNA
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
 #EXTINF:-1 tvg-id="CNA Originals" tvg-logo="" group-title="07#外语",CNA Originals
 https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CNA Originals" tvg-logo="" group-title="07#外语",CNA Originals
 https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Crime + Investigation Asia" tvg-logo="" group-title="07#外语",Crime + Investigation Asia
-https://cdn09jtedge.indihometv.com/joss/133/crimeinvestigation/index.m3u8
 #EXTINF:-1 tvg-id="Discovering China" tvg-logo="" group-title="07#外语",Discovering China
 https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
 #EXTINF:-1 tvg-id="Discovery Channel Southeast Asia" tvg-logo="" group-title="07#外语",Discovery Channel Southeast Asia
@@ -325,8 +317,6 @@ https://amg01553-blueantmediaasi-zoomoonz-samsungnz-rdufn.amagi.tv/playlist/amg0
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Baicheng TV" tvg-logo="" group-title="08#地方",Baicheng TV
 https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
-#EXTINF:-1 tvg-id="Chaozhou Public Channel" tvg-logo="" group-title="08#地方",Chaozhou Public Channel
-http://113.64.146.48:1688/hls/4/index.m3u8
 #EXTINF:-1 tvg-id="Chifeng Comprehensive News Chanel" tvg-logo="" group-title="08#地方",Chifeng Comprehensive News Chanel
 http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
 #EXTINF:-1 tvg-id="Chuxiong News Channel" tvg-logo="" group-title="08#地方",Chuxiong News Channel
@@ -359,16 +349,6 @@ https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
 http://play1-qk.nmtv.cn/live/1769652109096027.m3u8
 #EXTINF:-1 tvg-id="NewsWorld" tvg-logo="" group-title="08#地方",NewsWorld
 https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8
-#EXTINF:-1 tvg-id="QTV-1" tvg-logo="" group-title="08#地方",QTV-1
-http://video10.qtv.com.cn/drm/qtv1at/manifest.m3u8
-#EXTINF:-1 tvg-id="QTV-2" tvg-logo="" group-title="08#地方",QTV-2
-http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8
-#EXTINF:-1 tvg-id="QTV-4" tvg-logo="" group-title="08#地方",QTV-4
-http://video10.qtv.com.cn/drm/qtv4at/manifest.m3u8
-#EXTINF:-1 tvg-id="QTV-5" tvg-logo="" group-title="08#地方",QTV-5
-http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8
-#EXTINF:-1 tvg-id="QTV-6" tvg-logo="" group-title="08#地方",QTV-6
-http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8
 #EXTINF:-1 tvg-id="Siping TV" tvg-logo="" group-title="08#地方",Siping TV
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
 #EXTINF:-1 tvg-id="Tonghua TV" tvg-logo="" group-title="08#地方",Tonghua TV
