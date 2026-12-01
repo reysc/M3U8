@@ -41,16 +41,6 @@ http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
 http://61.58.60.230:9319/live/100.m3u8
 #EXTINF:-1 group-title="03#华语",国会频道1
 http://61.58.60.230:9319/live/123.m3u8
-#EXTINF:-1 group-title="03#华语",新唐人亚太台
-https://live.ntdtv.com/aplive200/playlist.m3u8
-#EXTINF:-1 group-title="03#华语",新唐人加东台
-https://live.ntdtv.com/mllive860/playlist.m3u8
-#EXTINF:-1 group-title="03#华语",新唐人加西台
-https://live.ntdtv.com/cwlive220/playlist.m3u8
-#EXTINF:-1 group-title="03#华语",新唐人美东台
-https://ntd02.akamaized.net/HD-NY/index.m3u8
-#EXTINF:-1 group-title="03#华语",新唐人美西台
-https://live.ntdtv.com/uwlive990/playlist.m3u8
 #EXTINF:-1 group-title="03#华语",民视新闻
 http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
 #EXTINF:-1 group-title="03#华语",民视新闻
