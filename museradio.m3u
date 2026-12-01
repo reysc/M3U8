@@ -23,8 +23,6 @@ https://22903.live.streamtheworld.com/YES933_PREM.aac
 https://22403.live.streamtheworld.com/YES933_SC?dist=radiosingapore
 #EXTINF:-1 group-title="01-Radio#华语",佳音罗东宜兰FM90.3
 https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm903/playlist.m3u8
-#EXTINF:-1 group-title="01-Radio#华语",加拿大A1中文电台粤语
-http://s2.voscast.com:9530/;
 #EXTINF:-1 group-title="01-Radio#华语",加拿大中文电台FM 96.1
 https://5b2959fe11444.streamlock.net/radio/fm961.stream/chunklist_w441033106.m3u8
 #EXTINF:-1 group-title="01-Radio#华语",加拿大中文电台FM 96.1
@@ -45,8 +43,6 @@ https://livecast1.soundofhope.org/SF969
 https://19183.live.streamtheworld.com/CAPITAL958FMAAC.aac
 #EXTINF:-1 group-title="01-Radio#华语",正义电台
 http://211.20.119.103:8081
-#EXTINF:-1 tvg-id="法国国际广播电台" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/RFI_logo_2013.svg/1200px-RFI_logo_2013.svg.png" group-title="01-Radio#华语",法国国际广播电台
-http://rfichinois96k.ice.infomaniak.ch/rfichinois-96k.mp3
 #EXTINF:-1 tvg-id="法国国际广播电台" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/RFI_logo_2013.svg/1200px-RFI_logo_2013.svg.png" group-title="01-Radio#华语",法国国际广播电台
 https://rfienchinois64k.ice.infomaniak.ch/rfienchinois-64.mp3
 #EXTINF:-1 group-title="01-Radio#华语",热血时报电台
@@ -117,8 +113,6 @@ http://211.20.119.101:8081
 https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/am/playlist.m3u8
 #EXTINF:-1 group-title="01-Radio#华语",台北广播电台FM93.1
 https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/fm/playlist.m3u8
-#EXTINF:-1 group-title="01-Radio#华语",台湾九八新闻台
-http://n08.rcs.revma.com/55tyxsy4qtzuv?rj-ttl=5&rj-tok=AAABexIiGVkA-wjPtoygVgeNGQ
 #EXTINF:-1 group-title="01-Radio#华语",国立教育广播电台台北总台AM台
 https://wowza1.ner.gov.tw/TPAM/2/playlist.m3u8
 #EXTINF:-1 group-title="01-Radio#华语",国立教育广播电台台北总台FM台
@@ -491,8 +485,6 @@ https://lhttp.qingting.fm/live/839/64k.mp3
 http://ls.qingting.fm/live/1110.m3u8
 #EXTINF:-1 group-title="06-Radio#音乐",四川岷江音乐 FM95.5
 http://live.xmcdn.com/live/751/64.m3u8
-#EXTINF:-1 group-title="06-Radio#音乐",四川岷江音乐广播
-http://ls.qingting.fm/live/1110.m3u8
 #EXTINF:-1 tvg-id="天籁古典" tvg-logo="https://cmsres.dianzhenkeji.com/anonymous/2021/11/17/login.jpg" group-title="06-Radio#音乐",天籁古典
 http://stream3.hndt.com/now/MdOpB4zP/playlist.m3u8
 #EXTINF:-1 tvg-id="天籁古典" tvg-logo="https://cmsres.dianzhenkeji.com/anonymous/2021/11/17/login.jpg" group-title="06-Radio#音乐",天籁古典
@@ -520,8 +512,6 @@ http://ls.qingting.fm/live/2799.m3u8
 #EXTINF:-1 group-title="06-Radio#音乐",广东音乐之声 FM99.3
 http://live.xmcdn.com/live/74/64.m3u8
 #EXTINF:-1 group-title="06-Radio#音乐",广东音乐之声 FM99.3
-http://ls.qingting.fm/live/1260.m3u8
-#EXTINF:-1 group-title="06-Radio#音乐",广东音乐广播
 http://ls.qingting.fm/live/1260.m3u8
 #EXTINF:-1 group-title="06-Radio#音乐",广西音乐台 FM95.0
 http://ls.qingting.fm/live/4875.m3u8
@@ -611,10 +601,6 @@ http://ls.qingting.fm/live/23859.m3u8
 http://satellitepull.cnr.cn/live/wxszfy971/playlist.m3u8
 #EXTINF:-1 group-title="06-Radio#音乐",深圳飞扬音乐971
 http://ls.qingting.fm/live/1271.m3u8
-#EXTINF:-1 group-title="06-Radio#音乐",深圳飞扬音乐台
-http://satellitepull.cnr.cn/live/wxszfy971/playlist.m3u8
-#EXTINF:-1 group-title="06-Radio#音乐",深圳飞扬音乐台
-http://ls.qingting.fm/live/1271.m3u8
 #EXTINF:-1 tvg-id="清晨音乐台" tvg-logo="https://pic.qtfm.cn/2022/0211/20220211102019.jpeg" group-title="06-Radio#音乐",清晨音乐台
 http://live.xmcdn.com:80/live/1011/64.m3u8
 #EXTINF:-1 group-title="06-Radio#音乐",清晨音乐台
@@ -629,8 +615,6 @@ http://ls.qingting.fm/live/4865.m3u8
 http://ls.qingting.fm/live/4594.m3u8
 #EXTINF:-1 group-title="06-Radio#音乐",潮流音乐台
 http://play-radio-stream3.hndt.com/now/Or5au0KN/playlist.m3u8
-#EXTINF:-1 tvg-id="潮流音悦台" tvg-logo="https://cmsres.dianzhenkeji.com/files/images/2017/12/14/1513241956312964.png" group-title="06-Radio#音乐",潮流音悦台
-http://play-radio-stream3.hndt.com/now/Or5au0KN/playlist.m3u8
 #EXTINF:-1 group-title="06-Radio#音乐",珠海电台交通音乐875
 http://ls.qingting.fm/live/1275.m3u8
 #EXTINF:-1 group-title="06-Radio#音乐",石家庄音乐广播
@@ -641,8 +625,6 @@ http://live.xmcdn.com/live/504/64.m3u8
 http://live.xmcdn.com/live/791/64.m3u8
 #EXTINF:-1 group-title="06-Radio#音乐",秦皇岛体育音乐广播 FM97.3
 http://live.xmcdn.com/live/522/64.m3u8
-#EXTINF:-1 group-title="06-Radio#音乐",老歌音乐台
-http://live.xmcdn.com:80/live/2628/64.m3u8
 #EXTINF:-1 group-title="06-Radio#音乐",苏州音乐广播
 https://lhttp-hw.qtfm.cn/live/2803/64k.mp3
 #EXTINF:-1 group-title="06-Radio#音乐",苏州音乐广播
@@ -675,8 +657,6 @@ http://satellitepull.cnr.cn/live/wxcqyygb/playlist.m3u8
 http://ls.qingting.fm/live/647.m3u8
 #EXTINF:-1 group-title="06-Radio#音乐",重庆音乐广播 FM88.1
 http://live.xmcdn.com/live/131/64.m3u8
-#EXTINF:-1 group-title="06-Radio#音乐",重庆音乐广播 FM88.1
-http://satellitepull.cnr.cn/live/wxcqyygb/playlist.m3u8
 #EXTINF:-1 group-title="06-Radio#音乐",陕西音乐广播 FM98.8
 http://ls.qingting.fm/live/4873.m3u8
 #EXTINF:-1 group-title="06-Radio#音乐",青岛经典音乐调频 FM87.5
@@ -737,8 +717,6 @@ https://satellitepull.cnr.cn/live/wxhitfm/playlist.m3u8
 http://live.xmcdn.com/live/1043/64.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",CRI 中文环球广播
 http://sk.cri.cn/hyhq.m3u8
-#EXTINF:-1 tvg-logo="https://live.fanmingming.com/radio/华语环球广播.png" group-title="07-Radio#大陆",CRI 华语环球广播
-http://sk.cri.cn/hyhq.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",CRI 南海之声
 http://sk.cri.cn/nhzs.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",CRI 客家之声
@@ -753,12 +731,8 @@ http://live.xmcdn.com/live/1040/64.m3u8
 http://sk.cri.cn/hxfh.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",CRI 闽南之音
 http://live.xmcdn.com/live/1052/64.m3u8
-#EXTINF:-1 group-title="07-Radio#大陆",CRI南海之声
+#EXTINF:-1 group-title="07-Radio#大陆",CRI 南海之声
 http://satellitepull.cnr.cn/live/wxnhzs/playlist.m3u8
-#EXTINF:-1 group-title="07-Radio#大陆",CRI环球资讯广播
-http://sk.cri.cn/905.m3u8
-#EXTINF:-1 tvg-logo="https://live.fanmingming.com/radio/chinaplusradio.png" group-title="07-Radio#大陆",CRI电台英语新闻广播AM846
-http://sk.cri.cn/am846.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",Love Radio FM103.7
 http://ls.qingting.fm/live/273.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",Love Radio FM103.7
@@ -799,8 +773,6 @@ http://ls.qingting.fm/live/274.m3u8
 http://live.xmcdn.com/live/53/64.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",上海动感101 FM101.7
 http://lhttp.qingting.fm/live/274/64k.mp3
-#EXTINF:-1 group-title="07-Radio#大陆",上海动感101 FM101.7
-http://ls.qingting.fm/live/274.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",上海嘉定电台
 http://live.xmcdn.com/live/1238/64.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",上海城市沸点 FM100.1
@@ -837,8 +809,6 @@ http://lhttp.qingting.fm/live/275/64k.mp3
 http://ls.qingting.fm/live/275.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",东方都市广播•899驾车调频
 http://live.xmcdn.com/live/1732/64.m3u8
-#EXTINF:-1 group-title="07-Radio#大陆",中国之声
-http://ngcdn001.cnr.cn/live/zgzs/index.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",中国校园之声
 http://live.xmcdn.com/live/9/64.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",中山电台快乐888
@@ -1323,8 +1293,6 @@ http://ls.qingting.fm/live/4518.m3u8
 http://live.xmcdn.com/live/634/64.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",浙江交通之声 FM93
 http://ls.qingting.fm/live/4522.m3u8
-#EXTINF:-1 group-title="07-Radio#大陆",浙江动听
-http://ls.qingting.fm/live/4866.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",浙江城市之声 (私家车107) FM107
 http://live.xmcdn.com/live/638/64.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",浙江女主播电台 FM104.5
@@ -1447,8 +1415,6 @@ http://live.xmcdn.com/live/56/64.m3u8
 http://ls.qingting.fm/live/276.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",第一财经 FM97.7
 http://lhttp.qingting.fm/live/276/64k.mp3
-#EXTINF:-1 group-title="07-Radio#大陆",经济之声
-http://ngcdn002.cnr.cn/live/jjzs/index.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",苏州交通广播 FM104.8
 http://live.xmcdn.com/live/64/64.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",苏州戏曲广播
