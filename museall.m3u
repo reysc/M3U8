@@ -171,8 +171,6 @@ https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 https://cdn.istoikona.com/ccnrtv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="TV BRICS Chinese" tvg-logo="" group-title="04#华语",TV BRICS Chinese
 https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
-#EXTINF:-1 tvg-id="阳光电台" tvg-logo="" group-title="04#华语",阳光电台
-http://202.39.43.67:1935/live/RA000079/chunklist.m3u8
 #EXTINF:-1 tvg-id="9X Jalwa" tvg-logo="" group-title="05#音乐",9X Jalwa
 https://fta.ektv.in/live/161/master.m3u8
 #EXTINF:-1 tvg-id="9XM" tvg-logo="" group-title="05#音乐",9XM
@@ -1427,6 +1425,8 @@ https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8
 https://n13.rcs.revma.com/pet2dvug1bkvv
 #EXTINF:-1 tvg-id="高雄港都广播" tvg-logo="" group-title="11-Radio#华语",高雄港都广播
 https://n10.rcs.revma.com/q2m07dc59duvv
+#EXTINF:-1 tvg-id="阳光电台" tvg-logo="" group-title="11-Radio#华语",阳光电台
+http://202.39.43.67:1935/live/RA000079/chunklist.m3u8
 #EXTINF:-1 tvg-id="triple j" tvg-logo="https://cdn.shopify.com/s/files/1/0049/2607/9074/files/NEW_TRIPLEJ_REBRAND_LOGO_TEE_ART_copy_480x480.png" group-title="12-Radio#Music",triple j
 https://streaming.abc-cdn.net.au/audio/hls/triplejnsw.m3u8
 #EXTINF:-1 tvg-id="triple j" tvg-logo="https://cdn.shopify.com/s/files/1/0049/2607/9074/files/NEW_TRIPLEJ_REBRAND_LOGO_TEE_ART_copy_480x480.png" group-title="12-Radio#Music",triple j
