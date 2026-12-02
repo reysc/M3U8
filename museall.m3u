@@ -91,6 +91,10 @@ https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 https://srs.iybtv.cn/video/YBTV11/index.m3u8
 #EXTINF:-1 tvg-id="浙江国际频道" tvg-logo="" group-title="02#卫视",浙江国际频道
 https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
+#EXTINF:-1 group-title="03#上海",东方卫视
+http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
+#EXTINF:-1 group-title="03#上海",东方卫视4K
+https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 #EXTINF:-1 group-title="03#上海",东方购物HD
 http://ocj2.kksmg.com/ocj2/ocj2.m3u8
 #EXTINF:-1 tvg-id="Hakka TV" tvg-logo="" group-title="04#华语",Hakka TV
@@ -2555,8 +2559,14 @@ http://ls.qingting.fm/live/276.m3u8
 http://lhttp.qingting.fm/live/276/64k.mp3
 #EXTINF:-1 tvg-id="第一财经电视伴音" tvg-logo="" group-title="17-Radio#大陆",第一财经电视伴音
 http://a1live.livecdn.yicai.com/live/radio_tv.m3u8
+#EXTINF:-1 tvg-id="纪实人文伴音" tvg-logo="" group-title="17-Radio#大陆",纪实人文伴音
+https://rscdn.ajmide.com/r_3171/nglive_3171.m3u8
 #EXTINF:-1 tvg-id="第一财经（一财官网线路）" tvg-logo="" group-title="17-Radio#大陆",第一财经（一财官网线路）
 https://a1live.livecdn.yicai.com/live/yicai_radio.m3u8
+#EXTINF:-1 group-title="17-Radio#大陆",上海天气台
+https://lhttp.qtfm.cn/live/20500176/64k.mp3
+#EXTINF:-1 group-title="17-Radio#大陆",金山人民广播电台
+https://lhttp.qingting.fm/live/4022/64k.mp3
 #EXTINF:-1 group-title="17-Radio#大陆",南通交通广播 FM92.9
 http://ls.qingting.fm/live/2216385.m3u8
 #EXTINF:-1 group-title="17-Radio#大陆",南通交通广播 FM92.9
