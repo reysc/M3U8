@@ -1,12 +1,10 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="CCTV+ 2" tvg-logo="" group-title="01#央视",CCTV+ 2
-https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-logo="" group-title="01#央视",CCTV-8K
 http://192.151.150.154/live/cctv8k.m3u8
-#EXTINF:-1 tvg-id="CCTV-1" tvg-logo="" group-title="01#央视",CCTV-1
-http://74.91.26.218:82/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-2" tvg-logo="" group-title="01#央视",CCTV-2
 http://74.91.26.218:82/live/cctv2hd.m3u8
+#EXTINF:-1 tvg-id="CCTV+ 2" tvg-logo="" group-title="01#央视",CCTV+ 2
+https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV-3" tvg-logo="" group-title="01#央视",CCTV-3
 http://74.91.26.218:82/live/cctv3hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-4 America" tvg-logo="" group-title="01#央视",CCTV-4 America
