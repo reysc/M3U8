@@ -319,8 +319,6 @@ https://lhttp-hw.qtfm.cn/live/1275/64k.mp3
 https://lhttp-hw.qtfm.cn/live/1274/64k.mp3
 #EXTINF:-1 tvg-id="生命之光广播电台" tvg-logo="" group-title="01-Radio#华语",生命之光广播电台
 https://stream.radiojar.com/z3ctv2zxm2zuv.m4a
-#EXTINF:-1 tvg-id="电台测试2" tvg-logo="" group-title="01-Radio#华语",电台测试2
-http://125.227.87.206:8000/SuperUS
 #EXTINF:-1 tvg-id="电声电台" tvg-logo="" group-title="01-Radio#华语",电声电台
 http://test.taiwan-radio.tw:8000/TN.AM1071
 #EXTINF:-1 tvg-id="神州之声" tvg-logo="" group-title="01-Radio#华语",神州之声
@@ -373,6 +371,8 @@ http://cast.uforadio.com.tw:8000/kao-stream
 http://cast.uforadio.com.tw:8000/tai-stream
 #EXTINF:-1 tvg-id="飞碟联播网 飞碟电台" tvg-logo="" group-title="01-Radio#华语",飞碟联播网 飞碟电台
 https://n10.rcs.revma.com/em90w4aeewzuv
+#EXTINF:-1 tvg-id="复兴电台（测试）" tvg-logo="" group-title="01-Radio#华语",复兴电台（测试）
+http://202.39.43.67:1935/live/RA000024/chunklist.m3u8
 #EXTINF:-1 group-title="01-Radio#华语",香港D100 PBS台
 http://59.152.232.107:8000/Channel1-128MP3
 #EXTINF:-1 tvg-id="香港新城电台知讯台" tvg-logo="" group-title="01-Radio#华语",香港新城电台知讯台
@@ -805,8 +805,6 @@ https://lhttp.qingting.fm/live/5022038/64k.mp3
 http://onair.family977.com.tw:8000/live.mp3
 #EXTINF:-1 tvg-id="MY FM全国音乐频道·广州" tvg-logo="" group-title="06-Radio#音乐",MY FM全国音乐频道·广州
 http://lhttp.qingting.fm/live/20194/64k.mp3
-#EXTINF:-1 tvg-id="MY FM全国音乐频道——FM106.3  长春少儿与老年生活广播" tvg-logo="" group-title="06-Radio#音乐",MY FM全国音乐频道——FM106.3  长春少儿与老年生活广播
-http://lhttp.qingting.fm/live/4984/64k.mp3
 #EXTINF:-1 group-title="06-Radio#音乐",OnFM线上音乐台
 http://lhttp.qingting.fm/live/4913/64k.mp3
 #EXTINF:-1 group-title="06-Radio#音乐",上海流行音乐LoveRadio
@@ -1193,6 +1191,44 @@ http://sk.cri.cn/hxfh.m3u8
 http://live.xmcdn.com/live/1052/64.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",中国校园之声
 http://live.xmcdn.com/live/9/64.m3u8
+#EXTINF:-1 tvg-id="CCTV-1综合伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-1综合伴音
+https://piccpndali.v.myalicdn.com/audio/cctv1_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-2财经伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-2财经伴音
+https://piccpndali.v.myalicdn.com/audio/cctv2_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-3综艺伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-3综艺伴音
+https://piccpndali.v.myalicdn.com/audio/cctv3_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-4中文国际伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-4中文国际伴音
+https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-4中文国际欧洲伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-4中文国际欧洲伴音
+https://piccpndali.v.myalicdn.com/audio/cctveurope_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-4中文国际美洲伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-4中文国际美洲伴音
+https://piccpndali.v.myalicdn.com/audio/cctvamerica_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-5体育伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-5体育伴音
+https://piccpndali.v.myalicdn.com/audio/cctv5_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-5+体育赛事伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-5+体育赛事伴音
+https://piccpndali.v.myalicdn.com/audio/cctv5plus_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-6电影频道伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-6电影频道伴音
+https://piccpndali.v.myalicdn.com/audio/cctv6_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-8电视剧伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-8电视剧伴音
+https://piccpndali.v.myalicdn.com/audio/cctv8_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-10科教伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-10科教伴音
+https://piccpndali.v.myalicdn.com/audio/cctv10_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-11戏曲伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-11戏曲伴音
+https://piccpndali.v.myalicdn.com/audio/cctv11_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-12社会与法伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-12社会与法伴音
+https://piccpndali.v.myalicdn.com/audio/cctv12_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-13 新闻（伴音）" tvg-logo="" group-title="07-Radio#大陆",CCTV-13 新闻（伴音）
+https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-少儿伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-少儿伴音
+https://piccpndali.v.myalicdn.com/audio/cctv14_2.m3u8
+#EXTINF:-1 tvg-id="CCTV-15音乐伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-15音乐伴音
+https://piccpndali.v.myalicdn.com/audio/cctv15_2.m3u8
+#EXTINF:-1 tvg-id="CCTV奥林匹克伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV奥林匹克伴音
+https://piccpndali.v.myalicdn.com/audio/cctv16_2.m3u8
+#EXTINF:-1 tvg-id="CCTV农业节目伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV农业节目伴音
+https://piccpndali.v.myalicdn.com/audio/cctv17_2.m3u8
+#EXTINF:-1 tvg-id="东方卫视伴音" tvg-logo="" group-title="07-Radio#大陆",东方卫视伴音
+https://piccpndali.v.myalicdn.com/audio/dongfang_2.m3u8
 #EXTINF:-1 tvg-id="BRTV北京文艺广播" tvg-logo="" group-title="07-Radio#大陆",BRTV北京文艺广播
 https://brtv-radiolive.rbc.cn/alive/fm876.m3u8
 #EXTINF:-1 tvg-id="BRTV北京新闻广播" tvg-logo="" group-title="07-Radio#大陆",BRTV北京新闻广播
@@ -1399,6 +1435,8 @@ http://live.xmcdn.com/live/432/64.m3u8
 http://ls.qingting.fm/live/4850.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",长春 MYFM88.0
 http://live.xmcdn.com/live/438/64.m3u8
+#EXTINF:-1 tvg-id="吉林长春·长春城市生活广播 FM106.3（先锋1063）" tvg-logo="" group-title="07-Radio#大陆",吉林长春·长春城市生活广播 FM106.3（先锋1063）
+http://lhttp.qingting.fm/live/4984/64k.mp3
 #EXTINF:-1 group-title="07-Radio#大陆",牡丹江交通广播
 http://live.xmcdn.com/live/1559/64.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",牡丹江新闻广播
@@ -2161,42 +2199,6 @@ http://ls.qingting.fm/live/1903.m3u8
 https://lhttp.qtfm.cn/live/15318569/64k.mp3
 #EXTINF:-1 tvg-id="Canton News Radio China" tvg-logo="" group-title="07-Radio#大陆",Canton News Radio China
 http://ls.qingting.fm/live/4848.m3u8
-#EXTINF:-1 tvg-id="CCTV-1综合伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-1综合伴音
-https://piccpndali.v.myalicdn.com/audio/cctv1_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-2财经伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-2财经伴音
-https://piccpndali.v.myalicdn.com/audio/cctv2_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-3综艺伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-3综艺伴音
-https://piccpndali.v.myalicdn.com/audio/cctv3_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-4中文国际伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-4中文国际伴音
-https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-4中文国际欧洲伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-4中文国际欧洲伴音
-https://piccpndali.v.myalicdn.com/audio/cctveurope_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-4中文国际美洲伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-4中文国际美洲伴音
-https://piccpndali.v.myalicdn.com/audio/cctvamerica_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-5+体育赛事伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-5+体育赛事伴音
-https://piccpndali.v.myalicdn.com/audio/cctv5plus_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-5体育伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-5体育伴音
-https://piccpndali.v.myalicdn.com/audio/cctv5_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-6电影频道伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-6电影频道伴音
-https://piccpndali.v.myalicdn.com/audio/cctv6_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-8电视剧伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-8电视剧伴音
-https://piccpndali.v.myalicdn.com/audio/cctv8_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-10科教伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-10科教伴音
-https://piccpndali.v.myalicdn.com/audio/cctv10_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-11戏曲伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-11戏曲伴音
-https://piccpndali.v.myalicdn.com/audio/cctv11_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-12社会与法伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-12社会与法伴音
-https://piccpndali.v.myalicdn.com/audio/cctv12_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-13 新闻（伴音）" tvg-logo="" group-title="07-Radio#大陆",CCTV-13 新闻（伴音）
-https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-15音乐伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-15音乐伴音
-https://piccpndali.v.myalicdn.com/audio/cctv15_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-少儿伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-少儿伴音
-https://piccpndali.v.myalicdn.com/audio/cctv14_2.m3u8
-#EXTINF:-1 tvg-id="CCTV农业节目伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV农业节目伴音
-https://piccpndali.v.myalicdn.com/audio/cctv17_2.m3u8
-#EXTINF:-1 tvg-id="CCTV奥林匹克伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV奥林匹克伴音
-https://piccpndali.v.myalicdn.com/audio/cctv16_2.m3u8
 #EXTINF:-1 tvg-id="China Plus" tvg-logo="" group-title="07-Radio#大陆",China Plus
 https://sk.cri.cn/am846.m3u8
 #EXTINF:-1 tvg-id="Chinese Music World" tvg-logo="" group-title="07-Radio#大陆",Chinese Music World
@@ -2225,8 +2227,6 @@ https://stream.hndt.com/live/yingshi/playlist.m3u8
 https://onair7.xdevel.com/proxy/xautocloud_nwct_1310?mp=/;stream/
 #EXTINF:-1 tvg-id="REPLAY NEWS - 中文 每5分钟播报一次新闻的电台" tvg-logo="" group-title="07-Radio#大陆",REPLAY NEWS - 中文 每5分钟播报一次新闻的电台
 https://replaynewszh.ice.infomaniak.ch/replaynewszh-128.mp3
-#EXTINF:-1 tvg-id="东方卫视伴音" tvg-logo="" group-title="07-Radio#大陆",东方卫视伴音
-https://piccpndali.v.myalicdn.com/audio/dongfang_2.m3u8
 #EXTINF:-1 tvg-id="中国宣泄情感摇滚" tvg-logo="" group-title="07-Radio#大陆",中国宣泄情感摇滚
 https://stream.zeno.fm/epio7gie1y7uv
 #EXTINF:-1 tvg-id="健康广播" tvg-logo="" group-title="07-Radio#大陆",健康广播
@@ -2239,8 +2239,6 @@ https://lhttp.qtfm.cn/live/20500178/64k.mp3
 https://stream.zeno.fm/gzsk9r47sc9uv
 #EXTINF:-1 tvg-id="国际新闻" tvg-logo="" group-title="07-Radio#大陆",国际新闻
 https://lhttp.qtfm.cn/live/20500172/64k.mp3
-#EXTINF:-1 tvg-id="复兴电台（测试）" tvg-logo="" group-title="07-Radio#大陆",复兴电台（测试）
-http://202.39.43.67:1935/live/RA000024/chunklist.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",大象资讯台
 https://stream.hndt.com/live/nongcun/playlist.m3u8
 #EXTINF:-1 group-title="07-Radio#大陆",天籁之音-国风
