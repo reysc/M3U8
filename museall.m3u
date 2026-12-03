@@ -403,6 +403,10 @@ https://hk2.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
 https://v.hwadzan.info/liveedge/_definst_/smil:wdmaster.smil/playlist.m3u8
 #EXTINF:-1 group-title="06#宗教",生命电视台
 http://211.73.19.201/live/AB167E56-808C-81D4-6471-76DC400D5192.m3u8?fmt=x264_1200K_ts&cpid=admin&size=1920X1080
+#EXTINF:-1 group-title="06#宗教",佛卫慈悲台
+https://live-ott2b2.cdn.hinet.net/ott2b2-live/bts/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",佛卫慈悲台
+https://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/chunklist.m3u8
 #EXTINF:-1 tvg-id="网络念佛堂" tvg-logo="" group-title="06#宗教",网络念佛堂
 https://js1.hwadzan.info/liveedge/_definst_/smil:amtb.smil/playlist.m3u8
 #EXTINF:-1 group-title="06#宗教",网络念佛堂(台湾线路)
