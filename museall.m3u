@@ -1,15 +1,15 @@
 #EXTM3U url-tvg="https://epg.112114.xyz/pp.xml" x-tvg-url="https://epg.112114.xyz/pp.xml"
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-logo="" group-title="01#央视",CCTV-8K
 http://192.151.150.154/live/cctv8k.m3u8
-#EXTINF:-1 tvg-id="CCTV2" tvg-logo="" group-title="01#央视",CCTV-2（疑似假源）
+#EXTINF:-1 tvg-id="CCTV2" tvg-logo="" group-title="01#央视",CCTV-2
 http://74.91.26.218:82/live/cctv2hd.m3u8
 #EXTINF:-1 tvg-id="CCTV+ 2" tvg-logo="" group-title="01#央视",CCTV+ 2
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="CCTV3" tvg-logo="" group-title="01#央视",CCTV-3（疑似假源）
+#EXTINF:-1 tvg-id="CCTV3" tvg-logo="" group-title="01#央视",CCTV-3
 http://74.91.26.218:82/live/cctv3hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-4 America" tvg-logo="" group-title="01#央视",CCTV-4 America
 https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
-#EXTINF:-1 tvg-id="CCTV-4 Asia" tvg-logo="" group-title="01#央视",CCTV-4 Asia（疑似假源）
+#EXTINF:-1 tvg-id="CCTV-4 Asia" tvg-logo="" group-title="01#央视",CCTV-4 Asia
 http://74.91.26.218:82/live/cctv4hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-4 Europe" tvg-logo="" group-title="01#央视",CCTV-4 Europe
 https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
@@ -19,29 +19,25 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 http://198.204.240.250:82/live/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV6" tvg-logo="" group-title="01#央视",CCTV-6
 http://69.30.245.50/live/cctv6.m3u8
-#EXTINF:-1 tvg-id="CCTV7" tvg-logo="" group-title="01#央视",CCTV-7（疑似假源）
+#EXTINF:-1 tvg-id="CCTV7" tvg-logo="" group-title="01#央视",CCTV-7
 http://74.91.26.218:82/live/cctv7hd.m3u8
-#EXTINF:-1 tvg-id="CCTV8" tvg-logo="" group-title="01#央视",CCTV-8（疑似假源）
+#EXTINF:-1 tvg-id="CCTV8" tvg-logo="" group-title="01#央视",CCTV-8
 http://74.91.26.218:82/live/cctv8hd.m3u8
-#EXTINF:-1 tvg-id="CCTV10" tvg-logo="" group-title="01#央视",CCTV-10（疑似假源）
+#EXTINF:-1 tvg-id="CCTV10" tvg-logo="" group-title="01#央视",CCTV-10
 http://74.91.26.218:82/live/cctv10hd.m3u8
 #EXTINF:-1 tvg-id="CCTV10" tvg-logo="" group-title="01#央视",CCTV-10
 https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
-#EXTINF:-1 tvg-id="CCTV11" tvg-logo="" group-title="01#央视",CCTV-11（疑似假源）
+#EXTINF:-1 tvg-id="CCTV11" tvg-logo="" group-title="01#央视",CCTV-11
 http://74.91.26.218:82/live/cctv11hd.m3u8
-#EXTINF:-1 tvg-id="CCTV12" tvg-logo="" group-title="01#央视",CCTV-12（疑似假源）
+#EXTINF:-1 tvg-id="CCTV12" tvg-logo="" group-title="01#央视",CCTV-12
 http://74.91.26.218:82/live/cctv12hd.m3u8
-#EXTINF:-1 tvg-id="CCTV13" tvg-logo="" group-title="01#央视",CCTV-13（疑似假源）
+#EXTINF:-1 tvg-id="CCTV13" tvg-logo="" group-title="01#央视",CCTV-13
 http://74.91.26.218:82/live/cctv13hd.m3u8
 #EXTINF:-1 tvg-id="CCTV13" tvg-logo="" group-title="01#央视",CCTV-13
 http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
-#EXTINF:-1 tvg-id="CCTV14" tvg-logo="" group-title="01#央视",CCTV-14（疑似假源）
+#EXTINF:-1 tvg-id="CCTV14" tvg-logo="" group-title="01#央视",CCTV-14
 http://74.91.26.218:82/live/cctv14hd.m3u8
-#EXTINF:-1 tvg-id="CCTV15" tvg-logo="" group-title="01#央视",CCTV-15（疑似假源）
-http://74.91.26.218:82/live/cctv15hd.m3u8
-#EXTINF:-1 tvg-id="CCTV16" tvg-logo="" group-title="01#央视",CCTV-16（疑似假源）
-http://74.91.26.218:82/live/cctv16hd.m3u8
-#EXTINF:-1 tvg-id="CCTV17" tvg-logo="" group-title="01#央视",CCTV-17（疑似假源）
+#EXTINF:-1 tvg-id="CCTV17" tvg-logo="" group-title="01#央视",CCTV-17
 http://74.91.26.218:82/live/cctv17hd.m3u8
 #EXTINF:-1 tvg-id="央视台球" tvg-logo="" group-title="01#央视",央视台球
 http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
