@@ -109,8 +109,6 @@ http://120.76.248.139/live/bfgd/4200000110.m3u8
 http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-logo="https://epg.112114.xyz/logo/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="02#卫视",内蒙古卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708827.m3u8
-#EXTINF:-1 tvg-id="西藏卫视" tvg-logo="" group-title="02#卫视",西藏卫视
-https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 #EXTINF:-1 tvg-id="西藏藏语卫视" tvg-logo="" group-title="02#卫视",西藏藏语卫视
 http://php.jdshipin.com:8880/xztv.php?id=zy
 #EXTINF:-1 tvg-id="西藏藏语卫视" tvg-logo="" group-title="02#卫视",西藏藏语卫视
@@ -1155,6 +1153,8 @@ https://hwapi.yntv.net/ew265l/29vf20.m3u8
 http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel16/playlist.m3u8
 #EXTINF:-1 group-title="10#地方",麻栗坡电视台
 http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel18/playlist.m3u8
+#EXTINF:-1 tvg-id="宁强综合" tvg-logo="" group-title="10#地方",宁强综合
+https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 #EXTINF:-1 tvg-id="兰州新闻综合" tvg-logo="" group-title="10#地方",兰州新闻综合
 https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
 #EXTINF:-1 tvg-id="兰州文化旅游" tvg-logo="" group-title="10#地方",兰州文化旅游
