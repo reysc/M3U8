@@ -407,6 +407,12 @@ http://211.73.19.201/live/AB167E56-808C-81D4-6471-76DC400D5192.m3u8?fmt=x264_120
 https://live-ott2b2.cdn.hinet.net/ott2b2-live/bts/playlist.m3u8
 #EXTINF:-1 group-title="06#宗教",佛卫慈悲台
 https://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/chunklist.m3u8
+#EXTINF:-1 tvg-id="大爱一台" tvg-logo="" group-title="06#宗教",大爱一台
+#EXTVLCOPT:http-referrer=https://www.daai.tv/channel/1
+https://pulltv1.wanfudaluye.com/live/tv1.m3u8
+#EXTINF:-1 tvg-id="大爱二台" tvg-logo="" group-title="06#宗教",大爱二台
+#EXTVLCOPT:http-referrer=https://www.daai.tv/channel/3
+https://pulltv2.wanfudaluye.com/live/tv2.m3u8
 #EXTINF:-1 tvg-id="网络念佛堂" tvg-logo="" group-title="06#宗教",网络念佛堂
 https://js1.hwadzan.info/liveedge/_definst_/smil:amtb.smil/playlist.m3u8
 #EXTINF:-1 group-title="06#宗教",网络念佛堂(台湾线路)
