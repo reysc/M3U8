@@ -265,19 +265,19 @@ http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177
 https://vod.amtb.de/liveedge/_definst_/smil:livetv.smil/chunklist_b828000.m3u8
 #EXTINF:-1 tvg-id="华藏多元文化台" tvg-logo="" group-title="06#宗教",华藏多元文化台
 https://v.hwadzan.info/liveedge/_definst_/education/playlist.m3u8
-#EXTINF:-1 tvg-id="GOODTV好消息1综合台" tvg-logo="" group-title="06#宗教",GOODTV好消息1综合台
+#EXTINF:-1 tvg-id="GoodTV.tw" tvg-logo="" group-title="06#宗教",GOODTV好消息1综合台
 https://live.streamingfast.net/osmflivech1.m3u8
-#EXTINF:-1 tvg-id="GOODTV好消息1综合台" tvg-logo="https://www.goodtv.tv/_nuxt/img/colored.711584b.png" group-title="06#宗教",GOODTV好消息1综合台
+#EXTINF:-1 tvg-id="GoodTV.tw" tvg-logo="https://www.goodtv.tv/_nuxt/img/colored.711584b.png" group-title="06#宗教",GOODTV好消息1综合台
 https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveevent/live-ch1-2.m3u8
-#EXTINF:-1 tvg-id="GOODTV好消息1综合台" tvg-logo="https://www.goodtv.tv/_nuxt/img/colored.711584b.png" group-title="06#宗教",GOODTV好消息1综合台
+#EXTINF:-1 tvg-id="GoodTV.tw" tvg-logo="https://www.goodtv.tv/_nuxt/img/colored.711584b.png" group-title="06#宗教",GOODTV好消息1综合台
 https://dqhxk7sbp7xog.cloudfront.net/osmflivech1.m3u8
-#EXTINF:-1 group-title="06#宗教",GOODTV好消息1综合台
+#EXTINF:-1 tvg-id="GoodTV.tw" group-title="06#宗教",GOODTV好消息1综合台
 http://live.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-3.m3u8
-#EXTINF:-1 group-title="06#宗教",GOODTV好消息1综合台
+#EXTINF:-1 tvg-id="GoodTV.tw" group-title="06#宗教",GOODTV好消息1综合台
 http://live.streamingfast.net/osmflivech1.m3u8
-#EXTINF:-1 group-title="06#宗教",GOODTV好消息1综合台
+#EXTINF:-1 tvg-id="GoodTV.tw" group-title="06#宗教",GOODTV好消息1综合台
 http://live.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-2.m3u8
-#EXTINF:-1 group-title="06#宗教",GOODTV好消息1综合台
+#EXTINF:-1 tvg-id="GoodTV.tw" group-title="06#宗教",GOODTV好消息1综合台
 http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-1.m3u8
 #EXTINF:-1 tvg-id="GOODTV好消息2真理台" tvg-logo="" group-title="06#宗教",GOODTV好消息2真理台
 https://live.streamingfast.net/osmflivech2.m3u8
@@ -307,7 +307,7 @@ https://tw3.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
 https://sg1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
 #EXTINF:-1 group-title="06#宗教",净空老法师讲经直播台(香港线路)
 https://hk1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",天主教电视网CatholicTV
+#EXTINF:-1 tvg-id="CatholicTV.us" group-title="06#宗教",天主教电视网CatholicTV
 https://catholictvhd-lh.akamaized.net/hls/live/2043390/CTVLiveHD/master.m3u8
 #EXTINF:-1 group-title="06#宗教",孝廉
 http://cdn257.ccdntech.com/live-http/_definst_/vod257_Live/live/playlist.m3u8
@@ -369,7 +369,7 @@ https://d3k5y954fiztgy.cloudfront.net/FREECAST/CTN-2b0dd347-f7b0-e7ed-9096-68966
 https://cdn3.wowza.com/1/ZUkxSDBrZHlMbjVn/ZkhNRFNZ/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="EWTN.us" tvg-logo="" group-title="06#宗教",EWTN
 https://cdn3.wowza.com/1/ZVBYYXFLLzE0c3NC/Qk1FMURC/hls/live/playlist.m3u8
-#EXTINF:-1 tvg-id="GOD TV" tvg-logo="" group-title="06#宗教",GOD TV
+#EXTINF:-1 tvg-id="GODTV.uk" tvg-logo="" group-title="06#宗教",GOD TV
 https://cdn.pishow.tv/ott/live/1391/master.m3u8
 #EXTINF:-1 tvg-id="GODTVAsia.uk" tvg-logo="" group-title="06#宗教",GOD TV Asia
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
@@ -637,7 +637,7 @@ http://online.video.rbc.ru/online/rbctv_480p/index.m3u8
 http://online.video.rbc.ru/online/rbctv_576p/index.m3u8
 #EXTINF:-1 tvg-id="TSC.ca" group-title="09#外语",加拿大The Shopping Channel
 http://tscstreaming-lh.akamaihd.net/i/TSCLiveStreaming_1@91031/master.m3u8
-#EXTINF:-1 tvg-id="aljazeera" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/aljazeera.png" group-title="09#外语",半岛新闻「阿拉伯」
+#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/aljazeera.png" group-title="09#外语",半岛新闻「阿拉伯」
 http://live-hls-web-aja.getaj.net/AJA/02.m3u8?zshijd
 #EXTINF:-1 tvg-id="ANTV.id" group-title="09#外语",印尼ANTV
 http://antvlive.ab5c6921.cdnviet.com/antv/chunklist.m3u8
@@ -659,15 +659,15 @@ http://de1se01.v2beat.live/playlist.m3u8
 http://wms.shared.streamshow.it:1935/canale7/canale7/live.m3u8
 #EXTINF:-1 tvg-id="SuperTV.it" group-title="09#外语",意大利SuperTV
 http://wms.shared.streamshow.it:1935/supertv/supertv/live.m3u8
-#EXTINF:-1 group-title="09#外语",意大利教育电视频道UniNettuno University TV
+#EXTINF:-1 tvg-id="UniNettunoUniversityTV.it" group-title="09#外语",意大利教育电视频道UniNettuno University TV
 http://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8
 #EXTINF:-1 tvg-id="TV8.sk" group-title="09#外语",斯洛伐克TV 8
 http://109.74.145.11:1935/tv8/mp4:tv8.stream_360p/chunklist_w974670813.m3u8
-#EXTINF:-1 group-title="09#外语",日本购物1
+#EXTINF:-1 tvg-id="ShopChannel.jp" group-title="09#外语",日本购物1
 http://stream1.shopch.jp/HLS/out1/prog_index.m3u8
-#EXTINF:-1 group-title="09#外语",日本购物3
+#EXTINF:-1 tvg-id="ShopChannel.jp" group-title="09#外语",日本购物3
 http://stream1.shopch.jp/HLS/out3/prog_index.m3u8
-#EXTINF:-1 group-title="09#外语",日本购物4
+#EXTINF:-1 tvg-id="ShopChannel.jp" group-title="09#外语",日本购物4
 http://stream1.shopch.jp/HLS/out4/prog_index.m3u8
 #EXTINF:-1 tvg-id="KoreanCentralTelevision.kp" group-title="09#外语",朝鲜中央台
 http://119.77.96.184:1935/chn05/chn05/chunklist_w644291506.m3u8
