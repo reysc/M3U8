@@ -1257,18 +1257,8 @@ https://cdn.istoikona.com/ccnradio/ccnradio/icecast.audio
 https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/needs/chunklist.m3u8
 #EXTINF:-1 group-title="11-Radio#华语",罗马尼亚国际广播电台
 http://stream2.srr.ro:8054/stream.mp3
-#EXTINF:-1 group-title="11-Radio#华语",RTHK AM621
-https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/index_64_a.m3u8
-#EXTINF:-1 group-title="11-Radio#华语",RTHK AM783
-https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/index_64_a.m3u8
-#EXTINF:-1 group-title="11-Radio#华语",RTHK FM926
-https://rthkradiocmgrgb-live.akamaized.net/hls/live/2046112/radiocmgrgb/master.m3u8
-#EXTINF:-1 group-title="11-Radio#华语",RTHK FM926
+#EXTINF:-1 group-title="11-Radio#华语",香港电台第一台
 https://rthkradio1-live.akamaized.net/hls/live/2035313/radio1/index_64_a.m3u8
-#EXTINF:-1 group-title="11-Radio#华语",RTHK FM948
-https://rthkradio2-live.akamaized.net/hls/live/2040078/radio2/index_64_a.m3u8
-#EXTINF:-1 group-title="11-Radio#华语",RTHK FM976
-https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/index_64_a.m3u8
 #EXTINF:-1 tvg-id="香港电台第一台" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Radio_Television_Hong_Kong_Logo.svg/640px-Radio_Television_Hong_Kong_Logo.svg.png" group-title="11-Radio#华语",香港电台第一台
 https://rthkradio1-live.akamaized.net/hls/live/2035313/radio1/master.m3u8
 #EXTINF:-1 group-title="11-Radio#华语",香港电台第一台
@@ -1279,6 +1269,8 @@ https://rthkaudio1-lh.akamaihd.net/i/radio1_1@355864/master.m3u8
 http://stm1.rthk.hk/radio1
 #EXTINF:-1 tvg-id="香港电台第一台" tvg-logo="" group-title="11-Radio#华语",香港电台第一台
 http://stm.rthk.hk/radio1
+#EXTINF:-1 group-title="11-Radio#华语",香港电台第二台
+https://rthkradio2-live.akamaized.net/hls/live/2040078/radio2/index_64_a.m3u8
 #EXTINF:-1 tvg-id="香港电台第二台" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Radio_Television_Hong_Kong_Logo.svg/640px-Radio_Television_Hong_Kong_Logo.svg.png" group-title="11-Radio#华语",香港电台第二台
 https://rthkradio2-live.akamaized.net/hls/live/2040078/radio2/master.m3u8
 #EXTINF:-1 group-title="11-Radio#华语",香港电台第二台
@@ -1295,30 +1287,42 @@ https://rthkaudio3-lh.akamaihd.net/i/radio3_1@355866/master.m3u8
 http://stm.rthk.hk/radio3
 #EXTINF:-1 tvg-id="香港电台第三台" tvg-logo="" group-title="11-Radio#华语",香港电台第三台
 https://rthkaudio3-lh.akamaihd.net/i/radio3_1@355866/index_56_a-p.m3u8
+#EXTINF:-1 group-title="11-Radio#华语",香港电台第四台
+https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/index_64_a.m3u8
 #EXTINF:-1 tvg-id="香港电台第四台" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Radio_Television_Hong_Kong_Logo.svg/640px-Radio_Television_Hong_Kong_Logo.svg.png" group-title="11-Radio#华语",香港电台第四台
 https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/master.m3u8
 #EXTINF:-1 tvg-id="香港电台第四台" tvg-logo="" group-title="11-Radio#华语",香港电台第四台
 http://stm.rthk.hk/radio4
-#EXTINF:-1 group-title="11-Radio#华语",香港电台第四台·音乐
+#EXTINF:-1 group-title="11-Radio#华语",香港电台第四台
 https://rthkaudio4-lh.akamaihd.net/i/radio4_1@355867/master.m3u8
+#EXTINF:-1 group-title="11-Radio#华语",香港电台第五台
+https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/index_64_a.m3u8
 #EXTINF:-1 group-title="11-Radio#华语",香港电台第五台
 https://rthkaudio5-lh.akamaihd.net/i/radio5_1@355868/master.m3u8
 #EXTINF:-1 tvg-id="香港电台第五台" tvg-logo="" group-title="11-Radio#华语",香港电台第五台
 https://rthkaudio5-lh.akamaihd.net/i/radio5_1@355868/index_56_a-p.m3u8
 #EXTINF:-1 tvg-id="香港电台第五台" tvg-logo="" group-title="11-Radio#华语",香港电台第五台
 http://stm1.rthk.hk/radio5
+#EXTINF:-1 tvg-id="香港电台第五台" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Radio_Television_Hong_Kong_Logo.svg/640px-Radio_Television_Hong_Kong_Logo.svg.png" group-title="11-Radio#华语",香港电台第五台
+https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/master.m3u8
 #EXTINF:-1 tvg-id="香港电台第六台" tvg-logo="" group-title="11-Radio#华语",香港电台第六台
 https://rthkradiocnrhk-live.akamaized.net/hls/live/2046111/radiocnrhk/index_64_a.m3u8
-#EXTINF:-1 tvg-id="香港电台第八台" tvg-logo="" group-title="11-Radio#华语",香港电台第八台
-https://rthkradiocmgrgb-live.akamaized.net/hls/live/2046112/radiocmgrgb/index_64_a.m3u8
-#EXTINF:-1 tvg-id="香港电台普通话台" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Radio_Television_Hong_Kong_Logo.svg/640px-Radio_Television_Hong_Kong_Logo.svg.png" group-title="11-Radio#华语",香港电台普通话台
-https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/master.m3u8
+#EXTINF:-1 tvg-id="香港电台第六台" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Radio_Television_Hong_Kong_Logo.svg/640px-Radio_Television_Hong_Kong_Logo.svg.png" group-title="11-Radio#华语",香港电台第六台
+https://rthkradiocnrhk-live.akamaized.net/hls/live/2046111/radiocnrhk/master.m3u8
 #EXTINF:-1 group-title="11-Radio#华语",香港电台普通话台
-http://rthkaudio6-lh.akamaihd.net/i/radiopth_1@355869/master.m3u8
+https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/index_64_a.m3u8
 #EXTINF:-1 tvg-id="香港电台普通话台" tvg-logo="" group-title="11-Radio#华语",香港电台普通话台
 http://stm.rthk.hk/radiopth
-#EXTINF:-1 tvg-id="香港电台香港之声" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Radio_Television_Hong_Kong_Logo.svg/640px-Radio_Television_Hong_Kong_Logo.svg.png" group-title="11-Radio#华语",香港电台香港之声
-https://rthkradiocnrhk-live.akamaized.net/hls/live/2046111/radiocnrhk/master.m3u8
+#EXTINF:-1 tvg-id="香港电台普通话台" tvg-logo="" group-title="11-Radio#华语",香港电台普通话台
+https://rthkaudio6-lh.akamaihd.net/i/radiopth_1@355869/index_56_a-p.m3u8
+#EXTINF:-1 tvg-id="香港电台普通话台" tvg-logo="" group-title="11-Radio#华语",香港电台普通话台
+https://rthkaudio6-lh.akamaihd.net/i/radiopth_1@355869/master.m3u8
+#EXTINF:-1 tvg-id="香港电台普通话台" tvg-logo="" group-title="11-Radio#华语",香港电台普通话台
+https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8
+#EXTINF:-1 group-title="11-Radio#华语",香港电台第八台
+https://rthkradiocmgrgb-live.akamaized.net/hls/live/2046112/radiocmgrgb/master.m3u8
+#EXTINF:-1 tvg-id="香港电台第八台" tvg-logo="" group-title="11-Radio#华语",香港电台第八台
+https://rthkradiocmgrgb-live.akamaized.net/hls/live/2046112/radiocmgrgb/index_64_a.m3u8
 #EXTINF:-1 tvg-id="1766线上电台-百家知识" tvg-logo="" group-title="11-Radio#华语",1766线上电台-百家知识
 http://livestream.1766.today:1768/live1.mp3
 #EXTINF:-1 tvg-id="Ai Radio TAIWAN 台湾AI电台" tvg-logo="" group-title="11-Radio#华语",Ai Radio TAIWAN 台湾AI电台
@@ -1575,12 +1579,6 @@ https://1603884249.rsc.cdn77.org/1603884249/index.m3u8
 https://1716664847.rsc.cdn77.org/1716664847/tracks-a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="香港新城电台采讯台" tvg-logo="" group-title="11-Radio#华语",香港新城电台采讯台
 https://1946218710.rsc.cdn77.org/1946218710/index.m3u8
-#EXTINF:-1 tvg-id="香港普通话台" tvg-logo="" group-title="11-Radio#华语",香港普通话台
-https://rthkaudio6-lh.akamaihd.net/i/radiopth_1@355869/index_56_a-p.m3u8
-#EXTINF:-1 tvg-id="香港普通话台" tvg-logo="" group-title="11-Radio#华语",香港普通话台
-https://rthkaudio6-lh.akamaihd.net/i/radiopth_1@355869/master.m3u8
-#EXTINF:-1 tvg-id="香港普通话台" tvg-logo="" group-title="11-Radio#华语",香港普通话台
-https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8
 #EXTINF:-1 tvg-id="高雄广播电台" tvg-logo="" group-title="11-Radio#华语",高雄广播电台
 https://n13.rcs.revma.com/pet2dvug1bkvv
 #EXTINF:-1 tvg-id="高雄港都广播" tvg-logo="" group-title="11-Radio#华语",高雄港都广播
