@@ -249,6 +249,10 @@ http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w614428743.m3u8
 #EXTINF:-1 tvg-id="人间卫视" tvg-logo="" group-title="06#宗教",人间卫视
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 tvg-id="BuddhaCompassionTVStation.tw" group-title="06#宗教",佛卫慈悲台
+https://live-ott2b2.cdn.hinet.net/ott2b2-live/bts/playlist.m3u8
+#EXTINF:-1 tvg-id="BuddhaCompassionTVStation.tw" group-title="06#宗教",佛卫慈悲台
+https://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/chunklist.m3u8
 #EXTINF:-1 tvg-id="DaAi1.tw" tvg-logo="" group-title="06#宗教",大爱一台
 #EXTVLCOPT:http-referrer=https://www.daai.tv/channel/1
 https://pulltv1.wanfudaluye.com/live/tv1.m3u8
@@ -323,10 +327,6 @@ https://sg1.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
 https://hk2.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
 #EXTINF:-1 tvg-id="悟道法师讲经台" tvg-logo="" group-title="06#宗教",悟道法师讲经台
 https://v.hwadzan.info/liveedge/_definst_/smil:wdmaster.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="BuddhaCompassionTVStation.tw" group-title="06#宗教",佛卫慈悲台
-https://live-ott2b2.cdn.hinet.net/ott2b2-live/bts/playlist.m3u8
-#EXTINF:-1 tvg-id="BuddhaCompassionTVStation.tw" group-title="06#宗教",佛卫慈悲台
-https://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/chunklist.m3u8
 #EXTINF:-1 tvg-id="网络念佛堂" tvg-logo="" group-title="06#宗教",网络念佛堂
 https://js1.hwadzan.info/liveedge/_definst_/smil:amtb.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="网络念佛堂(台湾线路)" group-title="06#宗教",网络念佛堂(台湾线路)
