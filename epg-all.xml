@@ -132,7 +132,7 @@
 <channel id="BuddhaCompassionTVStation.tw"><display-name>佛卫慈悲台</display-name></channel>
 <channel id="Aastha.in"><display-name>Aastha</display-name></channel>
 <channel id="AkaalChannel.uk"><display-name>Akaal Channel</display-name></channel>
-<channel id="GOD TV"><display-name>GOD TV</display-name></channel>
+<channel id="GODTV.uk"><display-name>GOD TV</display-name></channel>
 <channel id="JBS.us"><display-name>JBS</display-name></channel>
 <channel id="TheWordNetwork.us"><display-name>The Word Network</display-name></channel>
 <channel id="AsianetMovies.in"><display-name>Asianet Movies</display-name></channel>
@@ -41375,7 +41375,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203000000 +0000" stop="20261203003000 +0000">
+  <programme channel="GODTV.uk" start="20261203000000 +0000" stop="20261203003000 +0000">
     <title lang="zh">Rick Renner</title>
     <desc>Rick Renner's in-depth Bible teachings, using the Greek text, help listeners gain new insight from God's Word.</desc>
     <date>20261203</date>
@@ -41383,7 +41383,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203003000 +0000" stop="20261203010000 +0000">
+  <programme channel="GODTV.uk" start="20261203003000 +0000" stop="20261203010000 +0000">
     <title lang="zh">What's the Word</title>
     <desc>Bryan Wright brings a fresh and practical word of faith.</desc>
     <date>20261203</date>
@@ -41391,7 +41391,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203010000 +0000" stop="20261203013000 +0000">
+  <programme channel="GODTV.uk" start="20261203010000 +0000" stop="20261203013000 +0000">
     <title lang="zh">Experience Him With Tracy Harris</title>
     <desc />
     <date>20261203</date>
@@ -41399,7 +41399,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203013000 +0000" stop="20261203020000 +0000">
+  <programme channel="GODTV.uk" start="20261203013000 +0000" stop="20261203020000 +0000">
     <title lang="zh">Andrew's Classics</title>
     <desc>Discover how understanding spirit, soul, and body reveals your true identity in Christ and unlocks lasting victory in every area of life.</desc>
     <date>20261203</date>
@@ -41407,7 +41407,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203020000 +0000" stop="20261203023000 +0000">
+  <programme channel="GODTV.uk" start="20261203020000 +0000" stop="20261203023000 +0000">
     <title lang="zh">Andrew's Classics</title>
     <desc>Discover how understanding spirit, soul, and body reveals your true identity in Christ and unlocks lasting victory in every area of life.</desc>
     <date>20261203</date>
@@ -41415,7 +41415,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203023000 +0000" stop="20261203030000 +0000">
+  <programme channel="GODTV.uk" start="20261203023000 +0000" stop="20261203030000 +0000">
     <title lang="zh">The Abundant Life With Ashley &amp; Carlie Terradez</title>
     <desc>Ashley and Carlie teach from the Word of God regarding God's will for people prosper in every area of our lives, spirit, soul and body.</desc>
     <date>20261203</date>
@@ -41423,7 +41423,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203030000 +0000" stop="20261203033000 +0000">
+  <programme channel="GODTV.uk" start="20261203030000 +0000" stop="20261203033000 +0000">
     <title lang="zh">The Guy Stein Gospel Show</title>
     <desc />
     <date>20261203</date>
@@ -41431,7 +41431,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203033000 +0000" stop="20261203040000 +0000">
+  <programme channel="GODTV.uk" start="20261203033000 +0000" stop="20261203040000 +0000">
     <title lang="zh">Joseph Prince</title>
     <desc>God's heart is to heal you. Come discover the wholeness that's already yours in Christ.</desc>
     <date>20261203</date>
@@ -41439,7 +41439,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203040000 +0000" stop="20261203043000 +0000">
+  <programme channel="GODTV.uk" start="20261203040000 +0000" stop="20261203043000 +0000">
     <title lang="zh">Grace &amp; Truth With Duane Sheriff</title>
     <desc>Duane Sheriff delivers Biblical wisdom with humor, offering fresh hope and revelation to navigate challenges, bringing faith and encouragement for a brighter future.</desc>
     <date>20261203</date>
@@ -41447,7 +41447,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203043000 +0000" stop="20261203050000 +0000">
+  <programme channel="GODTV.uk" start="20261203043000 +0000" stop="20261203050000 +0000">
     <title lang="zh">Allen Jackson Ministries</title>
     <desc>What's the best way to prepare for the uncertain future? Trust God with our resources! Pastor Allen Jackson talks about biblical principles surrounding the money, resources, and possessions.</desc>
     <date>20261203</date>
@@ -41455,7 +41455,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203050000 +0000" stop="20261203053000 +0000">
+  <programme channel="GODTV.uk" start="20261203050000 +0000" stop="20261203053000 +0000">
     <title lang="zh">GOD TV Festive Special</title>
     <desc>A daily series of GOD TV Today for this season of anticipation. Today we talk with Bill Johnson on PRESENCE: What Christmas reveals about God's desire to dwell with His People and be personally close to us.</desc>
     <date>20261203</date>
@@ -41463,7 +41463,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203053000 +0000" stop="20261203060000 +0000">
+  <programme channel="GODTV.uk" start="20261203053000 +0000" stop="20261203060000 +0000">
     <title lang="zh">Second Chance</title>
     <desc>Based on a true story, this is an uplifting story of a little girl's physical and emotional reawakening after a car crash claims her father - and her spirit.</desc>
     <date>20261203</date>
@@ -41471,7 +41471,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203060000 +0000" stop="20261203063000 +0000">
+  <programme channel="GODTV.uk" start="20261203060000 +0000" stop="20261203063000 +0000">
     <title lang="zh">Second Chance</title>
     <desc>Based on a true story, this is an uplifting story of a little girl's physical and emotional reawakening after a car crash claims her father - and her spirit.</desc>
     <date>20261203</date>
@@ -41479,7 +41479,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203063000 +0000" stop="20261203070000 +0000">
+  <programme channel="GODTV.uk" start="20261203063000 +0000" stop="20261203070000 +0000">
     <title lang="zh">Second Chance</title>
     <desc>Based on a true story, this is an uplifting story of a little girl's physical and emotional reawakening after a car crash claims her father - and her spirit.</desc>
     <date>20261203</date>
@@ -41487,7 +41487,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203070000 +0000" stop="20261203073000 +0000">
+  <programme channel="GODTV.uk" start="20261203070000 +0000" stop="20261203073000 +0000">
     <title lang="zh">Door of Faith</title>
     <desc>With Reverend James D. Corbett.</desc>
     <date>20261203</date>
@@ -41495,7 +41495,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203073000 +0000" stop="20261203080000 +0000">
+  <programme channel="GODTV.uk" start="20261203073000 +0000" stop="20261203080000 +0000">
     <title lang="zh">Creflo Dollar</title>
     <desc>Dr. Creflo Dollar ministers to people from all backgrounds with hopes for change; Creflo helps viewers find ways to renew their faith, mind, and spirit; based on the belief that the Bible is the written and inspired Word of God, the show is meant to invoke change in the lives of people across the globe; Creflo and his wife, Taffi, share their vision for everyone to hear the Word and gain understan</desc>
     <date>20261203</date>
@@ -41503,7 +41503,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203080000 +0000" stop="20261203083000 +0000">
+  <programme channel="GODTV.uk" start="20261203080000 +0000" stop="20261203083000 +0000">
     <title lang="zh">Life Foundations Carrie Pickett</title>
     <desc>One's true identity is found in who God says one is. Learn how His transforming power brings confidence, joy and purpose.</desc>
     <date>20261203</date>
@@ -41511,7 +41511,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203083000 +0000" stop="20261203090000 +0000">
+  <programme channel="GODTV.uk" start="20261203083000 +0000" stop="20261203090000 +0000">
     <title lang="zh">Andrew Wommack: Gospel Truth</title>
     <desc>Hebrews: Living in the New Covenant Reality. Many Christians aren't living in the freedom that Jesus purchased for us. Most people mix the old covenant with the new covenant which shouldn't be done.</desc>
     <date>20261203</date>
@@ -41519,7 +41519,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203090000 +0000" stop="20261203093000 +0000">
+  <programme channel="GODTV.uk" start="20261203090000 +0000" stop="20261203093000 +0000">
     <title lang="zh">Joyce Meyer Enjoying Everyday Life</title>
     <desc>Are you bold enough to make yourself available to God? Today, Joyce teaches on the importance of understanding the value of the small things you can do to further the kingdom of God.</desc>
     <date>20261203</date>
@@ -41527,7 +41527,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203093000 +0000" stop="20261203100000 +0000">
+  <programme channel="GODTV.uk" start="20261203093000 +0000" stop="20261203100000 +0000">
     <title lang="zh">GOD TV Festive Special</title>
     <desc>A daily series of GOD TV Today for this season of anticipation. Today we talk with Bill Johnson on PRESENCE: What Christmas reveals about God's desire to dwell with His People and be personally close to us.</desc>
     <date>20261203</date>
@@ -41535,7 +41535,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203100000 +0000" stop="20261203103000 +0000">
+  <programme channel="GODTV.uk" start="20261203100000 +0000" stop="20261203103000 +0000">
     <title lang="zh">Through the Bible With Andrew Wommack</title>
     <desc>In this verse-by-verse journey from Genesis to Revelation, Andrew goes deep, unpacking Scripture line by line and helping you build a solid foundation in the Word for everyday life and discipleship.</desc>
     <date>20261203</date>
@@ -41543,7 +41543,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203103000 +0000" stop="20261203110000 +0000">
+  <programme channel="GODTV.uk" start="20261203103000 +0000" stop="20261203110000 +0000">
     <title lang="zh">One Gospel with Johan Toet</title>
     <desc>Rooted in Scripture and shared globally, One Gospel brings weekly teaching that strengthens faith and impacts lives around the world.</desc>
     <date>20261203</date>
@@ -41551,7 +41551,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203110000 +0000" stop="20261203113000 +0000">
+  <programme channel="GODTV.uk" start="20261203110000 +0000" stop="20261203113000 +0000">
     <title lang="zh">YouMatter TV With Dean Sikes</title>
     <desc>On the road with the team as they minister a Word-based message of hope to teenagers; teaching segments and interviews.</desc>
     <date>20261203</date>
@@ -41559,7 +41559,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203113000 +0000" stop="20261203120000 +0000">
+  <programme channel="GODTV.uk" start="20261203113000 +0000" stop="20261203120000 +0000">
     <title lang="zh">Revival Ready -- Steve Uppal</title>
     <desc>The world and the church are changing; many resist change, clinging to the familiar and denying reality; we explore the effects these changes have on individuals, families and churches.</desc>
     <date>20261203</date>
@@ -41567,7 +41567,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203120000 +0000" stop="20261203123000 +0000">
+  <programme channel="GODTV.uk" start="20261203120000 +0000" stop="20261203123000 +0000">
     <title lang="zh">Allen Jackson NOW</title>
     <desc>A lifeline for a struggling and anxious nation; a guiding hand for those who are not ready to give up, and for those who want to find a way past the negativity before things get worse; searching for the wisdom embedded in a Christian World View.</desc>
     <date>20261203</date>
@@ -41575,7 +41575,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203123000 +0000" stop="20261203130000 +0000">
+  <programme channel="GODTV.uk" start="20261203123000 +0000" stop="20261203130000 +0000">
     <title lang="zh">The Cry with Betty King</title>
     <desc>GOD TV offers a diverse 24-hour schedule of international Christian programming with a bold, modern focus; as a global media outreach, the ministry has three core themes: Souls, Israel and Revival.</desc>
     <date>20261203</date>
@@ -41583,7 +41583,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203130000 +0000" stop="20261203133000 +0000">
+  <programme channel="GODTV.uk" start="20261203130000 +0000" stop="20261203133000 +0000">
     <title lang="zh">The Guy Stein Gospel Show</title>
     <desc />
     <date>20261203</date>
@@ -41591,7 +41591,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203133000 +0000" stop="20261203140000 +0000">
+  <programme channel="GODTV.uk" start="20261203133000 +0000" stop="20261203140000 +0000">
     <title lang="zh">Bishop Jarron C O'Neal</title>
     <desc>Bishop Jarron O'Neal of The Fountain Church International gives all glory to God, to be a part of spreading the Gospel to the ends of the Earth.</desc>
     <date>20261203</date>
@@ -41599,7 +41599,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203140000 +0000" stop="20261203143000 +0000">
+  <programme channel="GODTV.uk" start="20261203140000 +0000" stop="20261203143000 +0000">
     <title lang="zh">Revive Nations With Shyju Mathew</title>
     <desc>A diverse schedule of international Christian programming with a bold, modern focus.</desc>
     <date>20261203</date>
@@ -41607,7 +41607,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203143000 +0000" stop="20261203150000 +0000">
+  <programme channel="GODTV.uk" start="20261203143000 +0000" stop="20261203150000 +0000">
     <title lang="zh">William Givens</title>
     <desc>Rev. William Givens of Buckhead Life Church, ATL, leads with commitment to inspire and impact lives across generations, with in-person and digital outreach across the nations.</desc>
     <date>20261203</date>
@@ -41615,7 +41615,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203150000 +0000" stop="20261203153000 +0000">
+  <programme channel="GODTV.uk" start="20261203150000 +0000" stop="20261203153000 +0000">
     <title lang="zh">The Faith Walk-Chas&amp; Joni Stevenson</title>
     <desc>Chas and Joni are the founders of Stevenson Ministries, and their ministry is to the church at large: in Bible schools, conferences, church meetings, overseas church meetings, and on television.</desc>
     <date>20261203</date>
@@ -41623,7 +41623,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203153000 +0000" stop="20261203160000 +0000">
+  <programme channel="GODTV.uk" start="20261203153000 +0000" stop="20261203160000 +0000">
     <title lang="zh">The Abundant Life With Ashley &amp; Carlie Terradez</title>
     <desc>Ashley and Carlie teach from the Word of God regarding God's will for people prosper in every area of our lives, spirit, soul and body.</desc>
     <date>20261203</date>
@@ -41631,7 +41631,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203160000 +0000" stop="20261203163000 +0000">
+  <programme channel="GODTV.uk" start="20261203160000 +0000" stop="20261203163000 +0000">
     <title lang="zh">Touching the World</title>
     <desc />
     <date>20261203</date>
@@ -41639,7 +41639,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203163000 +0000" stop="20261203170000 +0000">
+  <programme channel="GODTV.uk" start="20261203163000 +0000" stop="20261203170000 +0000">
     <title lang="zh">Lift Up Jesus with Pastor Dudley</title>
     <desc>Senior Pastor Dudley Rutherford shares biblical truths and practical knowledge to live the life God intended for everybody, from Shepherd Church in Porter Ranch, Calif.</desc>
     <date>20261203</date>
@@ -41647,7 +41647,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203170000 +0000" stop="20261203173000 +0000">
+  <programme channel="GODTV.uk" start="20261203170000 +0000" stop="20261203173000 +0000">
     <title lang="zh">Love of God: Randy Brodhagen</title>
     <desc>Furthering the proclamation of God's Word and equipping God's people for ministry; encouraging and assisting all believers in carrying out the Great Commission.</desc>
     <date>20261203</date>
@@ -41655,7 +41655,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203173000 +0000" stop="20261203180000 +0000">
+  <programme channel="GODTV.uk" start="20261203173000 +0000" stop="20261203180000 +0000">
     <title lang="zh">GOD TV Festive Special</title>
     <desc>A daily series of GOD TV Today for this season of anticipation. Today we talk with Bill Johnson on PRESENCE: What Christmas reveals about God's desire to dwell with His People and be personally close to us.</desc>
     <date>20261203</date>
@@ -41663,7 +41663,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203180000 +0000" stop="20261203183000 +0000">
+  <programme channel="GODTV.uk" start="20261203180000 +0000" stop="20261203183000 +0000">
     <title lang="zh">Through the Bible With Andrew Wommack</title>
     <desc>In this verse-by-verse journey from Genesis to Revelation, Andrew goes deep, unpacking Scripture line by line and helping you build a solid foundation in the Word for everyday life and discipleship.</desc>
     <date>20261203</date>
@@ -41671,7 +41671,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203183000 +0000" stop="20261203190000 +0000">
+  <programme channel="GODTV.uk" start="20261203183000 +0000" stop="20261203190000 +0000">
     <title lang="zh">YouMatter TV With Dean Sikes</title>
     <desc>On the road with the team as they minister a Word-based message of hope to teenagers; teaching segments and interviews.</desc>
     <date>20261203</date>
@@ -41679,7 +41679,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203190000 +0000" stop="20261203193000 +0000">
+  <programme channel="GODTV.uk" start="20261203190000 +0000" stop="20261203193000 +0000">
     <title lang="zh">Turning Point With Dr. David Jeremiah</title>
     <desc>In this weekly program, Dr. David Jeremiah delivers practical messages to the congregation at the Shadow Mountain Community Church in San Diego. Also featured is music from the Shadow Mountain Community Church Choir and Orchestra, as well as performances by musical guests that have included Steve Green and Charles Billingsley. Men and women who have been impacted by the Turning Point ministry also</desc>
     <date>20261203</date>
@@ -41687,7 +41687,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203193000 +0000" stop="20261203200000 +0000">
+  <programme channel="GODTV.uk" start="20261203193000 +0000" stop="20261203200000 +0000">
     <title lang="zh">Creflo Dollar</title>
     <desc>Dr. Creflo Dollar ministers to people from all backgrounds with hopes for change; Creflo helps viewers find ways to renew their faith, mind, and spirit; based on the belief that the Bible is the written and inspired Word of God, the show is meant to invoke change in the lives of people across the globe; Creflo and his wife, Taffi, share their vision for everyone to hear the Word and gain understan</desc>
     <date>20261203</date>
@@ -41695,7 +41695,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203200000 +0000" stop="20261203203000 +0000">
+  <programme channel="GODTV.uk" start="20261203200000 +0000" stop="20261203203000 +0000">
     <title lang="zh">Believer's Walk of Faith</title>
     <desc>Bill Winston delivers the gospel of Jesus Christ worldwide, enabling people to know Christ and become stronger Christians.</desc>
     <date>20261203</date>
@@ -41703,7 +41703,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203203000 +0000" stop="20261203210000 +0000">
+  <programme channel="GODTV.uk" start="20261203203000 +0000" stop="20261203210000 +0000">
     <title lang="zh">Andrew Wommack: Gospel Truth</title>
     <desc>Hebrews: Living in the New Covenant Reality. Many Christians aren't living in the freedom that Jesus purchased for us. Most people mix the old covenant with the new covenant which shouldn't be done.</desc>
     <date>20261203</date>
@@ -41711,7 +41711,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203210000 +0000" stop="20261203213000 +0000">
+  <programme channel="GODTV.uk" start="20261203210000 +0000" stop="20261203213000 +0000">
     <title lang="zh">Joyce Meyer Enjoying Everyday Life</title>
     <desc>Want to know the easiest way to resist the devil? Joyce reveals the often-overlooked first half of James 4:7 and why full commitment to God changes everything.</desc>
     <date>20261203</date>
@@ -41719,7 +41719,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203213000 +0000" stop="20261203220000 +0000">
+  <programme channel="GODTV.uk" start="20261203213000 +0000" stop="20261203220000 +0000">
     <title lang="zh">Joseph Prince</title>
     <desc>God's heart is to heal you. Come discover the wholeness that's already yours in Christ.</desc>
     <date>20261203</date>
@@ -41727,7 +41727,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203220000 +0000" stop="20261203223000 +0000">
+  <programme channel="GODTV.uk" start="20261203220000 +0000" stop="20261203223000 +0000">
     <title lang="zh">God TV Original Content</title>
     <desc>A GOD TV update on all the newest developments in the ministry, across the world with viewer's opinions, testimonies and encouragement, highlighting what it means to be a media missionary.</desc>
     <date>20261203</date>
@@ -41735,7 +41735,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203223000 +0000" stop="20261203230000 +0000">
+  <programme channel="GODTV.uk" start="20261203223000 +0000" stop="20261203230000 +0000">
     <title lang="zh">Voices of Revival -- Jon Featherstone</title>
     <desc>Jon Featherstone of Elim Church brings this new weekly message of faith, joy and praise.</desc>
     <date>20261203</date>
@@ -41743,7 +41743,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203230000 +0000" stop="20261203233000 +0000">
+  <programme channel="GODTV.uk" start="20261203230000 +0000" stop="20261203233000 +0000">
     <title lang="zh">The Mum Show</title>
     <desc>An honest, grace-filled, soul-searching, light-hearted look at being a mum in today's world. Join Marina, Emma and Clare as they explore a biblical model of grace-filled parenting and consider the unique mum-identity God has over every mum's life.</desc>
     <date>20261203</date>
@@ -41751,7 +41751,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261203233000 +0000" stop="20261204000000 +0000">
+  <programme channel="GODTV.uk" start="20261203233000 +0000" stop="20261204000000 +0000">
     <title lang="zh">Capps Chapel With Annette Capps</title>
     <desc>Be refreshed, ignited, and experience a breakthrough with God! Powerful, practical Spirit-led teaching with prophetic insight.</desc>
     <date>20261203</date>
@@ -41759,7 +41759,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204000000 +0000" stop="20261204003000 +0000">
+  <programme channel="GODTV.uk" start="20261204000000 +0000" stop="20261204003000 +0000">
     <title lang="zh">Rick Renner</title>
     <desc>Rick Renner's in-depth Bible teachings, using the Greek text, help listeners gain new insight from God's Word.</desc>
     <date>20261204</date>
@@ -41767,7 +41767,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204003000 +0000" stop="20261204010000 +0000">
+  <programme channel="GODTV.uk" start="20261204003000 +0000" stop="20261204010000 +0000">
     <title lang="zh">What's the Word</title>
     <desc>Bryan Wright brings a fresh and practical word of faith.</desc>
     <date>20261204</date>
@@ -41775,7 +41775,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204010000 +0000" stop="20261204013000 +0000">
+  <programme channel="GODTV.uk" start="20261204010000 +0000" stop="20261204013000 +0000">
     <title lang="zh">Experience Him With Tracy Harris</title>
     <desc />
     <date>20261204</date>
@@ -41783,7 +41783,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204013000 +0000" stop="20261204020000 +0000">
+  <programme channel="GODTV.uk" start="20261204013000 +0000" stop="20261204020000 +0000">
     <title lang="zh">Andrew's Classics</title>
     <desc>Discover how understanding spirit, soul, and body reveals your true identity in Christ and unlocks lasting victory in every area of life.</desc>
     <date>20261204</date>
@@ -41791,7 +41791,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204020000 +0000" stop="20261204023000 +0000">
+  <programme channel="GODTV.uk" start="20261204020000 +0000" stop="20261204023000 +0000">
     <title lang="zh">Andrew's Classics</title>
     <desc>Discover how understanding spirit, soul, and body reveals your true identity in Christ and unlocks lasting victory in every area of life.</desc>
     <date>20261204</date>
@@ -41799,7 +41799,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204023000 +0000" stop="20261204030000 +0000">
+  <programme channel="GODTV.uk" start="20261204023000 +0000" stop="20261204030000 +0000">
     <title lang="zh">The Abundant Life With Ashley &amp; Carlie Terradez</title>
     <desc>Ashley and Carlie teach from the Word of God regarding God's will for people prosper in every area of our lives, spirit, soul and body.</desc>
     <date>20261204</date>
@@ -41807,7 +41807,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204030000 +0000" stop="20261204033000 +0000">
+  <programme channel="GODTV.uk" start="20261204030000 +0000" stop="20261204033000 +0000">
     <title lang="zh">Love of God: Randy Brodhagen</title>
     <desc>Furthering the proclamation of God's Word and equipping God's people for ministry; encouraging and assisting all believers in carrying out the Great Commission.</desc>
     <date>20261204</date>
@@ -41815,7 +41815,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204033000 +0000" stop="20261204040000 +0000">
+  <programme channel="GODTV.uk" start="20261204033000 +0000" stop="20261204040000 +0000">
     <title lang="zh">Joseph Prince</title>
     <desc>God's heart is to heal you. Come discover the wholeness that's already yours in Christ.</desc>
     <date>20261204</date>
@@ -41823,7 +41823,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204040000 +0000" stop="20261204043000 +0000">
+  <programme channel="GODTV.uk" start="20261204040000 +0000" stop="20261204043000 +0000">
     <title lang="zh">Grace &amp; Truth With Duane Sheriff</title>
     <desc>Duane Sheriff delivers Biblical wisdom with humor, offering fresh hope and revelation to navigate challenges, bringing faith and encouragement for a brighter future.</desc>
     <date>20261204</date>
@@ -41831,7 +41831,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204043000 +0000" stop="20261204050000 +0000">
+  <programme channel="GODTV.uk" start="20261204043000 +0000" stop="20261204050000 +0000">
     <title lang="zh">Allen Jackson Ministries</title>
     <desc>What's the best way to prepare for the uncertain future? Trust God with our resources! Pastor Allen Jackson talks about biblical principles surrounding the money, resources, and possessions.</desc>
     <date>20261204</date>
@@ -41839,7 +41839,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204050000 +0000" stop="20261204053000 +0000">
+  <programme channel="GODTV.uk" start="20261204050000 +0000" stop="20261204053000 +0000">
     <title lang="zh">GOD TV Festive Special</title>
     <desc>A special daily series of GOD TV Today for this season of anticipation. Today we talk to Dean Sikes about WORTH – Why every life has God-Given value and purpose.</desc>
     <date>20261204</date>
@@ -41847,7 +41847,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204053000 +0000" stop="20261204060000 +0000">
+  <programme channel="GODTV.uk" start="20261204053000 +0000" stop="20261204060000 +0000">
     <title lang="zh">Rev It Up with Dr. Sam Kojoglanian</title>
     <desc>Cardiologist, evangelist, medical missionary and author Samuel Kojoglanian, MD, known as Dr. Sam, provides a Biblical study of the end times with geopolitical views and heartwarming medical analogies.</desc>
     <date>20261204</date>
@@ -41855,7 +41855,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204060000 +0000" stop="20261204063000 +0000">
+  <programme channel="GODTV.uk" start="20261204060000 +0000" stop="20261204063000 +0000">
     <title lang="zh">God TV Original Content</title>
     <desc>A GOD TV update on all the newest developments in the ministry, across the world with viewer's opinions, testimonies and encouragement, highlighting what it means to be a media missionary.</desc>
     <date>20261204</date>
@@ -41863,7 +41863,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204063000 +0000" stop="20261204070000 +0000">
+  <programme channel="GODTV.uk" start="20261204063000 +0000" stop="20261204070000 +0000">
     <title lang="zh">Wonders Without Number</title>
     <desc>Understanding that science, in no way contradicts Scripture.</desc>
     <date>20261204</date>
@@ -41871,7 +41871,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204070000 +0000" stop="20261204073000 +0000">
+  <programme channel="GODTV.uk" start="20261204070000 +0000" stop="20261204073000 +0000">
     <title lang="zh">CBN Christian World News</title>
     <desc>Stay informed with the latest breaking news and headlines.</desc>
     <date>20261204</date>
@@ -41879,7 +41879,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204073000 +0000" stop="20261204080000 +0000">
+  <programme channel="GODTV.uk" start="20261204073000 +0000" stop="20261204080000 +0000">
     <title lang="zh">Creflo Dollar</title>
     <desc>Dr. Creflo Dollar ministers to people from all backgrounds with hopes for change; Creflo helps viewers find ways to renew their faith, mind, and spirit; based on the belief that the Bible is the written and inspired Word of God, the show is meant to invoke change in the lives of people across the globe; Creflo and his wife, Taffi, share their vision for everyone to hear the Word and gain understan</desc>
     <date>20261204</date>
@@ -41887,7 +41887,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204080000 +0000" stop="20261204083000 +0000">
+  <programme channel="GODTV.uk" start="20261204080000 +0000" stop="20261204083000 +0000">
     <title lang="zh">Life Foundations Carrie Pickett</title>
     <desc>One's true identity is found in who God says one is. Learn how His transforming power brings confidence, joy and purpose.</desc>
     <date>20261204</date>
@@ -41895,7 +41895,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204083000 +0000" stop="20261204090000 +0000">
+  <programme channel="GODTV.uk" start="20261204083000 +0000" stop="20261204090000 +0000">
     <title lang="zh">Andrew Wommack: Gospel Truth</title>
     <desc>Hebrews: Living in the New Covenant Reality. Many Christians aren't living in the freedom that Jesus purchased for us. Most people mix the old covenant with the new covenant which shouldn't be done.</desc>
     <date>20261204</date>
@@ -41903,7 +41903,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204090000 +0000" stop="20261204093000 +0000">
+  <programme channel="GODTV.uk" start="20261204090000 +0000" stop="20261204093000 +0000">
     <title lang="zh">Joyce Meyer Enjoying Everyday Life</title>
     <desc>Want to know the easiest way to resist the devil? Joyce reveals the often-overlooked first half of James 4:7 and why full commitment to God changes everything.</desc>
     <date>20261204</date>
@@ -41911,7 +41911,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204093000 +0000" stop="20261204100000 +0000">
+  <programme channel="GODTV.uk" start="20261204093000 +0000" stop="20261204100000 +0000">
     <title lang="zh">GOD TV Festive Special</title>
     <desc>A special daily series of GOD TV Today for this season of anticipation. Today we talk to Dean Sikes about WORTH – Why every life has God-Given value and purpose.</desc>
     <date>20261204</date>
@@ -41919,7 +41919,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204100000 +0000" stop="20261204103000 +0000">
+  <programme channel="GODTV.uk" start="20261204100000 +0000" stop="20261204103000 +0000">
     <title lang="zh">Through the Bible With Andrew Wommack</title>
     <desc>In this verse-by-verse journey from Genesis to Revelation, Andrew goes deep, unpacking Scripture line by line and helping you build a solid foundation in the Word for everyday life and discipleship.</desc>
     <date>20261204</date>
@@ -41927,7 +41927,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204103000 +0000" stop="20261204110000 +0000">
+  <programme channel="GODTV.uk" start="20261204103000 +0000" stop="20261204110000 +0000">
     <title lang="zh">Joseph Prince</title>
     <desc>Joseph Prince is a leading voice in proclaiming the gospel around the world through his ministry.</desc>
     <date>20261204</date>
@@ -41935,7 +41935,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204110000 +0000" stop="20261204113000 +0000">
+  <programme channel="GODTV.uk" start="20261204110000 +0000" stop="20261204113000 +0000">
     <title lang="zh">Ever Increasing Faith</title>
     <desc>One-hour Bible teaching worship service: with Dr. Frederick K.C. Price.</desc>
     <date>20261204</date>
@@ -41943,7 +41943,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204113000 +0000" stop="20261204120000 +0000">
+  <programme channel="GODTV.uk" start="20261204113000 +0000" stop="20261204120000 +0000">
     <title lang="zh">God TV Original Content</title>
     <desc>A GOD TV update on all the newest developments in the ministry, across the world with viewer's opinions, testimonies and encouragement, highlighting what it means to be a media missionary.</desc>
     <date>20261204</date>
@@ -41951,7 +41951,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204120000 +0000" stop="20261204123000 +0000">
+  <programme channel="GODTV.uk" start="20261204120000 +0000" stop="20261204123000 +0000">
     <title lang="zh">Allen Jackson NOW</title>
     <desc>A lifeline for a struggling and anxious nation; a guiding hand for those who are not ready to give up, and for those who want to find a way past the negativity before things get worse; searching for the wisdom embedded in a Christian World View.</desc>
     <date>20261204</date>
@@ -41959,7 +41959,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204123000 +0000" stop="20261204130000 +0000">
+  <programme channel="GODTV.uk" start="20261204123000 +0000" stop="20261204130000 +0000">
     <title lang="zh">Billy Graham Classic Crusades</title>
     <desc>Classic crusades held decades ago are released to a new generation.</desc>
     <date>20261204</date>
@@ -41967,7 +41967,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204130000 +0000" stop="20261204133000 +0000">
+  <programme channel="GODTV.uk" start="20261204130000 +0000" stop="20261204133000 +0000">
     <title lang="zh">God TV Original Content</title>
     <desc>A GOD TV update on all the newest developments in the ministry, across the world with viewer's opinions, testimonies and encouragement, highlighting what it means to be a media missionary.</desc>
     <date>20261204</date>
@@ -41975,7 +41975,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204133000 +0000" stop="20261204140000 +0000">
+  <programme channel="GODTV.uk" start="20261204133000 +0000" stop="20261204140000 +0000">
     <title lang="zh">A Significant Life -- Ps. Jim Graff</title>
     <desc>A Significant Life believes that every community deserves to see the gospel in action, not just hear about it. They bring the hope of Jesus to those who need it most—here at home and across the globe.</desc>
     <date>20261204</date>
@@ -41983,7 +41983,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204140000 +0000" stop="20261204143000 +0000">
+  <programme channel="GODTV.uk" start="20261204140000 +0000" stop="20261204143000 +0000">
     <title lang="zh">City TV</title>
     <desc />
     <date>20261204</date>
@@ -41991,7 +41991,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204143000 +0000" stop="20261204150000 +0000">
+  <programme channel="GODTV.uk" start="20261204143000 +0000" stop="20261204150000 +0000">
     <title lang="zh">One Gospel with Johan Toet</title>
     <desc>Rooted in Scripture and shared globally, One Gospel brings weekly teaching that strengthens faith and impacts lives around the world.</desc>
     <date>20261204</date>
@@ -41999,7 +41999,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204150000 +0000" stop="20261204153000 +0000">
+  <programme channel="GODTV.uk" start="20261204150000 +0000" stop="20261204153000 +0000">
     <title lang="zh">Rev It Up with Dr. Sam Kojoglanian</title>
     <desc>Cardiologist, evangelist, medical missionary and author Samuel Kojoglanian, MD, known as Dr. Sam, provides a Biblical study of the end times with geopolitical views and heartwarming medical analogies.</desc>
     <date>20261204</date>
@@ -42007,7 +42007,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204153000 +0000" stop="20261204160000 +0000">
+  <programme channel="GODTV.uk" start="20261204153000 +0000" stop="20261204160000 +0000">
     <title lang="zh">Ever Increasing Faith</title>
     <desc>One-hour Bible teaching worship service: with Dr. Frederick K.C. Price.</desc>
     <date>20261204</date>
@@ -42015,7 +42015,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204160000 +0000" stop="20261204163000 +0000">
+  <programme channel="GODTV.uk" start="20261204160000 +0000" stop="20261204163000 +0000">
     <title lang="zh">The Guy Stein Gospel Show</title>
     <desc />
     <date>20261204</date>
@@ -42023,7 +42023,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204163000 +0000" stop="20261204170000 +0000">
+  <programme channel="GODTV.uk" start="20261204163000 +0000" stop="20261204170000 +0000">
     <title lang="zh">Unspeakable Joy With Tyler Gaulden</title>
     <desc>Join Pastor Tyler Gaulden as he shares the Gospel.</desc>
     <date>20261204</date>
@@ -42031,7 +42031,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204170000 +0000" stop="20261204173000 +0000">
+  <programme channel="GODTV.uk" start="20261204170000 +0000" stop="20261204173000 +0000">
     <title lang="zh">GOD TV Festive Special</title>
     <desc>A special daily series of GOD TV Today for this season of anticipation. Today we talk to Dean Sikes about WORTH – Why every life has God-Given value and purpose.</desc>
     <date>20261204</date>
@@ -42039,7 +42039,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204173000 +0000" stop="20261204180000 +0000">
+  <programme channel="GODTV.uk" start="20261204173000 +0000" stop="20261204180000 +0000">
     <title lang="zh">Billy Graham Classic Crusades</title>
     <desc>Classic crusades held decades ago are released to a new generation.</desc>
     <date>20261204</date>
@@ -42047,7 +42047,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204180000 +0000" stop="20261204183000 +0000">
+  <programme channel="GODTV.uk" start="20261204180000 +0000" stop="20261204183000 +0000">
     <title lang="zh">Through the Bible With Andrew Wommack</title>
     <desc>In this verse-by-verse journey from Genesis to Revelation, Andrew goes deep, unpacking Scripture line by line and helping you build a solid foundation in the Word for everyday life and discipleship.</desc>
     <date>20261204</date>
@@ -42055,7 +42055,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204183000 +0000" stop="20261204190000 +0000">
+  <programme channel="GODTV.uk" start="20261204183000 +0000" stop="20261204190000 +0000">
     <title lang="zh">Allen Jackson NOW</title>
     <desc>A lifeline for a struggling and anxious nation; a guiding hand for those who are not ready to give up, and for those who want to find a way past the negativity before things get worse; searching for the wisdom embedded in a Christian World View.</desc>
     <date>20261204</date>
@@ -42063,7 +42063,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204190000 +0000" stop="20261204193000 +0000">
+  <programme channel="GODTV.uk" start="20261204190000 +0000" stop="20261204193000 +0000">
     <title lang="zh">Turning Point With Dr. David Jeremiah</title>
     <desc>In this weekly program, Dr. David Jeremiah delivers practical messages to the congregation at the Shadow Mountain Community Church in San Diego. Also featured is music from the Shadow Mountain Community Church Choir and Orchestra, as well as performances by musical guests that have included Steve Green and Charles Billingsley. Men and women who have been impacted by the Turning Point ministry also</desc>
     <date>20261204</date>
@@ -42071,7 +42071,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204193000 +0000" stop="20261204200000 +0000">
+  <programme channel="GODTV.uk" start="20261204193000 +0000" stop="20261204200000 +0000">
     <title lang="zh">Creflo Dollar</title>
     <desc>Dr. Creflo Dollar ministers to people from all backgrounds with hopes for change; Creflo helps viewers find ways to renew their faith, mind, and spirit; based on the belief that the Bible is the written and inspired Word of God, the show is meant to invoke change in the lives of people across the globe; Creflo and his wife, Taffi, share their vision for everyone to hear the Word and gain understan</desc>
     <date>20261204</date>
@@ -42079,7 +42079,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204200000 +0000" stop="20261204203000 +0000">
+  <programme channel="GODTV.uk" start="20261204200000 +0000" stop="20261204203000 +0000">
     <title lang="zh">Believer's Walk of Faith</title>
     <desc>Bill Winston delivers the gospel of Jesus Christ worldwide, enabling people to know Christ and become stronger Christians.</desc>
     <date>20261204</date>
@@ -42087,7 +42087,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204203000 +0000" stop="20261204210000 +0000">
+  <programme channel="GODTV.uk" start="20261204203000 +0000" stop="20261204210000 +0000">
     <title lang="zh">Andrew Wommack: Gospel Truth</title>
     <desc>Hebrews: Living in the New Covenant Reality. Many Christians aren't living in the freedom that Jesus purchased for us. Most people mix the old covenant with the new covenant which shouldn't be done.</desc>
     <date>20261204</date>
@@ -42095,7 +42095,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204210000 +0000" stop="20261204213000 +0000">
+  <programme channel="GODTV.uk" start="20261204210000 +0000" stop="20261204213000 +0000">
     <title lang="zh">Joyce Meyer Enjoying Everyday Life</title>
     <desc>Doing the right thing isn't always easy, but it's always worth it. Joyce shares how obedience in the little things brings God's protection and reward.</desc>
     <date>20261204</date>
@@ -42103,7 +42103,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204213000 +0000" stop="20261204220000 +0000">
+  <programme channel="GODTV.uk" start="20261204213000 +0000" stop="20261204220000 +0000">
     <title lang="zh">Joseph Prince</title>
     <desc>God's heart is to heal you. Come discover the wholeness that's already yours in Christ.</desc>
     <date>20261204</date>
@@ -42111,7 +42111,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204220000 +0000" stop="20261204223000 +0000">
+  <programme channel="GODTV.uk" start="20261204220000 +0000" stop="20261204223000 +0000">
     <title lang="zh">Desire of All Nations</title>
     <desc>Nathan Morris of Shake The Nations is a British evangelist who has been on GOD TV since the Bay of the Holy Spirit Revival; known for his passionate messages on the Blood of Jesus and the Cross.</desc>
     <date>20261204</date>
@@ -42119,7 +42119,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204223000 +0000" stop="20261204230000 +0000">
+  <programme channel="GODTV.uk" start="20261204223000 +0000" stop="20261204230000 +0000">
     <title lang="zh">Oxford Bible Church</title>
     <desc>Derek and Hilary Walker bring love, hope and healing by teaching God's word.</desc>
     <date>20261204</date>
@@ -42127,7 +42127,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204230000 +0000" stop="20261204233000 +0000">
+  <programme channel="GODTV.uk" start="20261204230000 +0000" stop="20261204233000 +0000">
     <title lang="zh">God TV Original Content</title>
     <desc>A GOD TV update on all the newest developments in the ministry, across the world with viewer's opinions, testimonies and encouragement, highlighting what it means to be a media missionary.</desc>
     <date>20261204</date>
@@ -42135,7 +42135,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261204233000 +0000" stop="20261205000000 +0000">
+  <programme channel="GODTV.uk" start="20261204233000 +0000" stop="20261205000000 +0000">
     <title lang="zh">A Significant Life -- Ps. Jim Graff</title>
     <desc>A Significant Life believes that every community deserves to see the gospel in action, not just hear about it. They bring the hope of Jesus to those who need it most—here at home and across the globe.</desc>
     <date>20261204</date>
@@ -42143,7 +42143,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205000000 +0000" stop="20261205003000 +0000">
+  <programme channel="GODTV.uk" start="20261205000000 +0000" stop="20261205003000 +0000">
     <title lang="zh">Rick Renner</title>
     <desc>Rick Renner's in-depth Bible teachings, using the Greek text, help listeners gain new insight from God's Word.</desc>
     <date>20261205</date>
@@ -42151,7 +42151,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205003000 +0000" stop="20261205010000 +0000">
+  <programme channel="GODTV.uk" start="20261205003000 +0000" stop="20261205010000 +0000">
     <title lang="zh">What's the Word</title>
     <desc>Bryan Wright brings a fresh and practical word of faith.</desc>
     <date>20261205</date>
@@ -42159,7 +42159,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205010000 +0000" stop="20261205013000 +0000">
+  <programme channel="GODTV.uk" start="20261205010000 +0000" stop="20261205013000 +0000">
     <title lang="zh">Experience Him With Tracy Harris</title>
     <desc />
     <date>20261205</date>
@@ -42167,7 +42167,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205013000 +0000" stop="20261205020000 +0000">
+  <programme channel="GODTV.uk" start="20261205013000 +0000" stop="20261205020000 +0000">
     <title lang="zh">Andrew's Classics</title>
     <desc>Discover how understanding spirit, soul, and body reveals your true identity in Christ and unlocks lasting victory in every area of life.</desc>
     <date>20261205</date>
@@ -42175,7 +42175,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205020000 +0000" stop="20261205023000 +0000">
+  <programme channel="GODTV.uk" start="20261205020000 +0000" stop="20261205023000 +0000">
     <title lang="zh">Andrew's Classics</title>
     <desc>Discover how understanding spirit, soul, and body reveals your true identity in Christ and unlocks lasting victory in every area of life.</desc>
     <date>20261205</date>
@@ -42183,7 +42183,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205023000 +0000" stop="20261205030000 +0000">
+  <programme channel="GODTV.uk" start="20261205023000 +0000" stop="20261205030000 +0000">
     <title lang="zh">The Abundant Life With Ashley &amp; Carlie Terradez</title>
     <desc>Ashley and Carlie teach from the Word of God regarding God's will for people prosper in every area of our lives, spirit, soul and body.</desc>
     <date>20261205</date>
@@ -42191,7 +42191,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205030000 +0000" stop="20261205033000 +0000">
+  <programme channel="GODTV.uk" start="20261205030000 +0000" stop="20261205033000 +0000">
     <title lang="zh">World Impact With Billy Wilson</title>
     <desc>The president of Oral Roberts University, Dr. Billy Wilson, is an influencer with strong ethics and a passion for building up leaders.</desc>
     <date>20261205</date>
@@ -42199,7 +42199,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205033000 +0000" stop="20261205040000 +0000">
+  <programme channel="GODTV.uk" start="20261205033000 +0000" stop="20261205040000 +0000">
     <title lang="zh">Joseph Prince</title>
     <desc>God's heart is to heal you. Come discover the wholeness that's already yours in Christ.</desc>
     <date>20261205</date>
@@ -42207,7 +42207,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205040000 +0000" stop="20261205043000 +0000">
+  <programme channel="GODTV.uk" start="20261205040000 +0000" stop="20261205043000 +0000">
     <title lang="zh">Grace &amp; Truth With Duane Sheriff</title>
     <desc>Duane Sheriff delivers Biblical wisdom with humor, offering fresh hope and revelation to navigate challenges, bringing faith and encouragement for a brighter future.</desc>
     <date>20261205</date>
@@ -42215,7 +42215,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205043000 +0000" stop="20261205050000 +0000">
+  <programme channel="GODTV.uk" start="20261205043000 +0000" stop="20261205050000 +0000">
     <title lang="zh">Allen Jackson Ministries</title>
     <desc>What's the best way to prepare for the uncertain future? Trust God with our resources! Pastor Allen Jackson talks about biblical principles surrounding the money, resources, and possessions.</desc>
     <date>20261205</date>
@@ -42223,7 +42223,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205050000 +0000" stop="20261205053000 +0000">
+  <programme channel="GODTV.uk" start="20261205050000 +0000" stop="20261205053000 +0000">
     <title lang="zh">GOD TV Festive Special</title>
     <desc>A daily series of GOD TV Today. David and Sumer Norris discuss LEGACY - Faith that outlives us. Christmas as the story every generation has the privilege and responsibility to tell the next.</desc>
     <date>20261205</date>
@@ -42231,7 +42231,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205053000 +0000" stop="20261205060000 +0000">
+  <programme channel="GODTV.uk" start="20261205053000 +0000" stop="20261205060000 +0000">
     <title lang="zh">Wounded Warriors</title>
     <desc>CTV's Teena Monteleone will feature a special on post-traumatic stress disorder and the Wounded Warriors Weekend in Nipawin, Saskatchewan. She will also be chatting with local veterans.</desc>
     <date>20261205</date>
@@ -42239,7 +42239,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205060000 +0000" stop="20261205063000 +0000">
+  <programme channel="GODTV.uk" start="20261205060000 +0000" stop="20261205063000 +0000">
     <title lang="zh">God TV Original Content</title>
     <desc>A GOD TV update on all the newest developments in the ministry, across the world with viewer's opinions, testimonies and encouragement, highlighting what it means to be a media missionary.</desc>
     <date>20261205</date>
@@ -42247,7 +42247,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205063000 +0000" stop="20261205070000 +0000">
+  <programme channel="GODTV.uk" start="20261205063000 +0000" stop="20261205070000 +0000">
     <title lang="zh">James River TV</title>
     <desc />
     <date>20261205</date>
@@ -42255,7 +42255,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205070000 +0000" stop="20261205073000 +0000">
+  <programme channel="GODTV.uk" start="20261205070000 +0000" stop="20261205073000 +0000">
     <title lang="zh">Jerusalem Dateline</title>
     <desc>CBN News Middle East Bureau Chief Chris Mitchell reports on the latest events and how they impact Israel and the stability of the Middle East.</desc>
     <date>20261205</date>
@@ -42263,7 +42263,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205073000 +0000" stop="20261205080000 +0000">
+  <programme channel="GODTV.uk" start="20261205073000 +0000" stop="20261205080000 +0000">
     <title lang="zh">Creflo Dollar</title>
     <desc>Dr. Creflo Dollar ministers to people from all backgrounds with hopes for change; Creflo helps viewers find ways to renew their faith, mind, and spirit; based on the belief that the Bible is the written and inspired Word of God, the show is meant to invoke change in the lives of people across the globe; Creflo and his wife, Taffi, share their vision for everyone to hear the Word and gain understan</desc>
     <date>20261205</date>
@@ -42271,7 +42271,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205080000 +0000" stop="20261205083000 +0000">
+  <programme channel="GODTV.uk" start="20261205080000 +0000" stop="20261205083000 +0000">
     <title lang="zh">Life Foundations Carrie Pickett</title>
     <desc>One's true identity is found in who God says one is. Learn how His transforming power brings confidence, joy and purpose.</desc>
     <date>20261205</date>
@@ -42279,7 +42279,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205083000 +0000" stop="20261205090000 +0000">
+  <programme channel="GODTV.uk" start="20261205083000 +0000" stop="20261205090000 +0000">
     <title lang="zh">Andrew Wommack: Gospel Truth</title>
     <desc>Hebrews: Living in the New Covenant Reality. Many Christians aren't living in the freedom that Jesus purchased for us. Most people mix the old covenant with the new covenant which shouldn't be done.</desc>
     <date>20261205</date>
@@ -42287,7 +42287,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205090000 +0000" stop="20261205093000 +0000">
+  <programme channel="GODTV.uk" start="20261205090000 +0000" stop="20261205093000 +0000">
     <title lang="zh">Joyce Meyer Enjoying Everyday Life</title>
     <desc>Doing the right thing isn't always easy, but it's always worth it. Joyce shares how obedience in the little things brings God's protection and reward.</desc>
     <date>20261205</date>
@@ -42295,7 +42295,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205093000 +0000" stop="20261205100000 +0000">
+  <programme channel="GODTV.uk" start="20261205093000 +0000" stop="20261205100000 +0000">
     <title lang="zh">GOD TV Festive Special</title>
     <desc>A daily series of GOD TV Today. David and Sumer Norris discuss LEGACY - Faith that outlives us. Christmas as the story every generation has the privilege and responsibility to tell the next.</desc>
     <date>20261205</date>
@@ -42303,7 +42303,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205100000 +0000" stop="20261205103000 +0000">
+  <programme channel="GODTV.uk" start="20261205100000 +0000" stop="20261205103000 +0000">
     <title lang="zh">Through the Bible With Andrew Wommack</title>
     <desc>In this verse-by-verse journey from Genesis to Revelation, Andrew goes deep, unpacking Scripture line by line and helping you build a solid foundation in the Word for everyday life and discipleship.</desc>
     <date>20261205</date>
@@ -42311,7 +42311,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205103000 +0000" stop="20261205110000 +0000">
+  <programme channel="GODTV.uk" start="20261205103000 +0000" stop="20261205110000 +0000">
     <title lang="zh">Growing in Prayer with James Aladiran</title>
     <desc>James Aladiran shares some of his personal journey and the key lessons that he has learned regarding cultivating and sustaining a passion for God in prayer.</desc>
     <date>20261205</date>
@@ -42319,7 +42319,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205110000 +0000" stop="20261205113000 +0000">
+  <programme channel="GODTV.uk" start="20261205110000 +0000" stop="20261205113000 +0000">
     <title lang="zh">God TV Original Content</title>
     <desc>A GOD TV update on all the newest developments in the ministry, across the world with viewer's opinions, testimonies and encouragement, highlighting what it means to be a media missionary.</desc>
     <date>20261205</date>
@@ -42327,7 +42327,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205113000 +0000" stop="20261205120000 +0000">
+  <programme channel="GODTV.uk" start="20261205113000 +0000" stop="20261205120000 +0000">
     <title lang="zh">The Good News</title>
     <desc>Mitch from Crown Jesus Ministries presents this short series on The Good News.</desc>
     <date>20261205</date>
@@ -42335,7 +42335,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205120000 +0000" stop="20261205123000 +0000">
+  <programme channel="GODTV.uk" start="20261205120000 +0000" stop="20261205123000 +0000">
     <title lang="zh">Allen Jackson NOW</title>
     <desc>A lifeline for a struggling and anxious nation; a guiding hand for those who are not ready to give up, and for those who want to find a way past the negativity before things get worse; searching for the wisdom embedded in a Christian World View.</desc>
     <date>20261205</date>
@@ -42343,7 +42343,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205123000 +0000" stop="20261205130000 +0000">
+  <programme channel="GODTV.uk" start="20261205123000 +0000" stop="20261205130000 +0000">
     <title lang="zh">Questioning Christianity</title>
     <desc>Calvin Samuel and panel (Sarah Yardley, Chick Yuill, Sue Eldridge and Cris Rogers) examine the concept of Sin; what sin is and where the line is.</desc>
     <date>20261205</date>
@@ -42351,7 +42351,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205130000 +0000" stop="20261205133000 +0000">
+  <programme channel="GODTV.uk" start="20261205130000 +0000" stop="20261205133000 +0000">
     <title lang="zh">Caleb Wampler</title>
     <desc>Evangelist Caleb Wampler's ministry vision is for people to encounter the King, Jesus, and for them to live their days empowered to carry out His Kingdom.</desc>
     <date>20261205</date>
@@ -42359,7 +42359,7 @@ Try科学以放大生活中各种有趣现象为诱因，以主持人科学机�
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="GOD TV" start="20261205133000 +0000" stop="20261206000000 +0000">
+  <programme channel="GODTV.uk" start="20261205133000 +0000" stop="20261206000000 +0000">
     <title lang="zh">GOD TV Festive Special</title>
     <desc>A daily series of GOD TV Today. David and Sumer Norris discuss LEGACY - Faith that outlives us. Christmas as the story every generation has the privilege and responsibility to tell the next.</desc>
     <date>20261205</date>
