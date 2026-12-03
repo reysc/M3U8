@@ -183,6 +183,14 @@ http://202.39.43.67:1935/live/RA000012/chunklist.m3u8
 http://210.209.16.1:1935/YSLive/YSLive/playlist.m3u8
 #EXTINF:-1 tvg-id="RTHK TV 31" tvg-logo="" group-title="04#华语",RTHK TV 31
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 tvg-id="RTHK TV 32" tvg-logo="" group-title="04#华语",RTHK TV 32
+https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
+#EXTINF:-1 tvg-id="RTHK TV 33" tvg-logo="" group-title="04#华语",RTHK TV 33
+https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8
+#EXTINF:-1 tvg-id="RTHK TV 34" tvg-logo="" group-title="04#华语",RTHK TV 34
+https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
+#EXTINF:-1 tvg-id="RTHK TV 35" tvg-logo="" group-title="04#华语",RTHK TV 35
+https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 #EXTINF:-1 group-title="04#华语",热血时报TV
 http://ptmirror3.passiontimes.hk/hls3/stream.m3u8
 #EXTINF:-1 group-title="04#华语",耀才财经
