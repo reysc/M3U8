@@ -1,11 +1,11 @@
-#EXTM3U url-tvg="https://epg.112114.xyz/pp.xml" x-tvg-url="https://epg.112114.xyz/pp.xml"
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/reysc/M3U8/master/epg-all.xml"
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-logo="" group-title="01#央视",CCTV-8K
 http://192.151.150.154/live/cctv8k.m3u8
-#EXTINF:-1 tvg-id="CCTV2" tvg-logo="" group-title="01#央视",CCTV-2
+#EXTINF:-1 tvg-id="CCTV-2" tvg-logo="" group-title="01#央视",CCTV-2
 http://74.91.26.218:82/live/cctv2hd.m3u8
 #EXTINF:-1 tvg-id="CCTV+ 2" tvg-logo="" group-title="01#央视",CCTV+ 2
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="CCTV3" tvg-logo="" group-title="01#央视",CCTV-3
+#EXTINF:-1 tvg-id="CCTV-3" tvg-logo="" group-title="01#央视",CCTV-3
 http://74.91.26.218:82/live/cctv3hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-4 America" tvg-logo="" group-title="01#央视",CCTV-4 America
 https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
@@ -15,39 +15,39 @@ http://74.91.26.218:82/live/cctv4hd.m3u8
 https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV-4 Europe" tvg-logo="" group-title="01#央视",CCTV-4 Europe
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="CCTV6" tvg-logo="" group-title="01#央视",CCTV-6
+#EXTINF:-1 tvg-id="CCTV-6" tvg-logo="" group-title="01#央视",CCTV-6
 http://198.204.240.250:82/live/cctv6.m3u8
-#EXTINF:-1 tvg-id="CCTV6" tvg-logo="" group-title="01#央视",CCTV-6
+#EXTINF:-1 tvg-id="CCTV-6" tvg-logo="" group-title="01#央视",CCTV-6
 http://69.30.245.50/live/cctv6.m3u8
-#EXTINF:-1 tvg-id="CCTV7" tvg-logo="" group-title="01#央视",CCTV-7
+#EXTINF:-1 tvg-id="CCTV-7" tvg-logo="" group-title="01#央视",CCTV-7
 http://74.91.26.218:82/live/cctv7hd.m3u8
-#EXTINF:-1 tvg-id="CCTV8" tvg-logo="" group-title="01#央视",CCTV-8
+#EXTINF:-1 tvg-id="CCTV-8" tvg-logo="" group-title="01#央视",CCTV-8
 http://74.91.26.218:82/live/cctv8hd.m3u8
-#EXTINF:-1 tvg-id="CCTV10" tvg-logo="" group-title="01#央视",CCTV-10
+#EXTINF:-1 tvg-id="CCTV-10" tvg-logo="" group-title="01#央视",CCTV-10
 http://74.91.26.218:82/live/cctv10hd.m3u8
-#EXTINF:-1 tvg-id="CCTV10" tvg-logo="" group-title="01#央视",CCTV-10
+#EXTINF:-1 tvg-id="CCTV-10" tvg-logo="" group-title="01#央视",CCTV-10
 https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
-#EXTINF:-1 tvg-id="CCTV11" tvg-logo="" group-title="01#央视",CCTV-11
+#EXTINF:-1 tvg-id="CCTV-11" tvg-logo="" group-title="01#央视",CCTV-11
 http://74.91.26.218:82/live/cctv11hd.m3u8
-#EXTINF:-1 tvg-id="CCTV12" tvg-logo="" group-title="01#央视",CCTV-12
+#EXTINF:-1 tvg-id="CCTV-12" tvg-logo="" group-title="01#央视",CCTV-12
 http://74.91.26.218:82/live/cctv12hd.m3u8
-#EXTINF:-1 tvg-id="CCTV13" tvg-logo="" group-title="01#央视",CCTV-13
+#EXTINF:-1 tvg-id="CCTV-13" tvg-logo="" group-title="01#央视",CCTV-13
 http://74.91.26.218:82/live/cctv13hd.m3u8
-#EXTINF:-1 tvg-id="CCTV13" tvg-logo="" group-title="01#央视",CCTV-13
+#EXTINF:-1 tvg-id="CCTV-13" tvg-logo="" group-title="01#央视",CCTV-13
 http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
-#EXTINF:-1 tvg-id="CCTV14" tvg-logo="" group-title="01#央视",CCTV-14
+#EXTINF:-1 tvg-id="CCTV-14" tvg-logo="" group-title="01#央视",CCTV-14
 http://74.91.26.218:82/live/cctv14hd.m3u8
-#EXTINF:-1 tvg-id="CCTV17" tvg-logo="" group-title="01#央视",CCTV-17
+#EXTINF:-1 tvg-id="CCTV-17" tvg-logo="" group-title="01#央视",CCTV-17
 http://74.91.26.218:82/live/cctv17hd.m3u8
 #EXTINF:-1 tvg-id="怀旧剧场" tvg-logo="" group-title="01#央视",怀旧剧场
 http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="世界地理" tvg-logo="" group-title="01#央视",世界地理
 http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
-#EXTINF:-1 group-title="01#央视",CGTN
+#EXTINF:-1 tvg-id="CGTN" group-title="01#央视",CGTN
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTN" tvg-logo="" group-title="01#央视",CGTN
 https://0472.org/hls/cgtn.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://epg.112114.xyz/logo/CGTN.png" group-title="01#央视",CGTN
+#EXTINF:-1 tvg-id="CGTN" tvg-logo="https://epg.112114.xyz/logo/CGTN.png" group-title="01#央视",CGTN
 http://8.137.121.66:20241/609017205
 #EXTINF:-1 tvg-id="安徽卫视" tvg-logo="" group-title="02#卫视",安徽卫视
 https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
@@ -119,17 +119,17 @@ https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 #EXTINF:-1 tvg-id="TTV News" tvg-logo="" group-title="04#华语",TTV News
 https://live.wcetv.com/hls/master-ttvnews.m3u8
-#EXTINF:-1 group-title="04#华语",台视新闻
+#EXTINF:-1 tvg-id="台视新闻" group-title="04#华语",台视新闻
 http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8
-#EXTINF:-1 group-title="04#华语",台视新闻
+#EXTINF:-1 tvg-id="台视新闻" group-title="04#华语",台视新闻
 http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
-#EXTINF:-1 group-title="04#华语",台视新闻
+#EXTINF:-1 tvg-id="台视新闻" group-title="04#华语",台视新闻
 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
-#EXTINF:-1 group-title="04#华语",台视新闻
+#EXTINF:-1 tvg-id="台视新闻" group-title="04#华语",台视新闻
 http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
-#EXTINF:-1 group-title="04#华语",TVBS
+#EXTINF:-1 tvg-id="TVBS" group-title="04#华语",TVBS
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://epg.112114.xyz/logo/TVBS%20HD.png" group-title="04#华语",TVBS
+#EXTINF:-1 tvg-id="TVBS" tvg-logo="https://epg.112114.xyz/logo/TVBS%20HD.png" group-title="04#华语",TVBS
 http://50.7.233.114:8278/tvbs/playlist.m3u8
 #EXTINF:-1 group-title="04#华语",TVBS亚洲
 http://38.64.72.148:80/hls/modn/list/4005/chunklist1.m3u8
@@ -137,15 +137,15 @@ http://38.64.72.148:80/hls/modn/list/4005/chunklist1.m3u8
 http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8
 #EXTINF:-1 group-title="04#华语",TVBS亚洲
 http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8
-#EXTINF:-1 group-title="04#华语",民视新闻
+#EXTINF:-1 tvg-id="民视新闻" group-title="04#华语",民视新闻
 http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
-#EXTINF:-1 group-title="04#华语",民视新闻
+#EXTINF:-1 tvg-id="民视新闻" group-title="04#华语",民视新闻
 http://38.64.72.148:80/hls/modn/list/4012/chunklist0.m3u8
-#EXTINF:-1 group-title="04#华语",民视新闻
+#EXTINF:-1 tvg-id="民视新闻" group-title="04#华语",民视新闻
 http://38.64.72.148/hls/modn/list/4012/chunklist0.m3u8
-#EXTINF:-1 group-title="04#华语",民视新闻
+#EXTINF:-1 tvg-id="民视新闻" group-title="04#华语",民视新闻
 http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
-#EXTINF:-1 group-title="04#华语",国会频道1
+#EXTINF:-1 tvg-id="国会频道1" group-title="04#华语",国会频道1
 http://61.58.60.230:9319/live/123.m3u8
 #EXTINF:-1 group-title="04#华语",世新综合
 http://61.58.60.230:9319/live/49.m3u8
@@ -257,9 +257,9 @@ https://pulltv1.wanfudaluye.com/live/tv1.m3u8
 https://pulltv2.wanfudaluye.com/live/tv2.m3u8
 #EXTINF:-1 tvg-id="唯心电视台" tvg-logo="" group-title="06#宗教",唯心电视台
 https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
-#EXTINF:-1 group-title="06#宗教",唯心电视台
+#EXTINF:-1 tvg-id="唯心电视台" group-title="06#宗教",唯心电视台
 http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",唯心电视台
+#EXTINF:-1 tvg-id="唯心电视台" group-title="06#宗教",唯心电视台
 http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 #EXTINF:-1 tvg-id="华藏净宗弘化网净空老法师" tvg-logo="" group-title="06#宗教",华藏净宗弘化网净空老法师
 https://vod.amtb.de/liveedge/_definst_/smil:livetv.smil/chunklist_b828000.m3u8
@@ -323,9 +323,9 @@ https://sg1.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
 https://hk2.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
 #EXTINF:-1 tvg-id="悟道法师讲经台" tvg-logo="" group-title="06#宗教",悟道法师讲经台
 https://v.hwadzan.info/liveedge/_definst_/smil:wdmaster.smil/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",佛卫慈悲台
+#EXTINF:-1 tvg-id="佛卫慈悲台" group-title="06#宗教",佛卫慈悲台
 https://live-ott2b2.cdn.hinet.net/ott2b2-live/bts/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",佛卫慈悲台
+#EXTINF:-1 tvg-id="佛卫慈悲台" group-title="06#宗教",佛卫慈悲台
 https://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/chunklist.m3u8
 #EXTINF:-1 tvg-id="网络念佛堂" tvg-logo="" group-title="06#宗教",网络念佛堂
 https://js1.hwadzan.info/liveedge/_definst_/smil:amtb.smil/playlist.m3u8
@@ -449,7 +449,7 @@ https://stitcher.pluto.tv/stitch/hls/channel/58e55b14ad8e9c364d55f717/master.m3u
 http://stitcher.pluto.tv/stitch/hls/channel/564b9ed65fbbbca07e8d09d2/master.m3u8?deviceType=web&deviceMake=Chrome&deviceModel=Chrome&sid=4eeea560-71a7-11e8-bcb5-a1b59b812cd7&deviceId=889540f0-712d-11e8-b9ec-8ba319deeadf&deviceVersion=37.0.2049.0&appVersion=2.0.0&deviceDNT=0&userId=&advertisingId=&deviceLat=38.5783&deviceLon=-90.6666&app_name=&appName=&appStoreUrl=&serverSideAds=true
 #EXTINF:-1 group-title="07#电影",西班牙Extrema Tv-Movies
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
-#EXTINF:-1 group-title="07#电影",峨嵋电影
+#EXTINF:-1 tvg-id="峨嵋电影" group-title="07#电影",峨嵋电影
 http://vl15191373.imwork.net:8880/udp/239.93.0.252:5140
 #EXTINF:-1 tvg-id="春晚1983" tvg-logo="https://img.whalenas.com:283/file/cw.png" group-title="08#轮播",春晚1983
 https://vd2.bdstatic.com/mda-nmgf0aiczefpbjyv/360p/h264/1671273368681637465/mda-nmgf0aiczefpbjyv.mp4
@@ -503,9 +503,9 @@ http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/
 https://freem3u.xyz/api/live/play.m3u8?vid=215
 #EXTINF:-1 group-title="09#外语",半岛新闻频道Al Jazeera(阿拉伯,Auto)
 https://live-hls-web-aja.getaj.net/AJA/index.m3u8
-#EXTINF:-1 group-title="09#外语",BBC America
+#EXTINF:-1 tvg-id="BBC America" group-title="09#外语",BBC America
 https://uni8rtmp.tulix.tv/cfntv/cfntv/playlist.m3u8
-#EXTINF:-1 group-title="09#外语",Bloomberg TV
+#EXTINF:-1 tvg-id="Bloomberg TV" group-title="09#外语",Bloomberg TV
 https://www.bloomberg.com/media-manifest/streams/phoenix-us.m3u8
 #EXTINF:-1 tvg-id="Cartoonito Asia" tvg-logo="" group-title="09#外语",Cartoonito Asia
 http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
@@ -567,13 +567,13 @@ http://119.77.96.184:1935/chn05/chn05/chunklist_w1306745753.m3u8
 https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://epg.112114.xyz/logo/KoreaTV.png" group-title="09#外语",Korea TV
 https://hlive.ktv.go.kr/live/klive_h.stream/chunklist_w287072402.m3u8
-#EXTINF:-1 group-title="09#外语",LOVE NATURE 4K
+#EXTINF:-1 tvg-id="LOVE NATURE 4K" group-title="09#外语",LOVE NATURE 4K
 http://a3569457544-zabava-htlive.cdn.ngenix.net/hls/CH_LOVENATURE4K_HLS/bw20000000/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://epg.112114.xyz/logo/Love%20Nature%204K.png" group-title="09#外语",LOVE NATURE 4K
+#EXTINF:-1 tvg-id="LOVE NATURE 4K" tvg-logo="https://epg.112114.xyz/logo/Love%20Nature%204K.png" group-title="09#外语",LOVE NATURE 4K
 https://iptv.yang-1989.xyz/hk/tx6gr9.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://epg.112114.xyz/logo/Love%20Nature.png" group-title="09#外语",LOVE NATURE 4K
+#EXTINF:-1 tvg-id="LOVE NATURE 4K" tvg-logo="https://epg.112114.xyz/logo/Love%20Nature.png" group-title="09#外语",LOVE NATURE 4K
 http://caonima.898757.xyz/l/OuWze-wvqFA3lCD5A5t5O_zn39VHhHmvR1XwlA1PfpFgR4PuU2kJXrA7fOzKI0h7/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://epg.112114.xyz/logo/Love%20Nature%204K.png" group-title="09#外语",LOVE NATURE 4K
+#EXTINF:-1 tvg-id="LOVE NATURE 4K" tvg-logo="https://epg.112114.xyz/logo/Love%20Nature%204K.png" group-title="09#外语",LOVE NATURE 4K
 http://caonima.898757.xyz/l/z3FRz_-BhoLbvgSHGkZdsT2YPdxMzdfyeOlSWBa2QL3qileK29OIlC_xbzQKKmdi/index.m3u8
 #EXTINF:-1 group-title="09#外语",MBC
 http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
