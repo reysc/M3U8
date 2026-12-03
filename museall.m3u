@@ -141,7 +141,7 @@ http://ocj2.kksmg.com/ocj1/ocj1.m3u8
 http://bp-resource-dfl.bestv.cn/152/3/video.m3u8
 #EXTINF:-1 tvg-id="Hakka TV" tvg-logo="" group-title="04#华语",Hakka TV
 https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
-#EXTINF:-1 tvg-id="Taiwan Indigenous TV" tvg-logo="" group-title="04#华语",Taiwan Indigenous TV
+#EXTINF:-1 tvg-id="原住民族电视台" tvg-logo="" group-title="04#华语",原住民族电视台
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 #EXTINF:-1 tvg-id="TTV News" tvg-logo="" group-title="04#华语",TTV News
 https://live.wcetv.com/hls/master-ttvnews.m3u8
@@ -177,10 +177,6 @@ http://61.58.60.230:9319/live/123.m3u8
 http://61.58.60.230:9319/live/49.m3u8
 #EXTINF:-1 group-title="04#华语",嘉义SHOW
 http://61.58.60.230:9319/live/100.m3u8
-#EXTINF:-1 tvg-id="好事联播网 高雄港都" tvg-logo="" group-title="04#华语",好事联播网 高雄港都
-http://202.39.43.67:1935/live/RA000012/chunklist.m3u8
-#EXTINF:-1 tvg-id="益世广播电台" tvg-logo="" group-title="04#华语",益世广播电台
-http://210.209.16.1:1935/YSLive/YSLive/playlist.m3u8
 #EXTINF:-1 tvg-id="RTHK TV 31" tvg-logo="" group-title="04#华语",RTHK TV 31（需香港代理）
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="RTHK TV 32" tvg-logo="" group-title="04#华语",RTHK TV 32（需香港代理）
@@ -1163,6 +1159,8 @@ http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel18/pla
 https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
 #EXTINF:-1 tvg-id="兰州文化旅游" tvg-logo="" group-title="10#地方",兰州文化旅游
 https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
+#EXTINF:-1 tvg-id="夏河电视台" tvg-logo="" group-title="10#地方",夏河电视台
+http://play.kankanlive.com/live/1711956137852982.m3u8
 #EXTINF:-1 group-title="10#地方",西宁新闻综合
 https://liveout.xntv.tv/a65jur/96iln2.m3u8
 #EXTINF:-1 tvg-id="新疆电视台第3套" tvg-logo="" group-title="10#地方",新疆电视台第3套
@@ -1453,6 +1451,10 @@ http://211.20.119.102:8081
 http://211.20.119.102:8081/
 #EXTINF:-1 tvg-id="好事联播网 莲花电台" tvg-logo="" group-title="11-Radio#华语",好事联播网 莲花电台
 http://202.39.43.67:1935/live/RA000011/chunklist.m3u8
+#EXTINF:-1 tvg-id="好事联播网 高雄港都" tvg-logo="" group-title="11-Radio#华语",好事联播网 高雄港都
+http://202.39.43.67:1935/live/RA000012/chunklist.m3u8
+#EXTINF:-1 tvg-id="益世广播电台" tvg-logo="" group-title="11-Radio#华语",益世广播电台
+http://210.209.16.1:1935/YSLive/YSLive/playlist.m3u8
 #EXTINF:-1 tvg-id="宝岛客家广播电台" tvg-logo="" group-title="11-Radio#华语",宝岛客家广播电台
 http://taiwan-radio.tw:8000/TP.FM93.7
 #EXTINF:-1 tvg-id="宝岛联播网" tvg-logo="" group-title="11-Radio#华语",宝岛联播网
