@@ -265,6 +265,110 @@ https://amg01131-tracetv-traceurban-klowdtv-utiqd.amagi.tv/playlist/amg01131-tra
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="VH1" tvg-logo="" group-title="05#音乐",VH1
 http://23.237.104.106:8080/USA_VH1/index.m3u8
+#EXTINF:-1 group-title="06#宗教",生命电视台
+http://211.73.19.201/live/AB167E56-808C-81D4-6471-76DC400D5192.m3u8?fmt=x264_1200K_ts&cpid=admin&size=1920X1080
+#EXTINF:-1 tvg-id="人间卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/BeautifulLife.png" group-title="06#宗教",人间卫视
+http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
+#EXTINF:-1 tvg-id="人间卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/BeautifulLife.png" group-title="06#宗教",人间卫视
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w614428743.m3u8
+#EXTINF:-1 tvg-id="人间卫视" tvg-logo="" group-title="06#宗教",人间卫视
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 tvg-id="大爱一台" tvg-logo="" group-title="06#宗教",大爱一台
+#EXTVLCOPT:http-referrer=https://www.daai.tv/channel/1
+https://pulltv1.wanfudaluye.com/live/tv1.m3u8
+#EXTINF:-1 tvg-id="大爱二台" tvg-logo="" group-title="06#宗教",大爱二台
+#EXTVLCOPT:http-referrer=https://www.daai.tv/channel/3
+https://pulltv2.wanfudaluye.com/live/tv2.m3u8
+#EXTINF:-1 tvg-id="唯心电视台" tvg-logo="" group-title="06#宗教",唯心电视台
+https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+#EXTINF:-1 group-title="06#宗教",唯心电视台
+http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",唯心电视台
+http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+#EXTINF:-1 tvg-id="华藏净宗弘化网净空老法师" tvg-logo="" group-title="06#宗教",华藏净宗弘化网净空老法师
+https://vod.amtb.de/liveedge/_definst_/smil:livetv.smil/chunklist_b828000.m3u8
+#EXTINF:-1 tvg-id="华藏多元文化台" tvg-logo="" group-title="06#宗教",华藏多元文化台
+https://v.hwadzan.info/liveedge/_definst_/education/playlist.m3u8
+#EXTINF:-1 tvg-id="GOODTV好消息1综合台" tvg-logo="" group-title="06#宗教",GOODTV好消息1综合台
+https://live.streamingfast.net/osmflivech1.m3u8
+#EXTINF:-1 tvg-id="GOODTV好消息1综合台" tvg-logo="https://www.goodtv.tv/_nuxt/img/colored.711584b.png" group-title="06#宗教",GOODTV好消息1综合台
+https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveevent/live-ch1-2.m3u8
+#EXTINF:-1 tvg-id="GOODTV好消息1综合台" tvg-logo="https://www.goodtv.tv/_nuxt/img/colored.711584b.png" group-title="06#宗教",GOODTV好消息1综合台
+https://dqhxk7sbp7xog.cloudfront.net/osmflivech1.m3u8
+#EXTINF:-1 group-title="06#宗教",GOODTV好消息1综合台
+http://live.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-3.m3u8
+#EXTINF:-1 group-title="06#宗教",GOODTV好消息1综合台
+http://live.streamingfast.net/osmflivech1.m3u8
+#EXTINF:-1 group-title="06#宗教",GOODTV好消息1综合台
+http://live.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-2.m3u8
+#EXTINF:-1 group-title="06#宗教",GOODTV好消息1综合台
+http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-1.m3u8
+#EXTINF:-1 tvg-id="GOODTV好消息2真理台" tvg-logo="" group-title="06#宗教",GOODTV好消息2真理台
+https://live.streamingfast.net/osmflivech2.m3u8
+#EXTINF:-1 tvg-id="GOODTV好消息2真理台" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/GoodTV2.png" group-title="06#宗教",GOODTV好消息2真理台
+https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveevent/live-ch2-2.m3u8
+#EXTINF:-1 tvg-id="GOODTV好消息2真理台" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/GoodTV2.png" group-title="06#宗教",GOODTV好消息2真理台
+https://dqhxk7sbp7xog.cloudfront.net/osmflivech2.m3u8
+#EXTINF:-1 group-title="06#宗教",GOODTV好消息2真理台
+http://live.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-1.m3u8
+#EXTINF:-1 group-title="06#宗教",GOODTV好消息2真理台
+http://live.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-2.m3u8
+#EXTINF:-1 group-title="06#宗教",GOODTV好消息2真理台
+http://live.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-3.m3u8
+#EXTINF:-1 group-title="06#宗教",GOODTV好消息2真理台
+http://live.streamingfast.net/osmflivech2.m3u8
+#EXTINF:-1 group-title="06#宗教",GOODTV好消息2真理台
+http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-1.m3u8
+#EXTINF:-1 tvg-id="三时系念" tvg-logo="" group-title="06#宗教",三时系念
+https://v.hwadzan.info/liveedge/_definst_/smil:sanshi_720p.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="双溪法会" tvg-logo="" group-title="06#宗教",双溪法会
+https://v.hwadzan.info/liveedge/_definst_/smil:sx.smil/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",净空老法师讲经直播台(台湾线路)
+https://tw1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",净空老法师讲经直播台(大陆线路)
+https://tw3.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",净空老法师讲经直播台(新马线路)
+https://sg1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",净空老法师讲经直播台(香港线路)
+https://hk1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",天主教电视网CatholicTV
+https://catholictvhd-lh.akamaized.net/hls/live/2043390/CTVLiveHD/master.m3u8
+#EXTINF:-1 group-title="06#宗教",孝廉
+http://cdn257.ccdntech.com/live-http/_definst_/vod257_Live/live/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",安琪TV
+https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",悟道法师讲经(台湾线路)
+https://tw1.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",悟道法师讲经(大陆线路)
+https://tw3.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",悟道法师讲经(新马线路)
+https://sg1.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",悟道法师讲经(香港线路)
+https://hk2.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
+#EXTINF:-1 tvg-id="悟道法师讲经台" tvg-logo="" group-title="06#宗教",悟道法师讲经台
+https://v.hwadzan.info/liveedge/_definst_/smil:wdmaster.smil/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",佛卫慈悲台
+https://live-ott2b2.cdn.hinet.net/ott2b2-live/bts/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",佛卫慈悲台
+https://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/chunklist.m3u8
+#EXTINF:-1 tvg-id="网络念佛堂" tvg-logo="" group-title="06#宗教",网络念佛堂
+https://js1.hwadzan.info/liveedge/_definst_/smil:amtb.smil/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",网络念佛堂(台湾线路)
+https://tw1.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",网络念佛堂(大陆线路)
+https://tw3.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",网络念佛堂(新马线路)
+https://sg1.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",网络念佛堂(欧美线路)
+https://de1.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",网络念佛堂(香港线路)
+https://hk2.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",美国福音派基督教电视频道RadiantTV
+http://uni6rtmp.tulix.tv/nrbnetwork/myStream.sdp/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",韩国BBS佛教广播
+http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
+#EXTINF:-1 group-title="06#宗教",香港佛陀教育协会(欧美线路)
+http://de1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
 #EXTINF:-1 tvg-id="3ABN English" tvg-logo="" group-title="06#宗教",3ABN English
 https://3abn.bozztv.com/3abn2/3abn_live/smil:3abn_live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="3ABN International" tvg-logo="" group-title="06#宗教",3ABN International
@@ -295,36 +399,6 @@ https://cdn3.wowza.com/1/ZVBYYXFLLzE0c3NC/Qk1FMURC/hls/live/playlist.m3u8
 https://cdn.pishow.tv/ott/live/1391/master.m3u8
 #EXTINF:-1 tvg-id="GOD TV Asia" tvg-logo="" group-title="06#宗教",GOD TV Asia
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
-#EXTINF:-1 tvg-id="Good 2" tvg-logo="" group-title="06#宗教",Good 2
-https://live.streamingfast.net/osmflivech2.m3u8
-#EXTINF:-1 tvg-id="Good TV" tvg-logo="" group-title="06#宗教",Good TV
-https://live.streamingfast.net/osmflivech1.m3u8
-#EXTINF:-1 tvg-id="GOODTV好消息1综合台" tvg-logo="https://www.goodtv.tv/_nuxt/img/colored.711584b.png" group-title="06#宗教",GOODTV好消息1综合台
-https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveevent/live-ch1-2.m3u8
-#EXTINF:-1 tvg-id="GOODTV好消息1综合台" tvg-logo="https://www.goodtv.tv/_nuxt/img/colored.711584b.png" group-title="06#宗教",GOODTV好消息1综合台
-https://dqhxk7sbp7xog.cloudfront.net/osmflivech1.m3u8
-#EXTINF:-1 group-title="06#宗教",GOODTV好消息1综合台
-http://live.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-3.m3u8
-#EXTINF:-1 group-title="06#宗教",GOODTV好消息1综合台
-http://live.streamingfast.net/osmflivech1.m3u8
-#EXTINF:-1 group-title="06#宗教",GOODTV好消息1综合台
-http://live.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-2.m3u8
-#EXTINF:-1 group-title="06#宗教",GOODTV好消息1综合台
-http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-1.m3u8
-#EXTINF:-1 tvg-id="GOODTV好消息2真理台" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/GoodTV2.png" group-title="06#宗教",GOODTV好消息2真理台
-https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveevent/live-ch2-2.m3u8
-#EXTINF:-1 tvg-id="GOODTV好消息2真理台" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/GoodTV2.png" group-title="06#宗教",GOODTV好消息2真理台
-https://dqhxk7sbp7xog.cloudfront.net/osmflivech2.m3u8
-#EXTINF:-1 group-title="06#宗教",GOODTV好消息2真理台
-http://live.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-1.m3u8
-#EXTINF:-1 group-title="06#宗教",GOODTV好消息2真理台
-http://live.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-2.m3u8
-#EXTINF:-1 group-title="06#宗教",GOODTV好消息2真理台
-http://live.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-3.m3u8
-#EXTINF:-1 group-title="06#宗教",GOODTV好消息2真理台
-http://live.streamingfast.net/osmflivech2.m3u8
-#EXTINF:-1 group-title="06#宗教",GOODTV好消息2真理台
-http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-1.m3u8
 #EXTINF:-1 tvg-id="Hope Channel International" tvg-logo="" group-title="06#宗教",Hope Channel International
 https://jstre.am/live/jsl:cZXINbwrFj6.m3u8
 #EXTINF:-1 tvg-id="Hope Channel North America" tvg-logo="" group-title="06#宗教",Hope Channel North America
@@ -359,80 +433,6 @@ https://lbs-us1.suprememastertv.com/720p.m3u8
 https://jk3lz2bwlw79-hls-live.mariatvcdn.it/teleradiopace1/efcc8fc46cab26315ce3f5845d76008f.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="The Word Network" tvg-logo="" group-title="06#宗教",The Word Network
 https://clouditize.piksel.tech/hls/live/2043070/ClouditizeStream1/playlist.m3u8
-#EXTINF:-1 tvg-id="WXTV" tvg-logo="" group-title="06#宗教",WXTV
-https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
-#EXTINF:-1 tvg-id="三时系念" tvg-logo="" group-title="06#宗教",三时系念
-https://v.hwadzan.info/liveedge/_definst_/smil:sanshi_720p.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="人间卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/BeautifulLife.png" group-title="06#宗教",人间卫视
-http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
-#EXTINF:-1 tvg-id="人间卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/BeautifulLife.png" group-title="06#宗教",人间卫视
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w614428743.m3u8
-#EXTINF:-1 tvg-id="人间卫视" tvg-logo="" group-title="06#宗教",人间卫视
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",净空老法师讲经直播台(台湾线路)
-https://tw1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",净空老法师讲经直播台(大陆线路)
-https://tw3.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",净空老法师讲经直播台(新马线路)
-https://sg1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",净空老法师讲经直播台(香港线路)
-https://hk1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
-#EXTINF:-1 tvg-id="华藏净宗弘化网净空老法师" tvg-logo="" group-title="06#宗教",华藏净宗弘化网净空老法师
-https://vod.amtb.de/liveedge/_definst_/smil:livetv.smil/chunklist_b828000.m3u8
-#EXTINF:-1 tvg-id="华藏多元文化台" tvg-logo="" group-title="06#宗教",华藏多元文化台
-https://v.hwadzan.info/liveedge/_definst_/education/playlist.m3u8
-#EXTINF:-1 tvg-id="双溪法会" tvg-logo="" group-title="06#宗教",双溪法会
-https://v.hwadzan.info/liveedge/_definst_/smil:sx.smil/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",唯心
-http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",唯心
-http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
-#EXTINF:-1 group-title="06#宗教",天主教电视网CatholicTV
-https://catholictvhd-lh.akamaized.net/hls/live/2043390/CTVLiveHD/master.m3u8
-#EXTINF:-1 group-title="06#宗教",孝廉
-http://cdn257.ccdntech.com/live-http/_definst_/vod257_Live/live/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",安琪TV
-https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",悟道法师讲经(台湾线路)
-https://tw1.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",悟道法师讲经(大陆线路)
-https://tw3.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",悟道法师讲经(新马线路)
-https://sg1.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",悟道法师讲经(香港线路)
-https://hk2.amtb.de/liveedge/_definst_/wdmaster/playlist.m3u8
-#EXTINF:-1 tvg-id="悟道法师讲经台" tvg-logo="" group-title="06#宗教",悟道法师讲经台
-https://v.hwadzan.info/liveedge/_definst_/smil:wdmaster.smil/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",生命电视台
-http://211.73.19.201/live/AB167E56-808C-81D4-6471-76DC400D5192.m3u8?fmt=x264_1200K_ts&cpid=admin&size=1920X1080
-#EXTINF:-1 group-title="06#宗教",佛卫慈悲台
-https://live-ott2b2.cdn.hinet.net/ott2b2-live/bts/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",佛卫慈悲台
-https://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/chunklist.m3u8
-#EXTINF:-1 tvg-id="大爱一台" tvg-logo="" group-title="06#宗教",大爱一台
-#EXTVLCOPT:http-referrer=https://www.daai.tv/channel/1
-https://pulltv1.wanfudaluye.com/live/tv1.m3u8
-#EXTINF:-1 tvg-id="大爱二台" tvg-logo="" group-title="06#宗教",大爱二台
-#EXTVLCOPT:http-referrer=https://www.daai.tv/channel/3
-https://pulltv2.wanfudaluye.com/live/tv2.m3u8
-#EXTINF:-1 tvg-id="网络念佛堂" tvg-logo="" group-title="06#宗教",网络念佛堂
-https://js1.hwadzan.info/liveedge/_definst_/smil:amtb.smil/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",网络念佛堂(台湾线路)
-https://tw1.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",网络念佛堂(大陆线路)
-https://tw3.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",网络念佛堂(新马线路)
-https://sg1.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",网络念佛堂(欧美线路)
-https://de1.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",网络念佛堂(香港线路)
-https://hk2.amtb.de/liveedge/_definst_/amtb/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",美国福音派基督教电视频道RadiantTV
-http://uni6rtmp.tulix.tv/nrbnetwork/myStream.sdp/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",韩国BBS佛教广播
-http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
-#EXTINF:-1 group-title="06#宗教",香港佛陀教育协会(欧美线路)
-http://de1.amtb.de/liveedge/_definst_/livetv/playlist.m3u8
 #EXTINF:-1 tvg-id="Asianet Movies" tvg-logo="" group-title="07#电影",Asianet Movies
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 tvg-id="AXN Movies" tvg-logo="" group-title="07#电影",AXN Movies
