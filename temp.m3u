@@ -1,1 +1,9 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="caze.notice" tvg-logo="https://ppv.1688848.xyz/caze_logo/cC1XJQipHCE.jpg" group-title="10#外语", [2K@60|VP9] Fightcade 24/7 实时直播（无回放）| 24小时全天候街机 [测试版]
+https://ppv.1688848.xyz/play?slug=caze_testsoapisian_aea925_4k&sid=s_b93607ca
+#EXTINF:-1 tvg-id="caze.notice" tvg-logo="https://ppv.1688848.xyz/caze_logo/cC1XJQipHCE.jpg" group-title="10#外语", [2K@60|AV1] Fightcade 24/7 实时直播（无回放）| 24小时全天候街机 [测试版]
+https://ppv.1688848.xyz/play?slug=caze_testsoapisian_aea925_av1&sid=s_b93607ca
+#EXTINF:-1 tvg-id="caze.notice" tvg-logo="https://ppv.1688848.xyz/caze_logo/cC1XJQipHCE.jpg" group-title="10#外语", [1080P@60|H264] Fightcade 24/7 实时直播（无回放）| 24小时全天候街机 [测试版]
+https://ppv.1688848.xyz/play?slug=caze_testsoapisian_aea925_h264&sid=s_b93607ca
+#EXTINF:-1 tvg-id="ppv.notice" tvg-logo="https://static.ppvservices.st/assets/thumb/0b5137de6f5809a3c652fad1b9c1bd57-thumbnail.jpg" group-title="10#外语", Rally TV
+https://ppv.1688848.xyz/play?slug=rally-tv&sid=s_b93607ca
