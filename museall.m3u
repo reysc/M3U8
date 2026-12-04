@@ -551,9 +551,9 @@ http://192.168.0.30:8935/c/alofoque/master.m3u8
 http://192.168.0.30:8935/c/spotlight7/master.m3u8
 #EXTINF:-1 tvg-id="MagicClub" group-title="09#YouTube直播",Magic Club（YT）
 http://192.168.0.30:8935/c/magicclub/master.m3u8
-#EXTINF:-1 tvg-id="720P)" group-title="10#外语",半岛新闻频道Al Jazeera(阿拉伯,720P)
+#EXTINF:-1 tvg-id="AlJazeera.qa" group-title="10#外语",半岛新闻频道Al Jazeera（阿拉伯）
 https://live-hls-web-aja.getaj.net/AJA/02.m3u8
-#EXTINF:-1 tvg-id="1080P)" group-title="10#外语",半岛新闻频道Al Jazeera(阿拉伯,1080P)
+#EXTINF:-1 tvg-id="AlJazeera.qa" group-title="10#外语",半岛新闻频道Al Jazeera（阿拉伯）
 https://live-hls-web-aja.getaj.net/AJA/01.m3u8
 #EXTINF:-1 tvg-id="Afrobeats 24/7" group-title="10#外语",Afrobeats 24/7
 https://stream.ecable.tv/afrobeats/index.m3u8
@@ -573,7 +573,7 @@ https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/ch
 http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
 #EXTINF:-1 tvg-id="AsianFoodNetwork.sg" tvg-logo="" group-title="10#外语",Asian Food Network
 https://freem3u.xyz/api/live/play.m3u8?vid=215
-#EXTINF:-1 tvg-id="Auto)" group-title="10#外语",半岛新闻频道Al Jazeera(阿拉伯,Auto)
+#EXTINF:-1 tvg-id="AlJazeera.qa" group-title="10#外语",半岛新闻频道Al Jazeera（阿拉伯）
 https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 #EXTINF:-1 tvg-id="BBCAmerica.us" group-title="10#外语",BBC America
 https://uni8rtmp.tulix.tv/cfntv/cfntv/playlist.m3u8
