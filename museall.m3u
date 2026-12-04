@@ -471,55 +471,55 @@ https://alimov2.a.kwimgs.com/upic/2022/01/31/16/BMjAyMjAxMzExNjAwMTVfNDAzMDAxOTl
 http://txmov2.a.kwimgs.com/upic/2022/02/01/11/BMjAyMjAyMDExMTEwMjNfNDAzMDAxOTlfNjYzNzA4MTk4NzNfMF8z_b_B898cc7ddd0025bf54ddb18ec1f723c84.mp4
 #EXTINF:-1 tvg-id="春晚2022" tvg-logo="https://img.whalenas.com:283/file/cw.png" group-title="08#轮播",春晚2022
 https://alimov2.a.kwimgs.com/upic/2022/02/01/11/BMjAyMjAyMDExMTEwMjNfNDAzMDAxOTlfNjYzNzA4MTk4NzNfMF8z_b_B898cc7ddd0025bf54ddb18ec1f723c84.mp4
-#EXTINF:-1 tvg-id="CBTV" group-title="09#YouTube直播",十方法界CBTV（YouTube）
+#EXTINF:-1 tvg-id="CBTV" group-title="09#YouTube直播",十方法界CBTV（YT）
 http://192.168.0.30:8935/c/cbtv/master.m3u8
-#EXTINF:-1 tvg-id="HZTV" group-title="09#YouTube直播",华藏卫视（YouTube）
+#EXTINF:-1 tvg-id="HZTV" group-title="09#YouTube直播",华藏卫视（YT）
 http://192.168.0.30:8935/c/hztv/master.m3u8
-#EXTINF:-1 tvg-id="CtiTV" group-title="09#YouTube直播",中天电视（YouTube）
+#EXTINF:-1 tvg-id="CtiTV" group-title="09#YouTube直播",中天电视（YT）
 http://192.168.0.30:8935/c/cti/master.m3u8
-#EXTINF:-1 tvg-id="SETNews" group-title="09#YouTube直播",三立新闻（YouTube）
+#EXTINF:-1 tvg-id="SETNews" group-title="09#YouTube直播",三立新闻（YT）
 http://192.168.0.30:8935/c/setn/master.m3u8
-#EXTINF:-1 tvg-id="CTV" group-title="09#YouTube直播",中视新闻（YouTube）
+#EXTINF:-1 tvg-id="CTV" group-title="09#YouTube直播",中视新闻（YT）
 http://192.168.0.30:8935/c/ctv1/master.m3u8
-#EXTINF:-1 tvg-id="CTV" group-title="09#YouTube直播",中视新闻（YouTube）
+#EXTINF:-1 tvg-id="CTV" group-title="09#YouTube直播",中视新闻（YT）
 http://192.168.0.30:8935/c/ctv2/master.m3u8
-#EXTINF:-1 tvg-id="TVBS" group-title="09#YouTube直播",TVBS新闻（YouTube）
+#EXTINF:-1 tvg-id="TVBS" group-title="09#YouTube直播",TVBS新闻（YT）
 http://192.168.0.30:8935/c/tvbs/master.m3u8
-#EXTINF:-1 tvg-id="PhoenixTV" group-title="09#YouTube直播",凤凰卫视（YouTube）
+#EXTINF:-1 tvg-id="PhoenixTV" group-title="09#YouTube直播",凤凰卫视（YT）
 http://192.168.0.30:8935/c/phoenix/master.m3u8
-#EXTINF:-1 tvg-id="CNN" group-title="09#YouTube直播",CNN（YouTube）
+#EXTINF:-1 tvg-id="CNN" group-title="09#YouTube直播",CNN（YT）
 http://192.168.0.30:8935/c/cnn/master.m3u8
-#EXTINF:-1 tvg-id="AP" group-title="09#YouTube直播",美联社（YouTube）
+#EXTINF:-1 tvg-id="AP" group-title="09#YouTube直播",美联社（YT）
 http://192.168.0.30:8935/c/ap/master.m3u8
-#EXTINF:-1 tvg-id="EBCNews" group-title="09#YouTube直播",东森新闻（YouTube）
+#EXTINF:-1 tvg-id="EBCNews" group-title="09#YouTube直播",东森新闻（YT）
 http://192.168.0.30:8935/c/ebc/master.m3u8
-#EXTINF:-1 tvg-id="FTVNews" group-title="09#YouTube直播",民视新闻（YouTube）
+#EXTINF:-1 tvg-id="FTVNews" group-title="09#YouTube直播",民视新闻（YT）
 http://192.168.0.30:8935/c/ftv/master.m3u8
-#EXTINF:-1 tvg-id="SETN" group-title="09#YouTube直播",三立新闻网（YouTube）
+#EXTINF:-1 tvg-id="SETN" group-title="09#YouTube直播",三立新闻网（YT）
 http://192.168.0.30:8935/c/setnweb/master.m3u8
-#EXTINF:-1 tvg-id="SETEnt" group-title="09#YouTube直播",三立娱乐星闻（YouTube）
+#EXTINF:-1 tvg-id="SETEnt" group-title="09#YouTube直播",三立娱乐星闻（YT）
 http://192.168.0.30:8935/c/setent/master.m3u8
-#EXTINF:-1 tvg-id="HOYNews" group-title="09#YouTube直播",HOY有线新闻（YouTube）
+#EXTINF:-1 tvg-id="HOYNews" group-title="09#YouTube直播",HOY有线新闻（YT）
 http://192.168.0.30:8935/c/hoy/master.m3u8
-#EXTINF:-1 tvg-id="TMHK" group-title="09#YouTube直播",TMHK新闻（YouTube）
+#EXTINF:-1 tvg-id="TMHK" group-title="09#YouTube直播",TMHK新闻（YT）
 http://192.168.0.30:8935/c/tmhk/master.m3u8
-#EXTINF:-1 tvg-id="CCTV4" group-title="09#YouTube直播",CCTV中文国际（YouTube）
+#EXTINF:-1 tvg-id="CCTV4" group-title="09#YouTube直播",CCTV中文国际（YT）
 http://192.168.0.30:8935/c/cctv4/master.m3u8
-#EXTINF:-1 tvg-id="Shinkiba" group-title="09#YouTube直播",东京新木场直播（YouTube）
+#EXTINF:-1 tvg-id="Shinkiba" group-title="09#YouTube直播",东京新木场直播（YT）
 http://192.168.0.30:8935/c/shinkiba/master.m3u8
-#EXTINF:-1 tvg-id="ABCNews" group-title="09#YouTube直播",ABC News（YouTube）
+#EXTINF:-1 tvg-id="ABCNews" group-title="09#YouTube直播",ABC News（YT）
 http://192.168.0.30:8935/c/abc/master.m3u8
-#EXTINF:-1 tvg-id="CBCNews" group-title="09#YouTube直播",CBC News（YouTube）
+#EXTINF:-1 tvg-id="CBCNews" group-title="09#YouTube直播",CBC News（YT）
 http://192.168.0.30:8935/c/cbc/master.m3u8
-#EXTINF:-1 tvg-id="GMANews" group-title="09#YouTube直播",GMA News（YouTube）
+#EXTINF:-1 tvg-id="GMANews" group-title="09#YouTube直播",GMA News（YT）
 http://192.168.0.30:8935/c/gma/master.m3u8
-#EXTINF:-1 tvg-id="ABSCBNNews" group-title="09#YouTube直播",ABS-CBN News（YouTube）
+#EXTINF:-1 tvg-id="ABSCBNNews" group-title="09#YouTube直播",ABS-CBN News（YT）
 http://192.168.0.30:8935/c/abscbn/master.m3u8
-#EXTINF:-1 tvg-id="UNTV" group-title="09#YouTube直播",UNTV（YouTube）
+#EXTINF:-1 tvg-id="UNTV" group-title="09#YouTube直播",UNTV（YT）
 http://192.168.0.30:8935/c/untv/master.m3u8
-#EXTINF:-1 tvg-id="NET25" group-title="09#YouTube直播",NET25（YouTube）
+#EXTINF:-1 tvg-id="NET25" group-title="09#YouTube直播",NET25（YT）
 http://192.168.0.30:8935/c/net25/master.m3u8
-#EXTINF:-1 tvg-id="CNBCTV18" group-title="09#YouTube直播",CNBC-TV18（YouTube）
+#EXTINF:-1 tvg-id="CNBCTV18" group-title="09#YouTube直播",CNBC-TV18（YT）
 http://192.168.0.30:8935/c/cnbctv18/master.m3u8
 #EXTINF:-1 tvg-id="720P)" group-title="10#外语",半岛新闻频道Al Jazeera(阿拉伯,720P)
 https://live-hls-web-aja.getaj.net/AJA/02.m3u8
