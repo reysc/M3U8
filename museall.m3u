@@ -635,6 +635,8 @@ http://192.168.0.30:8935/c/owesports/master.m3u8
 http://192.168.0.30:8935/c/hotspanish/master.m3u8
 #EXTINF:-1 tvg-id="Alofoke" group-title="09#YouTube直播",Alofoke
 http://192.168.0.30:8935/c/alofoque/master.m3u8
+#EXTINF:-1 tvg-id="Ultimate Nature" group-title="09#YouTube直播",Ultimate Nature
+http://192.168.0.30:8935/c/ultnat2/master.m3u8
 #EXTINF:-1 tvg-id="Africam01" group-title="10#YouTube动物",Africam·Angama Amboseli
 http://192.168.0.30:8935/c/af01/master.m3u8
 #EXTINF:-1 tvg-id="Africam02" group-title="10#YouTube动物",Africam·Tortilis·Amboseli
