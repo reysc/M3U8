@@ -709,7 +709,7 @@ http://online.video.rbc.ru/online/rbctv_480p/index.m3u8
 http://online.video.rbc.ru/online/rbctv_576p/index.m3u8
 #EXTINF:-1 tvg-id="TSC.ca" group-title="10#外语",加拿大The Shopping Channel
 http://tscstreaming-lh.akamaihd.net/i/TSCLiveStreaming_1@91031/master.m3u8
-#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/aljazeera.png" group-title="10#外语",半岛新闻「阿拉伯」
+#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/aljazeera.png" group-title="10#外语",半岛新闻频道Al Jazeera（阿拉伯）
 http://live-hls-web-aja.getaj.net/AJA/02.m3u8?zshijd
 #EXTINF:-1 tvg-id="ANTV.id" group-title="10#外语",印尼ANTV
 http://antvlive.ab5c6921.cdnviet.com/antv/chunklist.m3u8
