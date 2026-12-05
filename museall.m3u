@@ -2339,9 +2339,9 @@ https://n03.rcs.revma.com/ndk05tyy2tzuv
 https://az1.mediacp.eu/listen/airport-lounge-radio/radio.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="16-Radio#Music",佳音电台FM90.9
 https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm909/playlist.m3u8
-#EXTINF:-1 tvg-id="佳音音乐网" tvg-logo="https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/334095995_942450503780634_8542400642587270124_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=W3-iPXt6zM4Q7kNvgHKwiA_&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=A2JLxVsEaNmWNHPysHV7ZoQ&oh=00_AYB2JAmBAk8HdNYcgLs1qCNvaFFn2FHWOeHLu6g8PNXUmA&oe=67685337" group-title="16-Radio#Music",佳音经典音乐网
+#EXTINF:-1 tvg-id="佳音现代音乐网" tvg-logo="" group-title="16-Radio#Music",佳音现代音乐网
 https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/modern/playlist.m3u8
-#EXTINF:-1 tvg-id="佳音经典音乐网" tvg-logo="https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/334095995_942450503780634_8542400642587270124_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=W3-iPXt6zM4Q7kNvgHKwiA_&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=A2JLxVsEaNmWNHPysHV7ZoQ&oh=00_AYB2JAmBAk8HdNYcgLs1qCNvaFFn2FHWOeHLu6g8PNXUmA&oe=67685337" group-title="16-Radio#Music",佳音经典音乐网
+#EXTINF:-1 tvg-id="佳音经典音乐网" tvg-logo="" group-title="16-Radio#Music",佳音经典音乐网
 https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/classic/playlist.m3u8
 #EXTINF:-1 tvg-id="全澳华语广播华厦之声" tvg-logo="" group-title="16-Radio#Music",全澳华语广播华厦之声
 http://46.4.40.246:8059/stream
