@@ -9,13 +9,13 @@ http://live02.rfi.fr/rfienchinois-64.mp3
 https://rfienchinois64k.ice.infomaniak.ch/rfienchinois-64.mp3
 #EXTINF:-1 tvg-id="RTI中央廣播电台" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/23/Radio_Taiwan_International_logo_%282024%29.png" group-title="01-Radio#华语",RTI中央广播电台
 https://streamak0138.akamaized.net/live0138lh-mbm9/_definst_/rti3/playlist.m3u8
-#EXTINF:-1 tvg-id="美国之音" tvg-logo="" group-title="01-Radio#华语",美国之音
+#EXTINF:-1 tvg-id="美国之音" tvg-logo="https://live.fanmingming.com/radio/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3.png" group-title="01-Radio#华语",美国之音
 https://stream.zeno.fm/hy8okpwdybntv
-#EXTINF:-1 tvg-id="美国之音" tvg-logo="" group-title="01-Radio#华语",美国之音
+#EXTINF:-1 tvg-id="美国之音" tvg-logo="https://live.fanmingming.com/radio/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3.png" group-title="01-Radio#华语",美国之音
 https://stream.zeno.fm/u87dfeeyk2zuv
 #EXTINF:-1 tvg-id="VOA Macau" tvg-logo="" group-title="01-Radio#华语",VOA Macau
 https://voa-ingest.akamaized.net/hls/live/2035206/151_124L/playlist.m3u8
-#EXTINF:-1 tvg-id="自由亚洲" tvg-logo="" group-title="01-Radio#华语",自由亚洲
+#EXTINF:-1 tvg-id="自由亚洲" tvg-logo="https://live.fanmingming.com/radio/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%E7%94%B5%E5%8F%B0.png" group-title="01-Radio#华语",自由亚洲
 https://stream-283.surfernetwork.com/ub3pfplpqbktv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1YjNwZnBscHFia3R2IiwiaG9zdCI6InN0cmVhbS0yODMuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjU4T3M3T1F2UUtTbzV5R3BYNUZUUFEiLCJpYXQiOjE3OTU3NzQzNzEsImV4cCI6MTc5NTc3NDQzMX0.C5eNhJEanQKP0tAwDGxCE1cfBN0cBWv_nwZHEB16Kxk
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="01-Radio#华语",希望之声
 http://radio.soundofhope.org:8880/SOH_32K
@@ -27,9 +27,9 @@ https://livecast1.soundofhope.org/bayvoice
 https://livecast1.soundofhope.org/SF969
 #EXTINF:-1 tvg-id="希望之声&澳洲台" tvg-logo="https://img.soundofhope.org/2019-11/soh_australia.jpg" group-title="01-Radio#华语",希望之声&澳洲台
 https://livecast2.soundofhope.org/SYDNEY
-#EXTINF:-1 tvg-id="ZENO FM 良友同行频道" tvg-logo="" group-title="01-Radio#华语",ZENO FM 良友同行频道
+#EXTINF:-1 tvg-id="ZENO FM 良友同行频道" tvg-logo="https://729ly.net/images/platform/logo_tx.png" group-title="01-Radio#华语",ZENO FM 良友同行频道
 https://stream.zeno.fm/2uvcyzjw38ivv
-#EXTINF:-1 tvg-id="KBS韩国国际广播电台" tvg-logo="" group-title="01-Radio#华语",KBS韩国国际广播电台
+#EXTINF:-1 tvg-id="KBS韩国国际广播电台" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/KBS_World_%282009%29.svg/330px-KBS_World_%282009%29.svg.png" group-title="01-Radio#华语",KBS韩国国际广播电台
 https://api.xmgspace.me/api/kbs-stream/
 #EXTINF:-1 tvg-id="蒙古之声" tvg-logo="" group-title="01-Radio#华语",蒙古之声
 https://api.xmgspace.me/api/vom-latest/
@@ -63,7 +63,7 @@ https://28453.live.streamtheworld.com/LOVE972FM_PREM.aac
 https://22903.live.streamtheworld.com/YES933_PREM.aac
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="01-Radio#华语",YES 933
 https://22403.live.streamtheworld.com/YES933_SC?dist=radiosingapore
-#EXTINF:-1 tvg-id="UFM 100.3 Radio" tvg-logo="" group-title="01-Radio#华语",UFM 100.3 Radio
+#EXTINF:-1 tvg-id="UFM 100.3 Radio" tvg-logo="https://live.fanmingming.com/radio/ufm1003.png" group-title="01-Radio#华语",UFM 100.3 Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC.aac
 #EXTINF:-1 tvg-id="Jia 883 Radio" tvg-logo="" group-title="01-Radio#华语",Jia 883 Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/883JIAAAC.aac
@@ -129,15 +129,15 @@ https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/master.m3u8
 https://rthkradiocnrhk-live.akamaized.net/hls/live/2046111/radiocnrhk/index_64_a.m3u8
 #EXTINF:-1 tvg-id="香港电台第六台" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Radio_Television_Hong_Kong_Logo.svg/640px-Radio_Television_Hong_Kong_Logo.svg.png" group-title="01-Radio#华语",香港电台第六台
 https://rthkradiocnrhk-live.akamaized.net/hls/live/2046111/radiocnrhk/master.m3u8
-#EXTINF:-1 tvg-id="香港电台普通话台" tvg-logo="" group-title="01-Radio#华语",香港电台普通话台
+#EXTINF:-1 tvg-id="香港电台普通话台" tvg-logo="https://live.fanmingming.com/radio/rthk.png" group-title="01-Radio#华语",香港电台普通话台
 https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/index_64_a.m3u8
-#EXTINF:-1 tvg-id="香港电台普通话台" tvg-logo="" group-title="01-Radio#华语",香港电台普通话台
+#EXTINF:-1 tvg-id="香港电台普通话台" tvg-logo="https://live.fanmingming.com/radio/rthk.png" group-title="01-Radio#华语",香港电台普通话台
 http://stm.rthk.hk/radiopth
-#EXTINF:-1 tvg-id="香港电台普通话台" tvg-logo="" group-title="01-Radio#华语",香港电台普通话台
+#EXTINF:-1 tvg-id="香港电台普通话台" tvg-logo="https://live.fanmingming.com/radio/rthk.png" group-title="01-Radio#华语",香港电台普通话台
 https://rthkaudio6-lh.akamaihd.net/i/radiopth_1@355869/index_56_a-p.m3u8
-#EXTINF:-1 tvg-id="香港电台普通话台" tvg-logo="" group-title="01-Radio#华语",香港电台普通话台
+#EXTINF:-1 tvg-id="香港电台普通话台" tvg-logo="https://live.fanmingming.com/radio/rthk.png" group-title="01-Radio#华语",香港电台普通话台
 https://rthkaudio6-lh.akamaihd.net/i/radiopth_1@355869/master.m3u8
-#EXTINF:-1 tvg-id="香港电台普通话台" tvg-logo="" group-title="01-Radio#华语",香港电台普通话台
+#EXTINF:-1 tvg-id="香港电台普通话台" tvg-logo="https://live.fanmingming.com/radio/rthk.png" group-title="01-Radio#华语",香港电台普通话台
 https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8
 #EXTINF:-1 tvg-id="香港电台第八台" tvg-logo="" group-title="01-Radio#华语",香港电台第八台
 https://rthkradiocmgrgb-live.akamaized.net/hls/live/2046112/radiocmgrgb/master.m3u8
@@ -175,13 +175,13 @@ https://stream.radiojar.com/ehzvurp9tv8uv
 http://fm901.cityfm.tw:8080/901.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="https://live.fanmingming.com/radio/cityfm.png" group-title="01-Radio#华语",CityFM|台南之音
 http://fm971.cityfm.tw:8080/971.mp3
-#EXTINF:-1 tvg-id="CityFM|城市广播" tvg-logo="" group-title="01-Radio#华语",CityFM|城市广播
+#EXTINF:-1 tvg-id="CityFM|城市广播" tvg-logo="https://live.fanmingming.com/radio/cityfm.png" group-title="01-Radio#华语",CityFM|城市广播
 http://fm929.cityfm.tw:8080/929.mp3
 #EXTINF:-1 tvg-id="FM 90.5 大树下电台" tvg-logo="" group-title="01-Radio#华语",FM 90.5 大树下电台
 http://60.250.148.112:8000/live
 #EXTINF:-1 tvg-id="" tvg-logo="https://live.fanmingming.com/radio/全国广播.png" group-title="01-Radio#华语",M-Radio全国广播
 http://stream.rcs.revma.com/044q61ha7a0uv/hls.m3u8
-#EXTINF:-1 tvg-id="M Radio 全国广播" tvg-logo="" group-title="01-Radio#华语",M Radio 全国广播
+#EXTINF:-1 tvg-id="M Radio 全国广播" tvg-logo="https://live.fanmingming.com/radio/全国广播.png" group-title="01-Radio#华语",M Radio 全国广播
 https://n03.rcs.revma.com/044q61ha7a0uv
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="01-Radio#华语",News98 新闻台
 http://stream.rcs.revma.com/55tyxsy4qtzuv
@@ -201,7 +201,7 @@ https://stream.ginnet.cloud/live0115lo-89xv/_definst_/am729/playlist.m3u8
 http://stream.rcs.revma.com/78fm9wyy2tzuv
 #EXTINF:-1 tvg-id="中广新闻网" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/gavyHENFSD.jpg" group-title="01-Radio#华语",中广新闻网
 https://n03.rcs.revma.com/78fm9wyy2tzuv
-#EXTINF:-1 tvg-id="九八新闻台" tvg-logo="" group-title="01-Radio#华语",九八新闻台
+#EXTINF:-1 tvg-id="九八新闻台" tvg-logo="https://live.fanmingming.com/radio/news98%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="01-Radio#华语",九八新闻台
 https://n17a-eu.rcs.revma.com/pntx1639ntzuv
 #EXTINF:-1 tvg-id="云端新广播" tvg-logo="" group-title="01-Radio#华语",云端新广播
 http://test.taiwan-radio.tw:8000/KS.FM99.5
@@ -215,7 +215,7 @@ http://test.taiwan-radio.tw:8000/YL.FM106.3
 http://59.125.209.209:8081/
 #EXTINF:-1 tvg-id="南方之音" tvg-logo="" group-title="01-Radio#华语",南方之音
 http://43.254.16.40:8000/KS.FM89.3
-#EXTINF:-1 tvg-id="台中广播" tvg-logo="" group-title="01-Radio#华语",台中广播
+#EXTINF:-1 tvg-id="台中广播" tvg-logo="https://live.fanmingming.com/radio/%E5%8F%B0%E4%B8%AD%E5%B9%BF%E6%92%AD.png" group-title="01-Radio#华语",台中广播
 http://211.20.119.101:8081/
 #EXTINF:-1 tvg-id="台中欢喜之声FM105.5" tvg-logo="" group-title="01-Radio#华语",台中欢喜之声FM105.5
 http://59.125.41.65:8081/
@@ -247,7 +247,7 @@ https://wowza1.ner.gov.tw/TPAM/2/playlist.m3u8
 https://wowza1.ner.gov.tw/TPFM/1/playlist.m3u8
 #EXTINF:-1 tvg-id="夜空传情" tvg-logo="" group-title="01-Radio#华语",夜空传情
 http://procyon.shoutca.st:8492/listen.mp3
-#EXTINF:-1 tvg-id="大千电台" tvg-logo="" group-title="01-Radio#华语",大千电台
+#EXTINF:-1 tvg-id="大千电台" tvg-logo="https://live.fanmingming.com/radio/%E5%A4%A7%E5%8D%83%E7%94%B5%E5%8F%B0.png" group-title="01-Radio#华语",大千电台
 http://taiwan-radio.tw:8000/ML.FM97.1
 #EXTINF:-1 tvg-id="天声AM1215" tvg-logo="" group-title="01-Radio#华语",天声AM1215
 http://test.taiwan-radio.tw:8000/ML.AM1215
@@ -263,7 +263,7 @@ http://202.39.43.67:1935/live/RA000012/chunklist.m3u8
 http://210.209.16.1:1935/YSLive/YSLive/playlist.m3u8
 #EXTINF:-1 tvg-id="宝岛客家广播电台" tvg-logo="" group-title="01-Radio#华语",宝岛客家广播电台
 http://taiwan-radio.tw:8000/TP.FM93.7
-#EXTINF:-1 tvg-id="宝岛联播网" tvg-logo="" group-title="01-Radio#华语",宝岛联播网
+#EXTINF:-1 tvg-id="宝岛联播网" tvg-logo="https://live.fanmingming.com/radio/%E5%AE%9D%E5%B2%9B%E8%81%94%E6%92%AD%E7%BD%91.png" group-title="01-Radio#华语",宝岛联播网
 http://125.227.87.206:8000/FM98.5
 #EXTINF:-1 tvg-id="屏东之声广播电台FM92.5" tvg-logo="" group-title="01-Radio#华语",屏东之声广播电台FM92.5
 http://59.120.255.169:8081/
@@ -347,9 +347,9 @@ https://n13.rcs.revma.com/e0tdah74hv8uv
 http://202.39.43.67:1935/live/RA000001/chunklist.m3u8
 #EXTINF:-1 tvg-id="飞碟电台" tvg-logo="https://cdn-profiles.tunein.com/s7208/images/logog.jpg" group-title="01-Radio#华语",飞碟电台
 http://stream.rcs.revma.com/em90w4aeewzuv
-#EXTINF:-1 tvg-id="飞碟联播网 南台湾之声" tvg-logo="" group-title="01-Radio#华语",飞碟联播网 南台湾之声
+#EXTINF:-1 tvg-id="飞碟联播网 南台湾之声" tvg-logo="https://cdn-profiles.tunein.com/s7208/images/logog.jpg" group-title="01-Radio#华语",飞碟联播网 南台湾之声
 http://cast.uforadio.com.tw:8000/kao-stream
-#EXTINF:-1 tvg-id="飞碟联播网 台中真善美" tvg-logo="" group-title="01-Radio#华语",飞碟联播网 台中真善美
+#EXTINF:-1 tvg-id="飞碟联播网 台中真善美" tvg-logo="https://cdn-profiles.tunein.com/s7208/images/logog.jpg" group-title="01-Radio#华语",飞碟联播网 台中真善美
 http://cast.uforadio.com.tw:8000/tai-stream
 #EXTINF:-1 tvg-id="复兴电台（测试）" tvg-logo="" group-title="01-Radio#华语",复兴电台（测试）
 http://202.39.43.67:1935/live/RA000024/chunklist.m3u8
@@ -423,15 +423,15 @@ https://mediaserv73.live-streams.nl:18058/stream
 https://pool.anison.fm/AniSonFM(320)?nocache=0.2534947959430853
 #EXTINF:-1 tvg-id="Anison动漫音乐台" tvg-logo="" group-title="02-Radio#Music",Anison动漫音乐台
 http://pool.anison.fm:9000/AniSonFM(320)
-#EXTINF:-1 tvg-id="AsiaFM HD音乐台" tvg-logo="" group-title="02-Radio#Music",AsiaFM HD音乐台
+#EXTINF:-1 tvg-id="AsiaFM HD音乐台" tvg-logo="https://live.fanmingming.com/radio/%E4%BA%9A%E6%B4%B2HD%E9%9F%B3%E4%B9%90%E5%8F%B0.png" group-title="02-Radio#Music",AsiaFM HD音乐台
 http://lhttp.qingting.fm/live/5022405/64k.mp3
-#EXTINF:-1 tvg-id="AsiaFM HD音乐台" tvg-logo="" group-title="02-Radio#Music",AsiaFM HD音乐台
+#EXTINF:-1 tvg-id="AsiaFM HD音乐台" tvg-logo="https://live.fanmingming.com/radio/%E4%BA%9A%E6%B4%B2HD%E9%9F%B3%E4%B9%90%E5%8F%B0.png" group-title="02-Radio#Music",AsiaFM HD音乐台
 http://asiafm.hk:8000/asiahd
 #EXTINF:-1 tvg-id="AsiaFM亚太电台" tvg-logo="" group-title="02-Radio#Music",AsiaFM亚太电台
 https://n13.rcs.revma.com/kydend74hv8uv
-#EXTINF:-1 tvg-id="AsiaFM亚洲天空台" tvg-logo="" group-title="02-Radio#Music",AsiaFM亚洲天空台
+#EXTINF:-1 tvg-id="AsiaFM亚洲天空台" tvg-logo="https://live.fanmingming.com/radio/%E4%BA%9A%E6%B4%B2%E5%A4%A9%E7%A9%BA%E5%8F%B0.png" group-title="02-Radio#Music",AsiaFM亚洲天空台
 https://lhttp.qingting.fm/live/20071/64k.mp3
-#EXTINF:-1 tvg-id="AsiaFM亚洲天空台" tvg-logo="" group-title="02-Radio#Music",AsiaFM亚洲天空台
+#EXTINF:-1 tvg-id="AsiaFM亚洲天空台" tvg-logo="https://live.fanmingming.com/radio/%E4%BA%9A%E6%B4%B2%E5%A4%A9%E7%A9%BA%E5%8F%B0.png" group-title="02-Radio#Music",AsiaFM亚洲天空台
 http://funradio.cn:8000/funradio
 #EXTINF:-1 tvg-id="AsiaFM亚洲热歌台" tvg-logo="" group-title="02-Radio#Music",AsiaFM亚洲热歌台
 http://hot.asiafm.net:8000/asiafm
@@ -439,15 +439,15 @@ http://hot.asiafm.net:8000/asiafm
 https://n13.rcs.revma.com/xpgtqc74hv8uv
 #EXTINF:-1 tvg-id="AsiaFM亚洲粤语台" tvg-logo="" group-title="02-Radio#Music",AsiaFM亚洲粤语台
 http://yyt.asiafm.net:8000/asiafm
-#EXTINF:-1 tvg-id="AsiaFM亚洲经典台" tvg-logo="" group-title="02-Radio#Music",AsiaFM亚洲经典台
+#EXTINF:-1 tvg-id="AsiaFM亚洲经典台" tvg-logo="https://live.fanmingming.com/radio/%E4%BA%9A%E6%B4%B2%E7%BB%8F%E5%85%B8%E5%8F%B0.png" group-title="02-Radio#Music",AsiaFM亚洲经典台
 http://lhttp.qingting.fm/live/5021912/64k.mp3
-#EXTINF:-1 tvg-id="AsiaFM亚洲经典台" tvg-logo="" group-title="02-Radio#Music",AsiaFM亚洲经典台
+#EXTINF:-1 tvg-id="AsiaFM亚洲经典台" tvg-logo="https://live.fanmingming.com/radio/%E4%BA%9A%E6%B4%B2%E7%BB%8F%E5%85%B8%E5%8F%B0.png" group-title="02-Radio#Music",AsiaFM亚洲经典台
 https://lhttp.qingting.fm/live/5021912/64k.mp3
-#EXTINF:-1 tvg-id="AsiaFM亚洲经典台" tvg-logo="" group-title="02-Radio#Music",AsiaFM亚洲经典台
+#EXTINF:-1 tvg-id="AsiaFM亚洲经典台" tvg-logo="https://live.fanmingming.com/radio/%E4%BA%9A%E6%B4%B2%E7%BB%8F%E5%85%B8%E5%8F%B0.png" group-title="02-Radio#Music",AsiaFM亚洲经典台
 http://goldfm.cn:8000/goldfm
-#EXTINF:-1 tvg-id="AsiaFM亚洲音乐台" tvg-logo="" group-title="02-Radio#Music",AsiaFM亚洲音乐台
+#EXTINF:-1 tvg-id="AsiaFM亚洲音乐台" tvg-logo="https://live.fanmingming.com/radio/%E4%BA%9A%E6%B4%B2%E9%9F%B3%E4%B9%90%E5%8F%B0.png" group-title="02-Radio#Music",AsiaFM亚洲音乐台
 https://lhttp.qingting.fm/live/4581/64k.mp3
-#EXTINF:-1 tvg-id="AsiaFM亚洲音乐台" tvg-logo="" group-title="02-Radio#Music",AsiaFM亚洲音乐台
+#EXTINF:-1 tvg-id="AsiaFM亚洲音乐台" tvg-logo="https://live.fanmingming.com/radio/%E4%BA%9A%E6%B4%B2%E9%9F%B3%E4%B9%90%E5%8F%B0.png" group-title="02-Radio#Music",AsiaFM亚洲音乐台
 https://live.xmcdn.com/live/764/64.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="02-Radio#Music",BBM FM
 https://stream-160.zeno.fm/2fsyhav1tfeuv
@@ -623,7 +623,7 @@ https://18063.live.streamtheworld.com/WKYSFMAAC.aac
 https://worldwide-fm.radiocult.fm/stream
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="02-Radio#Music",WWOZ FM 90.7
 https://wwoz-sc.streamguys1.com/wwoz-hi.mp3
-#EXTINF:-1 tvg-id="YES 933 Radio" tvg-logo="" group-title="02-Radio#Music",YES 933 Radio
+#EXTINF:-1 tvg-id="YES 933 Radio" tvg-logo="https://live.fanmingming.com/radio/yes933.png" group-title="02-Radio#Music",YES 933 Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/YES933AAC.aac
 #EXTINF:-1 tvg-id="中广流行网" tvg-logo="https://i1.sndcdn.com/artworks-UZ0NjVkbqRvpyzQ1-LcB7Bw-t500x500.jpg" group-title="02-Radio#Music",中广流行网
 http://stream.rcs.revma.com/aw9uqyxy2tzuv
@@ -655,7 +655,7 @@ https://radioserver12.profesionalhosting.com/proxy/pkg152387/stream
 https://das-edge14-live365-dal02.cdnstream.com/a57743_2
 #EXTINF:-1 tvg-id="台北古典广播" tvg-logo="" group-title="02-Radio#Music",台北古典广播
 https://stream.zeno.fm/w66d3dp6ynhvv
-#EXTINF:-1 tvg-id="台北流行音乐广播" tvg-logo="" group-title="02-Radio#Music",台北流行音乐广播
+#EXTINF:-1 tvg-id="台北流行音乐广播" tvg-logo="https://live.fanmingming.com/radio/popradio.png" group-title="02-Radio#Music",台北流行音乐广播
 http://202.39.43.67:1935/live/RA000080/chunklist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="02-Radio#Music",台湾Lounge Radio音乐电台
 http://streaming.radionomy.com/JamendoLounge
@@ -749,7 +749,7 @@ https://sky.doscast.com/proxy/tzuchic1/stream
 https://n01.radiojar.com/eme6n6k3rxhvv
 #EXTINF:-1 tvg-id="大爱网络电台" tvg-logo="https://i.ibb.co/wrSPPqdX/daairadio.png" group-title="05-Radio#宗教",大爱网络电台
 https://n08.radiojar.com/eme6n6k3rxhvv
-#EXTINF:-1 tvg-id="大爱网路电台" tvg-logo="" group-title="05-Radio#宗教",大爱网路电台
+#EXTINF:-1 tvg-id="大爱网路电台" tvg-logo="https://i.ibb.co/wrSPPqdX/daairadio.png" group-title="05-Radio#宗教",大爱网路电台
 http://test.taiwan-radio.tw:8000/DaAiRadio
 #EXTINF:-1 tvg-id="良友电台友音乐频道" tvg-logo="https://729ly.net/images/platform/logo_YouMusic_800h.png" group-title="05-Radio#宗教",良友电台友音乐频道
 https://c25.radioboss.fm:8334/stream
@@ -759,9 +759,9 @@ https://c23.radioboss.fm/stream/194
 https://ly729.out.airtime.pro/ly729_a
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="05-Radio#宗教",韩国BBS佛教广播
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="CNR 经典音乐广播 101.8" tvg-logo="" group-title="06-Radio#音乐",CNR 经典音乐广播 101.8
+#EXTINF:-1 tvg-id="CNR 经典音乐广播 101.8" tvg-logo="https://live.fanmingming.com/radio/%E7%BB%8F%E5%85%B8%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png" group-title="06-Radio#音乐",CNR 经典音乐广播 101.8
 http://live.xmcdn.com/live/13/64.m3u8
-#EXTINF:-1 tvg-id="CNR 经典音乐广播 101.8" tvg-logo="" group-title="06-Radio#音乐",CNR 经典音乐广播 101.8
+#EXTINF:-1 tvg-id="CNR 经典音乐广播 101.8" tvg-logo="https://live.fanmingming.com/radio/%E7%BB%8F%E5%85%B8%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png" group-title="06-Radio#音乐",CNR 经典音乐广播 101.8
 http://satellitepull.cnr.cn/live/wxdszs/playlist.m3u8?wsSession=d8a4b41c6557ba30cfeebcdb-174709298057895&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6
 #EXTINF:-1 tvg-id="CNR 音乐之声" tvg-logo="https://live.fanmingming.com/radio/音乐之声.png" group-title="06-Radio#音乐",CNR 音乐之声
 http://live.xmcdn.com/live/12/64.m3u8
@@ -777,19 +777,19 @@ https://satellitepull.cnr.cn/live/wxyyzs/playlist.m3u8?wsSession=28e11e3debee464
 https://lhttp.qingting.fm/live/5022038/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",FM97.7古典音乐台
 http://onair.family977.com.tw:8000/live.mp3
-#EXTINF:-1 tvg-id="MY FM全国音乐频道·广州" tvg-logo="" group-title="06-Radio#音乐",MY FM全国音乐频道·广州
+#EXTINF:-1 tvg-id="MY FM全国音乐频道·广州" tvg-logo="https://live.fanmingming.com/radio/my.png" group-title="06-Radio#音乐",MY FM全国音乐频道·广州
 http://lhttp.qingting.fm/live/20194/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",OnFM线上音乐台
 http://lhttp.qingting.fm/live/4913/64k.mp3
-#EXTINF:-1 tvg-id="上海流行音乐LoveRadio" tvg-logo="" group-title="06-Radio#音乐",上海流行音乐LoveRadio
+#EXTINF:-1 tvg-id="上海流行音乐LoveRadio" tvg-logo="https://live.fanmingming.com/radio/loveradio.png" group-title="06-Radio#音乐",上海流行音乐LoveRadio
 http://lhttp.qingting.fm/live/273/64k.mp3
-#EXTINF:-1 tvg-id="上海流行音乐LoveRadio" tvg-logo="" group-title="06-Radio#音乐",上海流行音乐LoveRadio
+#EXTINF:-1 tvg-id="上海流行音乐LoveRadio" tvg-logo="https://live.fanmingming.com/radio/loveradio.png" group-title="06-Radio#音乐",上海流行音乐LoveRadio
 https://lhttp-hw.qtfm.cn/live/274/64k.mp3
-#EXTINF:-1 tvg-id="上海流行音乐LoveRadio" tvg-logo="" group-title="06-Radio#音乐",上海流行音乐LoveRadio
+#EXTINF:-1 tvg-id="上海流行音乐LoveRadio" tvg-logo="https://live.fanmingming.com/radio/loveradio.png" group-title="06-Radio#音乐",上海流行音乐LoveRadio
 https://lhttp.qingting.fm/live/274/64k.mp3
 #EXTINF:-1 tvg-id="上海经典金曲广播 FM103.7" tvg-logo="" group-title="06-Radio#音乐",上海经典金曲广播 FM103.7
 https://lhttp-hw.qtfm.cn/live/273/64k.mp3
-#EXTINF:-1 tvg-id="上海经典音乐广播 FM94.7" tvg-logo="" group-title="06-Radio#音乐",上海经典音乐广播 FM94.7
+#EXTINF:-1 tvg-id="上海经典音乐广播 FM94.7" tvg-logo="https://live.fanmingming.com/radio/%E4%B8%8A%E6%B5%B7%E7%BB%8F%E5%85%B8947.png" group-title="06-Radio#音乐",上海经典音乐广播 FM94.7
 https://lhttp-hw.qtfm.cn/live/267/64k.mp3
 #EXTINF:-1 tvg-id="两广之声音乐台" tvg-logo="" group-title="06-Radio#音乐",两广之声音乐台
 https://lhttp.qtfm.cn/live/20500149/64k.mp3
@@ -827,11 +827,11 @@ http://ls.qingting.fm/live/2131011.m3u8
 https://lhttp.qingting.fm/live/5021381/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",北京房山经典音乐 FM96.9
 http://live.xmcdn.com/live/963/64.m3u8
-#EXTINF:-1 tvg-id="北京音乐广播" tvg-logo="" group-title="06-Radio#音乐",北京音乐广播
+#EXTINF:-1 tvg-id="北京音乐广播" tvg-logo="https://live.fanmingming.com/radio/%E5%8C%97%E4%BA%AC%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png" group-title="06-Radio#音乐",北京音乐广播
 http://live.xmcdn.com/live/95/64.m3u8
-#EXTINF:-1 tvg-id="北京音乐广播" tvg-logo="" group-title="06-Radio#音乐",北京音乐广播
+#EXTINF:-1 tvg-id="北京音乐广播" tvg-logo="https://live.fanmingming.com/radio/%E5%8C%97%E4%BA%AC%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png" group-title="06-Radio#音乐",北京音乐广播
 https://lhttp.qtfm.cn/live/332/64k.mp3
-#EXTINF:-1 tvg-id="北京音乐广播" tvg-logo="" group-title="06-Radio#音乐",北京音乐广播
+#EXTINF:-1 tvg-id="北京音乐广播" tvg-logo="https://live.fanmingming.com/radio/%E5%8C%97%E4%BA%AC%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png" group-title="06-Radio#音乐",北京音乐广播
 https://brtv-radiolive.rbc.cn/alive/fm974.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",华语金曲500首
 http://ls.qingting.fm/live/3412131.m3u8
@@ -843,17 +843,17 @@ http://live.xmcdn.com/live/306/64.m3u8?aac
 http://ls.qingting.fm/live/1606731.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",南通音乐广播 FM91.8
 http://live.xmcdn.com/live/742/64.m3u8
-#EXTINF:-1 tvg-id="厦门音乐广播" tvg-logo="" group-title="06-Radio#音乐",厦门音乐广播
+#EXTINF:-1 tvg-id="厦门音乐广播" tvg-logo="https://live.fanmingming.com/radio/%E5%8E%A6%E9%97%A8%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png" group-title="06-Radio#音乐",厦门音乐广播
 http://ls.qingting.fm/live/1739.m3u8
-#EXTINF:-1 tvg-id="厦门音乐广播" tvg-logo="" group-title="06-Radio#音乐",厦门音乐广播
+#EXTINF:-1 tvg-id="厦门音乐广播" tvg-logo="https://live.fanmingming.com/radio/%E5%8E%A6%E9%97%A8%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png" group-title="06-Radio#音乐",厦门音乐广播
 http://live.xmcdn.com/live/185/64.m3u8
-#EXTINF:-1 tvg-id="厦门音乐广播" tvg-logo="" group-title="06-Radio#音乐",厦门音乐广播
+#EXTINF:-1 tvg-id="厦门音乐广播" tvg-logo="https://live.fanmingming.com/radio/%E5%8E%A6%E9%97%A8%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png" group-title="06-Radio#音乐",厦门音乐广播
 https://lhttp.qtfm.cn/live/1739/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",吉林音乐广播 FM92.7
 http://ls.qingting.fm/live/1831.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",吉林音乐广播 FM92.7
 http://live.xmcdn.com/live/434/64.m3u8
-#EXTINF:-1 tvg-id="哈尔滨古典音乐广播" tvg-logo="" group-title="06-Radio#音乐",哈尔滨古典音乐广播
+#EXTINF:-1 tvg-id="哈尔滨古典音乐广播" tvg-logo="https://live.fanmingming.com/radio/%E5%93%88%E5%B0%94%E6%BB%A8%E5%8F%A4%E5%85%B8%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png" group-title="06-Radio#音乐",哈尔滨古典音乐广播
 http://lhttp.qingting.fm/live/5022338/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",哈尔滨音乐广播
 https://lhttp.qingting.fm/live/839/64k.mp3
@@ -875,9 +875,9 @@ http://live.xmcdn.com/live/1878/64.m3u8
 http://live.xmcdn.com/live/660/64.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",宁波私家车音乐台 FM104.7
 http://ls.qingting.fm/live/1142.m3u8
-#EXTINF:-1 tvg-id="安徽音乐广播" tvg-logo="" group-title="06-Radio#音乐",安徽音乐广播
+#EXTINF:-1 tvg-id="安徽音乐广播" tvg-logo="https://live.fanmingming.com/radio/%E5%AE%89%E5%BE%BD%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png" group-title="06-Radio#音乐",安徽音乐广播
 http://satellitepull.cnr.cn/live/wxahyygb/playlist.m3u8
-#EXTINF:-1 tvg-id="安徽音乐广播" tvg-logo="" group-title="06-Radio#音乐",安徽音乐广播
+#EXTINF:-1 tvg-id="安徽音乐广播" tvg-logo="https://live.fanmingming.com/radio/%E5%AE%89%E5%BE%BD%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png" group-title="06-Radio#音乐",安徽音乐广播
 https://lhttp.qtfm.cn/live/1947/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",山东音乐广播 FM99.1
 http://ls.qingting.fm/live/1665.m3u8
@@ -889,11 +889,11 @@ https://lhttp.qingting.fm/live/4932/64k.mp3
 http://live.xmcdn.com/live/886/64.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",常州爱听935(音乐广播) FM93.5
 http://ls.qingting.fm/live/2799.m3u8
-#EXTINF:-1 tvg-id="广东音乐之声 FM99.3" tvg-logo="" group-title="06-Radio#音乐",广东音乐之声 FM99.3
+#EXTINF:-1 tvg-id="广东音乐之声 FM99.3" tvg-logo="https://live.fanmingming.com/radio/%E5%B9%BF%E4%B8%9C%E9%9F%B3%E4%B9%90%E4%B9%8B%E5%A3%B0.png" group-title="06-Radio#音乐",广东音乐之声 FM99.3
 http://live.xmcdn.com/live/74/64.m3u8
-#EXTINF:-1 tvg-id="广东音乐之声 FM99.3" tvg-logo="" group-title="06-Radio#音乐",广东音乐之声 FM99.3
+#EXTINF:-1 tvg-id="广东音乐之声 FM99.3" tvg-logo="https://live.fanmingming.com/radio/%E5%B9%BF%E4%B8%9C%E9%9F%B3%E4%B9%90%E4%B9%8B%E5%A3%B0.png" group-title="06-Radio#音乐",广东音乐之声 FM99.3
 http://ls.qingting.fm/live/1260.m3u8
-#EXTINF:-1 tvg-id="广东音乐之声 FM99.3" tvg-logo="" group-title="06-Radio#音乐",广东音乐之声 FM99.3
+#EXTINF:-1 tvg-id="广东音乐之声 FM99.3" tvg-logo="https://live.fanmingming.com/radio/%E5%B9%BF%E4%B8%9C%E9%9F%B3%E4%B9%90%E4%B9%8B%E5%A3%B0.png" group-title="06-Radio#音乐",广东音乐之声 FM99.3
 https://lhttp.qtfm.cn/live/1260/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",广西音乐台 FM95.0
 http://ls.qingting.fm/live/4875.m3u8
@@ -907,11 +907,11 @@ http://play-radio-stream3.hndt.com/now/AFqvb0VX/playlist.m3u8
 http://stream3.hndt.com/now/AFqvb0VX/playlist.m3u8
 #EXTINF:-1 tvg-id="怀旧音乐广播" tvg-logo="" group-title="06-Radio#音乐",怀旧音乐广播
 https://live.ximalaya.com/radio-first-page-app/live/2629/64.m3u8
-#EXTINF:-1 tvg-id="怀集音乐之声" tvg-logo="" group-title="06-Radio#音乐",怀集音乐之声
+#EXTINF:-1 tvg-id="怀集音乐之声" tvg-logo="https://live.fanmingming.com/radio/%E6%80%80%E9%9B%86%E9%9F%B3%E4%B9%90%E4%B9%8B%E5%A3%B0.png" group-title="06-Radio#音乐",怀集音乐之声
 http://live.xmcdn.com/live/1205/64.m3u8
-#EXTINF:-1 tvg-id="怀集音乐之声" tvg-logo="" group-title="06-Radio#音乐",怀集音乐之声
+#EXTINF:-1 tvg-id="怀集音乐之声" tvg-logo="https://live.fanmingming.com/radio/%E6%80%80%E9%9B%86%E9%9F%B3%E4%B9%90%E4%B9%8B%E5%A3%B0.png" group-title="06-Radio#音乐",怀集音乐之声
 http://ls.qingting.fm/live/4804.m3u8
-#EXTINF:-1 tvg-id="怀集音乐之声" tvg-logo="" group-title="06-Radio#音乐",怀集音乐之声
+#EXTINF:-1 tvg-id="怀集音乐之声" tvg-logo="https://live.fanmingming.com/radio/%E6%80%80%E9%9B%86%E9%9F%B3%E4%B9%90%E4%B9%8B%E5%A3%B0.png" group-title="06-Radio#音乐",怀集音乐之声
 https://lhttp.qingting.fm/live/4804/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",怀集音乐台
 http://live.xmcdn.com:80/live/966/64.m3u8
@@ -947,9 +947,9 @@ http://live.xmcdn.com:80/live/2628/64.m3u8
 http://stream3.hndt.com/now/DTK5qc83/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",江苏文艺广播
 http://lzlive.vojs.cn/pL6NkZo/92/live.m3u8
-#EXTINF:-1 tvg-id="江苏经典流行音乐广播" tvg-logo="" group-title="06-Radio#音乐",江苏经典流行音乐广播
+#EXTINF:-1 tvg-id="江苏经典流行音乐广播" tvg-logo="https://live.fanmingming.com/radio/%E6%B1%9F%E8%8B%8F%E7%BB%8F%E5%85%B8%E6%B5%81%E8%A1%8C%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png" group-title="06-Radio#音乐",江苏经典流行音乐广播
 http://lzlive.vojs.cn/2wtSfrS/92/live.m3u8
-#EXTINF:-1 tvg-id="江苏经典流行音乐广播" tvg-logo="" group-title="06-Radio#音乐",江苏经典流行音乐广播
+#EXTINF:-1 tvg-id="江苏经典流行音乐广播" tvg-logo="https://live.fanmingming.com/radio/%E6%B1%9F%E8%8B%8F%E7%BB%8F%E5%85%B8%E6%B5%81%E8%A1%8C%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png" group-title="06-Radio#音乐",江苏经典流行音乐广播
 https://lhttp.qtfm.cn/live/4938/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",江苏音乐广播
 http://satellitepull.cnr.cn/live/wx32jsyygb/playlist.m3u8
@@ -963,9 +963,9 @@ http://lhttp.qingting.fm/live/5022520/64k.mp3
 http://ls.qingting.fm/live/1101.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",沈阳音乐广播 路上好朋友 FM98.6
 http://live.xmcdn.com/live/329/64.m3u8
-#EXTINF:-1 tvg-id="河北汽车音乐台" tvg-logo="" group-title="06-Radio#音乐",河北汽车音乐台
+#EXTINF:-1 tvg-id="河北汽车音乐台" tvg-logo="https://live.fanmingming.com/radio/%E6%B2%B3%E5%8C%97%E6%B1%BD%E8%BD%A6%E9%9F%B3%E4%B9%90%E5%8F%B0.png" group-title="06-Radio#音乐",河北汽车音乐台
 https://radio.pull.hebtv.com/live/hebqcyy.m3u8
-#EXTINF:-1 tvg-id="河北音乐广播" tvg-logo="" group-title="06-Radio#音乐",河北音乐广播
+#EXTINF:-1 tvg-id="河北音乐广播" tvg-logo="https://live.fanmingming.com/radio/%E6%B2%B3%E5%8C%97%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png" group-title="06-Radio#音乐",河北音乐广播
 https://radio.pull.hebtv.com/live/hebyy.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",河北音乐广播 FM102.4
 http://ls.qingting.fm/live/1649.m3u8
@@ -981,9 +981,9 @@ https://play-radio-stream3.hndt.com/now/JxkyN5mR/chunklist.m3u8
 https://play-radio-stream3.hndt.com/now/AFqvb0VX/chunklist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",河南广播网 民谣蓝调
 https://play-radio-stream3.hndt.com/now/XWfN89gh/chunklist.m3u8
-#EXTINF:-1 tvg-id="河南音乐广播" tvg-logo="" group-title="06-Radio#音乐",河南音乐广播
+#EXTINF:-1 tvg-id="河南音乐广播" tvg-logo="https://live.fanmingming.com/radio/%E6%B2%B3%E5%8D%97%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png" group-title="06-Radio#音乐",河南音乐广播
 http://stream.hndt.com/live/yinyue/playlist.m3u8
-#EXTINF:-1 tvg-id="河南音乐广播" tvg-logo="" group-title="06-Radio#音乐",河南音乐广播
+#EXTINF:-1 tvg-id="河南音乐广播" tvg-logo="https://live.fanmingming.com/radio/%E6%B2%B3%E5%8D%97%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png" group-title="06-Radio#音乐",河南音乐广播
 https://stream.hndt.com/live/yinyue/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",济南音乐广播(MUSIC887)
 http://ls.qingting.fm/live/1671.m3u8
@@ -1013,7 +1013,7 @@ https://lhttp.qingting.fm/live/4915/64k.mp3
 http://live.xmcdn.com/live/642/64.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",温州私家车音乐广播 FM100.3
 http://ls.qingting.fm/live/23865.m3u8
-#EXTINF:-1 tvg-id="湖北经典音乐广播" tvg-logo="" group-title="06-Radio#音乐",湖北经典音乐广播
+#EXTINF:-1 tvg-id="湖北经典音乐广播" tvg-logo="https://live.fanmingming.com/radio/%E6%B9%96%E5%8C%97%E7%BB%8F%E5%85%B8%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png" group-title="06-Radio#音乐",湖北经典音乐广播
 https://lhttp.qtfm.cn/live/1296/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",潍坊音乐优生活 FM90.8
 http://ls.qingting.fm/live/4865.m3u8
@@ -1031,7 +1031,7 @@ http://live.xmcdn.com/live/504/64.m3u8
 http://live.xmcdn.com/live/791/64.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",秦皇岛体育音乐广播 FM97.3
 http://live.xmcdn.com/live/522/64.m3u8
-#EXTINF:-1 tvg-id="经典105·山东经典音乐广播" tvg-logo="" group-title="06-Radio#音乐",经典105·山东经典音乐广播
+#EXTINF:-1 tvg-id="经典105·山东经典音乐广播" tvg-logo="https://live.fanmingming.com/radio/%E5%B1%B1%E4%B8%9C%E7%BB%8F%E5%85%B8%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png" group-title="06-Radio#音乐",经典105·山东经典音乐广播
 http://audiolive302.iqilu.com/sdradioShenghuo/sdradio04/playlist.m3u8
 #EXTINF:-1 tvg-id="苏州都市音乐广播" tvg-logo="" group-title="06-Radio#音乐",苏州都市音乐广播
 http://lhttp.qingting.fm/live/2803/64k.mp3
@@ -1095,19 +1095,19 @@ http://live.xmcdn.com/live/1263/64.m3u8
 http://satellitepull.cnr.cn/live/wx32hljyygb/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="06-Radio#音乐",龙广音乐广播 FM95.8
 http://live.xmcdn.com/live/379/64.m3u8
-#EXTINF:-1 tvg-id="CNR-1 中国之声" tvg-logo="" group-title="07-Radio#大陆",CNR-1 中国之声
+#EXTINF:-1 tvg-id="CNR-1 中国之声" tvg-logo="https://live.fanmingming.com/radio/中国之声.png" group-title="07-Radio#大陆",CNR-1 中国之声
 http://ngcdn002.cnr.cn/live/zgzs/index.m3u8
-#EXTINF:-1 tvg-id="CNR-1 中国之声" tvg-logo="" group-title="07-Radio#大陆",CNR-1 中国之声
+#EXTINF:-1 tvg-id="CNR-1 中国之声" tvg-logo="https://live.fanmingming.com/radio/中国之声.png" group-title="07-Radio#大陆",CNR-1 中国之声
 https://satellitepull.cnr.cn/live/wxzgzs/playlist.m3u8?wsSession=28e11e3debee46427a9d53dc-174908087306150&wsIPSercert=f7b6cfa8467acd0836b62cf14aa786d3
-#EXTINF:-1 tvg-id="CNR-1 中国之声" tvg-logo="" group-title="07-Radio#大陆",CNR-1 中国之声
+#EXTINF:-1 tvg-id="CNR-1 中国之声" tvg-logo="https://live.fanmingming.com/radio/中国之声.png" group-title="07-Radio#大陆",CNR-1 中国之声
 https://ngcdn001.cnr.cn/live/zgzs/index.m3u8
-#EXTINF:-1 tvg-id="CNR-2 经济之声" tvg-logo="" group-title="07-Radio#大陆",CNR-2 经济之声
+#EXTINF:-1 tvg-id="CNR-2 经济之声" tvg-logo="https://live.fanmingming.com/radio/经济之声.png" group-title="07-Radio#大陆",CNR-2 经济之声
 https://satellitepull.cnr.cn/live/wxjjzs/playlist.m3u8?wsSession=5849bb6c90cf7fc1a7e3eae9-174908108209742&wsIPSercert=f7b6cfa8467acd0836b62cf14aa786d3
-#EXTINF:-1 tvg-id="CNR-2 经济之声" tvg-logo="" group-title="07-Radio#大陆",CNR-2 经济之声
+#EXTINF:-1 tvg-id="CNR-2 经济之声" tvg-logo="https://live.fanmingming.com/radio/经济之声.png" group-title="07-Radio#大陆",CNR-2 经济之声
 https://ngcdn002.cnr.cn/live/jjzs/index.m3u8
-#EXTINF:-1 tvg-id="CNR-9 文艺之声" tvg-logo="" group-title="07-Radio#大陆",CNR-9 文艺之声
+#EXTINF:-1 tvg-id="CNR-9 文艺之声" tvg-logo="https://live.fanmingming.com/radio/文艺之声.png" group-title="07-Radio#大陆",CNR-9 文艺之声
 http://satellitepull.cnr.cn/live/wxwyzs/playlist.m3u8?wsSession=d8b4488aebb72eb396f72a83-174705706427289&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6
-#EXTINF:-1 tvg-id="CNR-10 老年之声" tvg-logo="" group-title="07-Radio#大陆",CNR-10 老年之声
+#EXTINF:-1 tvg-id="CNR-10 老年之声" tvg-logo="https://live.fanmingming.com/radio/%E8%80%81%E5%B9%B4%E4%B9%8B%E5%A3%B0.png" group-title="07-Radio#大陆",CNR-10 老年之声
 http://satellitepull.cnr.cn/live/wxlnzs/playlist.m3u8?wsSession=b560e2b8d5c24aef0be2a5c7-174709253203252&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",CNR 中华之声
 http://live.xmcdn.com/live/14/64.m3u8
@@ -1135,13 +1135,13 @@ http://audiows010.cnr.cn/live/wyzs192/playlist.m3u8
 http://live.xmcdn.com/live/17/64.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",CNR 神州之声
 http://live.xmcdn.com/live/15/64.m3u8
-#EXTINF:-1 tvg-id="神州之声" tvg-logo="" group-title="07-Radio#大陆",神州之声
+#EXTINF:-1 tvg-id="神州之声" tvg-logo="https://live.fanmingming.com/radio/%E7%A5%9E%E5%B7%9E%E4%B9%8B%E5%A3%B0.png" group-title="07-Radio#大陆",神州之声
 https://satellitepull.cnr.cn/live/wxszzs/playlist.m3u8?wsSession=d966c1f28016a758d88ba0c2-174761731342853&wsIPSercert=270c8446fe14303f2433a2f164ccd9e5
-#EXTINF:-1 tvg-id="台海之声" tvg-logo="" group-title="07-Radio#大陆",台海之声
+#EXTINF:-1 tvg-id="台海之声" tvg-logo="https://live.fanmingming.com/radio/%E5%8F%B0%E6%B5%B7%E4%B9%8B%E5%A3%B0.png" group-title="07-Radio#大陆",台海之声
 https://satellitepull.cnr.cn/live/wxzhzs/playlist.m3u8?wsSession=c650605f64c6488d38b66982-174761774475052&wsIPSercert=270c8446fe14303f2433a2f164ccd9e5
-#EXTINF:-1 tvg-id="CNR-14 香港之声" tvg-logo="" group-title="07-Radio#大陆",CNR-14 香港之声
+#EXTINF:-1 tvg-id="CNR-14 香港之声" tvg-logo="https://live.fanmingming.com/radio/%E9%A6%99%E6%B8%AF%E4%B9%8B%E5%A3%B0.png" group-title="07-Radio#大陆",CNR-14 香港之声
 http://ngcdn002.cnr.cn/live/xgzs/index.m3u8
-#EXTINF:-1 tvg-id="CNR-14 香港之声" tvg-logo="" group-title="07-Radio#大陆",CNR-14 香港之声
+#EXTINF:-1 tvg-id="CNR-14 香港之声" tvg-logo="https://live.fanmingming.com/radio/%E9%A6%99%E6%B8%AF%E4%B9%8B%E5%A3%B0.png" group-title="07-Radio#大陆",CNR-14 香港之声
 https://satellitepull.cnr.cn/live/wxxgzs/playlist.m3u8?wsSession=5849bb6c90cf7fc1a7e3eae9-174908181231216&wsIPSercert=f7b6cfa8467acd0836b62cf14aa786d3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",CNR 香港之声
 http://live.xmcdn.com/live/44/64.m3u8
@@ -1175,65 +1175,65 @@ http://sk.cri.cn/hxfh.m3u8
 http://live.xmcdn.com/live/1052/64.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",中国校园之声
 http://live.xmcdn.com/live/9/64.m3u8
-#EXTINF:-1 tvg-id="CCTV-1综合伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-1综合伴音
+#EXTINF:-1 tvg-id="CCTV-1综合伴音" tvg-logo="https://live.fanmingming.com/radio/cctv1.png" group-title="07-Radio#大陆",CCTV-1综合伴音
 https://piccpndali.v.myalicdn.com/audio/cctv1_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-2财经伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-2财经伴音
+#EXTINF:-1 tvg-id="CCTV-2财经伴音" tvg-logo="https://i.imgur.com/ILamhwU.png" group-title="07-Radio#大陆",CCTV-2财经伴音
 https://piccpndali.v.myalicdn.com/audio/cctv2_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-3综艺伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-3综艺伴音
+#EXTINF:-1 tvg-id="CCTV-3综艺伴音" tvg-logo="https://i.imgur.com/iFlkIuw.png" group-title="07-Radio#大陆",CCTV-3综艺伴音
 https://piccpndali.v.myalicdn.com/audio/cctv3_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-4中文国际伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-4中文国际伴音
+#EXTINF:-1 tvg-id="CCTV-4中文国际伴音" tvg-logo="https://i.imgur.com/tWt4Wou.png" group-title="07-Radio#大陆",CCTV-4中文国际伴音
 https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-4中文国际欧洲伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-4中文国际欧洲伴音
+#EXTINF:-1 tvg-id="CCTV-4中文国际欧洲伴音" tvg-logo="https://i.imgur.com/HGLFdfk.png" group-title="07-Radio#大陆",CCTV-4中文国际欧洲伴音
 https://piccpndali.v.myalicdn.com/audio/cctveurope_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-4中文国际美洲伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-4中文国际美洲伴音
+#EXTINF:-1 tvg-id="CCTV-4中文国际美洲伴音" tvg-logo="https://i.imgur.com/gBbLyqh.png" group-title="07-Radio#大陆",CCTV-4中文国际美洲伴音
 https://piccpndali.v.myalicdn.com/audio/cctvamerica_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-5体育伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-5体育伴音
+#EXTINF:-1 tvg-id="CCTV-5体育伴音" tvg-logo="https://live.fanmingming.com/radio/cctv5.png" group-title="07-Radio#大陆",CCTV-5体育伴音
 https://piccpndali.v.myalicdn.com/audio/cctv5_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-5+体育赛事伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-5+体育赛事伴音
+#EXTINF:-1 tvg-id="CCTV-5+体育赛事伴音" tvg-logo="https://live.fanmingming.com/radio/cctv5%2B.png" group-title="07-Radio#大陆",CCTV-5+体育赛事伴音
 https://piccpndali.v.myalicdn.com/audio/cctv5plus_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-6电影频道伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-6电影频道伴音
+#EXTINF:-1 tvg-id="CCTV-6电影频道伴音" tvg-logo="https://i.imgur.com/rFiaef7.png" group-title="07-Radio#大陆",CCTV-6电影频道伴音
 https://piccpndali.v.myalicdn.com/audio/cctv6_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-8电视剧伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-8电视剧伴音
+#EXTINF:-1 tvg-id="CCTV-8电视剧伴音" tvg-logo="https://i.imgur.com/GyHaZ8X.png" group-title="07-Radio#大陆",CCTV-8电视剧伴音
 https://piccpndali.v.myalicdn.com/audio/cctv8_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-10科教伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-10科教伴音
+#EXTINF:-1 tvg-id="CCTV-10科教伴音" tvg-logo="https://i.imgur.com/sSSO7UD.png" group-title="07-Radio#大陆",CCTV-10科教伴音
 https://piccpndali.v.myalicdn.com/audio/cctv10_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-11戏曲伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-11戏曲伴音
+#EXTINF:-1 tvg-id="CCTV-11戏曲伴音" tvg-logo="https://i.imgur.com/CjOWx7L.png" group-title="07-Radio#大陆",CCTV-11戏曲伴音
 https://piccpndali.v.myalicdn.com/audio/cctv11_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-12社会与法伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-12社会与法伴音
+#EXTINF:-1 tvg-id="CCTV-12社会与法伴音" tvg-logo="https://i.imgur.com/3yTuiOM.png" group-title="07-Radio#大陆",CCTV-12社会与法伴音
 https://piccpndali.v.myalicdn.com/audio/cctv12_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-13 新闻（伴音）" tvg-logo="" group-title="07-Radio#大陆",CCTV-13 新闻（伴音）
+#EXTINF:-1 tvg-id="CCTV-13 新闻（伴音）" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="07-Radio#大陆",CCTV-13 新闻（伴音）
 https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-少儿伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-少儿伴音
+#EXTINF:-1 tvg-id="CCTV-少儿伴音" tvg-logo="https://i.imgur.com/c5SXW7i.png" group-title="07-Radio#大陆",CCTV-少儿伴音
 https://piccpndali.v.myalicdn.com/audio/cctv14_2.m3u8
-#EXTINF:-1 tvg-id="CCTV-15音乐伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV-15音乐伴音
+#EXTINF:-1 tvg-id="CCTV-15音乐伴音" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/CCTV15.png" group-title="07-Radio#大陆",CCTV-15音乐伴音
 https://piccpndali.v.myalicdn.com/audio/cctv15_2.m3u8
-#EXTINF:-1 tvg-id="CCTV奥林匹克伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV奥林匹克伴音
+#EXTINF:-1 tvg-id="CCTV奥林匹克伴音" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/CCTV16.png" group-title="07-Radio#大陆",CCTV奥林匹克伴音
 https://piccpndali.v.myalicdn.com/audio/cctv16_2.m3u8
-#EXTINF:-1 tvg-id="CCTV农业节目伴音" tvg-logo="" group-title="07-Radio#大陆",CCTV农业节目伴音
+#EXTINF:-1 tvg-id="CCTV农业节目伴音" tvg-logo="https://i.imgur.com/jSQURxS.png" group-title="07-Radio#大陆",CCTV农业节目伴音
 https://piccpndali.v.myalicdn.com/audio/cctv17_2.m3u8
-#EXTINF:-1 tvg-id="东方卫视伴音" tvg-logo="" group-title="07-Radio#大陆",东方卫视伴音
+#EXTINF:-1 tvg-id="东方卫视伴音" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="07-Radio#大陆",东方卫视伴音
 https://piccpndali.v.myalicdn.com/audio/dongfang_2.m3u8
-#EXTINF:-1 tvg-id="BRTV北京文艺广播" tvg-logo="" group-title="07-Radio#大陆",BRTV北京文艺广播
+#EXTINF:-1 tvg-id="BRTV北京文艺广播" tvg-logo="https://live.fanmingming.com/radio/%E5%8C%97%E4%BA%AC%E6%96%87%E8%89%BA%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",BRTV北京文艺广播
 https://brtv-radiolive.rbc.cn/alive/fm876.m3u8
 #EXTINF:-1 tvg-id="BRTV北京新闻广播" tvg-logo="" group-title="07-Radio#大陆",BRTV北京新闻广播
 https://brtv-radiolive.rbc.cn/alive/fm945.m3u8
-#EXTINF:-1 tvg-id="BTV文艺伴音" tvg-logo="" group-title="07-Radio#大陆",BTV文艺伴音
+#EXTINF:-1 tvg-id="BTV文艺伴音" tvg-logo="https://live.fanmingming.com/radio/BTV%E6%96%87%E8%89%BA.png" group-title="07-Radio#大陆",BTV文艺伴音
 https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv2_1/index.m3u8?adapt=0&BR=audio
-#EXTINF:-1 tvg-id="BTV生活伴音" tvg-logo="" group-title="07-Radio#大陆",BTV生活伴音
+#EXTINF:-1 tvg-id="BTV生活伴音" tvg-logo="https://live.fanmingming.com/radio/BTV%E7%94%9F%E6%B4%BB.png" group-title="07-Radio#大陆",BTV生活伴音
 https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv7_1/index.m3u8?adapt=0&BR=audio
-#EXTINF:-1 tvg-id="BTV科教伴音" tvg-logo="" group-title="07-Radio#大陆",BTV科教伴音
+#EXTINF:-1 tvg-id="BTV科教伴音" tvg-logo="https://live.fanmingming.com/radio/BTV%E7%A7%91%E6%95%99.png" group-title="07-Radio#大陆",BTV科教伴音
 https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv3_1/index.m3u8?adapt=0&BR=audio
-#EXTINF:-1 tvg-id="BTV财经伴音" tvg-logo="" group-title="07-Radio#大陆",BTV财经伴音
+#EXTINF:-1 tvg-id="BTV财经伴音" tvg-logo="https://live.fanmingming.com/radio/BTV%E8%B4%A2%E7%BB%8F.png" group-title="07-Radio#大陆",BTV财经伴音
 https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv5_1/index.m3u8?adapt=0&BR=audio
-#EXTINF:-1 tvg-id="北京BTV新闻伴音" tvg-logo="" group-title="07-Radio#大陆",北京BTV新闻伴音
+#EXTINF:-1 tvg-id="北京BTV新闻伴音" tvg-logo="https://live.fanmingming.com/radio/BTV%E6%96%B0%E9%97%BB.png" group-title="07-Radio#大陆",北京BTV新闻伴音
 https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv9_1/index.m3u8?adapt=0&BR=audio
-#EXTINF:-1 tvg-id="北京交通广播" tvg-logo="" group-title="07-Radio#大陆",北京交通广播
+#EXTINF:-1 tvg-id="北京交通广播" tvg-logo="https://live.fanmingming.com/radio/%E5%8C%97%E4%BA%AC%E4%BA%A4%E9%80%9A%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",北京交通广播
 https://lhttp.qingting.fm/live/336/64k.mp3
-#EXTINF:-1 tvg-id="北京卫视伴音" tvg-logo="" group-title="07-Radio#大陆",北京卫视伴音
+#EXTINF:-1 tvg-id="北京卫视伴音" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="07-Radio#大陆",北京卫视伴音
 https://piccpndali.v.myalicdn.com/audio/btv1_2.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",北京外语广播 AM774
 http://live.xmcdn.com/live/96/64.m3u8
-#EXTINF:-1 tvg-id="北京新闻广播" tvg-logo="" group-title="07-Radio#大陆",北京新闻广播
+#EXTINF:-1 tvg-id="北京新闻广播" tvg-logo="https://live.fanmingming.com/radio/%E5%8C%97%E4%BA%AC%E6%96%B0%E9%97%BB%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",北京新闻广播
 https://lhttp.qtfm.cn/live/339/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",北京长书广播 FM104.3
 http://live.xmcdn.com/live/105/64.m3u8
@@ -1245,7 +1245,7 @@ http://live.xmcdn.com/live/100/64.m3u8
 http://live.xmcdn.com/live/121/64.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",天津 My FM 100.5
 http://ls.qingting.fm/live/23869.m3u8
-#EXTINF:-1 tvg-id="天津卫视伴音" tvg-logo="" group-title="07-Radio#大陆",天津卫视伴音
+#EXTINF:-1 tvg-id="天津卫视伴音" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="07-Radio#大陆",天津卫视伴音
 https://piccpndali.v.myalicdn.com/audio/tianjin_2.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",保定交通广播 FM104.8
 http://ls.qingting.fm/live/28140.m3u8
@@ -1269,7 +1269,7 @@ http://live.xmcdn.com/live/525/64.m3u8
 https://lhttp.qingting.fm/live/5021902/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",河北 My FM 102.9
 http://live.xmcdn.com/live/1743/64.m3u8
-#EXTINF:-1 tvg-id="河北交通广播" tvg-logo="" group-title="07-Radio#大陆",河北交通广播
+#EXTINF:-1 tvg-id="河北交通广播" tvg-logo="https://live.fanmingming.com/radio/%E6%B2%B3%E5%8C%97%E4%BA%A4%E9%80%9A%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",河北交通广播
 https://radio.pull.hebtv.com/live/hebjt.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",河北交通广播 FM99.2
 http://ls.qingting.fm/live/1646.m3u8
@@ -1391,7 +1391,7 @@ http://live.xmcdn.com/live/326/64.m3u8
 http://ls.qingting.fm/live/23801.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",辽宁交通广播 FM97.5
 http://live.xmcdn.com/live/1649/64.m3u8
-#EXTINF:-1 tvg-id="辽宁卫视伴音" tvg-logo="" group-title="07-Radio#大陆",辽宁卫视伴音
+#EXTINF:-1 tvg-id="辽宁卫视伴音" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="07-Radio#大陆",辽宁卫视伴音
 https://piccpndali.v.myalicdn.com/audio/liaoning_2.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",辽宁瓢虫台
 http://live.xmcdn.com/live/327/64.m3u8
@@ -1469,11 +1469,11 @@ https://lhttp.qingting.fm/live/269/64k.mp3
 http://live.xmcdn.com/live/61/64.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",上海新闻广播
 http://lhttp.qingting.fm/live/270/64k.mp3
-#EXTINF:-1 tvg-id="上海新闻广播 FM93.4 AM990" tvg-logo="" group-title="07-Radio#大陆",上海新闻广播 FM93.4 AM990
+#EXTINF:-1 tvg-id="上海新闻广播 FM93.4 AM990" tvg-logo="https://live.fanmingming.com/radio/%E4%B8%8A%E6%B5%B7%E6%96%B0%E9%97%BB%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",上海新闻广播 FM93.4 AM990
 https://lhttp-hw.qtfm.cn/live/270/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",上海浦东广播 FM106.5
 http://ls.qingting.fm/live/1794199.m3u8
-#EXTINF:-1 tvg-id="上海第一财经广播 FM90.9" tvg-logo="" group-title="07-Radio#大陆",上海第一财经广播 FM90.9
+#EXTINF:-1 tvg-id="上海第一财经广播 FM90.9" tvg-logo="https://live.fanmingming.com/radio/%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8F%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",上海第一财经广播 FM90.9
 https://lhttp-hw.qtfm.cn/live/276/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",上海经典947
 http://lhttp.qingting.fm/live/267/64k.mp3
@@ -1503,11 +1503,11 @@ http://live.xmcdn.com/live/56/64.m3u8
 http://ls.qingting.fm/live/276.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",第一财经 FM97.7
 http://lhttp.qingting.fm/live/276/64k.mp3
-#EXTINF:-1 tvg-id="第一财经电视伴音" tvg-logo="" group-title="07-Radio#大陆",第一财经电视伴音
+#EXTINF:-1 tvg-id="第一财经电视伴音" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/%E7%AC%AC1%E8%B4%A2%E7%BB%8F.png" group-title="07-Radio#大陆",第一财经电视伴音
 http://a1live.livecdn.yicai.com/live/radio_tv.m3u8
-#EXTINF:-1 tvg-id="纪实人文伴音" tvg-logo="" group-title="07-Radio#大陆",纪实人文伴音
+#EXTINF:-1 tvg-id="纪实人文伴音" tvg-logo="https://live.fanmingming.com/tv/%E7%BA%AA%E5%AE%9E%E4%BA%BA%E6%96%87.png" group-title="07-Radio#大陆",纪实人文伴音
 https://rscdn.ajmide.com/r_3171/nglive_3171.m3u8
-#EXTINF:-1 tvg-id="第一财经（一财官网线路）" tvg-logo="" group-title="07-Radio#大陆",第一财经（一财官网线路）
+#EXTINF:-1 tvg-id="第一财经（一财官网线路）" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/%E7%AC%AC1%E8%B4%A2%E7%BB%8F.png" group-title="07-Radio#大陆",第一财经（一财官网线路）
 https://a1live.livecdn.yicai.com/live/yicai_radio.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",上海天气台
 https://lhttp.qtfm.cn/live/20500176/64k.mp3
@@ -1625,7 +1625,7 @@ http://ls.qingting.fm/live/4518.m3u8
 http://live.xmcdn.com/live/634/64.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",浙江交通之声 FM93
 http://ls.qingting.fm/live/4522.m3u8
-#EXTINF:-1 tvg-id="浙江城市之声" tvg-logo="" group-title="07-Radio#大陆",浙江城市之声
+#EXTINF:-1 tvg-id="浙江城市之声" tvg-logo="https://live.fanmingming.com/radio/%E6%B5%99%E6%B1%9F%E5%9F%8E%E5%B8%82%E4%B9%8B%E5%A3%B0.png" group-title="07-Radio#大陆",浙江城市之声
 http://ali-m-l.cztv.com/channels/lantian/fm107/128k.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",浙江城市之声 (私家车107) FM107
 http://live.xmcdn.com/live/638/64.m3u8
@@ -1665,11 +1665,11 @@ http://ls.qingting.fm/live/2812.m3u8
 http://live.xmcdn.com/live/675/64.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",湖州综合广播 湖州之声 FM05
 http://ls.qingting.fm/live/2810.m3u8
-#EXTINF:-1 tvg-id="合肥故事广播" tvg-logo="" group-title="07-Radio#大陆",合肥故事广播
+#EXTINF:-1 tvg-id="合肥故事广播" tvg-logo="https://live.fanmingming.com/radio/%E5%90%88%E8%82%A5%E6%95%85%E4%BA%8B%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",合肥故事广播
 http://lhttp.qingting.fm/live/1961/64k.mp3
-#EXTINF:-1 tvg-id="安徽交通广播" tvg-logo="" group-title="07-Radio#大陆",安徽交通广播
+#EXTINF:-1 tvg-id="安徽交通广播" tvg-logo="https://live.fanmingming.com/radio/%E5%AE%89%E5%BE%BD%E4%BA%A4%E9%80%9A%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",安徽交通广播
 https://lhttp.qtfm.cn/live/1949/64k.mp3
-#EXTINF:-1 tvg-id="安徽卫视伴音" tvg-logo="" group-title="07-Radio#大陆",安徽卫视伴音
+#EXTINF:-1 tvg-id="安徽卫视伴音" tvg-logo="https://epg.112114.xyz/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="07-Radio#大陆",安徽卫视伴音
 https://piccpndali.v.myalicdn.com/audio/anhui_2.m3u8
 #EXTINF:-1 tvg-id="安徽小说评书广播" tvg-logo="" group-title="07-Radio#大陆",安徽小说评书广播
 http://satellitepull.cnr.cn/live/wxahxspsgb/playlist.m3u8
@@ -1691,11 +1691,11 @@ http://live.xmcdn.com/live/188/64.m3u8
 http://live.xmcdn.com/live/187/64.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",厦门经济交通广播
 http://ls.qingting.fm/live/1738.m3u8
-#EXTINF:-1 tvg-id="厦门综合广播" tvg-logo="" group-title="07-Radio#大陆",厦门综合广播
+#EXTINF:-1 tvg-id="厦门综合广播" tvg-logo="https://live.fanmingming.com/radio/%E5%8E%A6%E9%97%A8%E7%BB%BC%E5%90%88%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",厦门综合广播
 http://lhttp.qingting.fm/live/1737/64k.mp3
 #EXTINF:-1 tvg-id="泉州刺桐之声" tvg-logo="" group-title="07-Radio#大陆",泉州刺桐之声
 https://lhttp.qingting.fm/live/5022360/64k.mp3
-#EXTINF:-1 tvg-id="福州新闻广播" tvg-logo="" group-title="07-Radio#大陆",福州新闻广播
+#EXTINF:-1 tvg-id="福州新闻广播" tvg-logo="https://live.fanmingming.com/radio/%E7%A6%8F%E5%B7%9E%E6%96%B0%E9%97%BB%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",福州新闻广播
 http://lhttp.qingting.fm/live/5025/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",福建交通广播 FM100.7
 http://ls.qingting.fm/live/1733.m3u8
@@ -1713,7 +1713,7 @@ http://live.xmcdn.com/live/793/64.m3u8
 http://live.xmcdn.com/live/789/64.m3u8
 #EXTINF:-1 tvg-id="海峡之声广播电台" tvg-logo="" group-title="07-Radio#大陆",海峡之声广播电台
 http://ls.qingting.fm/live/1744.m3u8
-#EXTINF:-1 tvg-id="中国华艺广播公司 AM873" tvg-logo="" group-title="07-Radio#大陆",中国华艺广播公司 AM873
+#EXTINF:-1 tvg-id="中国华艺广播公司 AM873" tvg-logo="https://live.fanmingming.com/radio/%E4%B8%AD%E5%9B%BD%E5%8D%8E%E8%89%BA%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",中国华艺广播公司 AM873
 https://lhttp-hw.qtfm.cn/live/20500139/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",九江柴桑之声910
 http://ls.qingting.fm/live/2785094.m3u8
@@ -1721,11 +1721,11 @@ http://ls.qingting.fm/live/2785094.m3u8
 http://live.xmcdn.com/live/1305/64.m3u8
 #EXTINF:-1 tvg-id="安丘924(FM92.4)" tvg-logo="" group-title="07-Radio#大陆",安丘924(FM92.4)
 http://lhttp.qingting.fm/live/20212216/64k.mp3
-#EXTINF:-1 tvg-id="山东交通广播" tvg-logo="" group-title="07-Radio#大陆",山东交通广播
+#EXTINF:-1 tvg-id="山东交通广播" tvg-logo="https://live.fanmingming.com/radio/%E5%B1%B1%E4%B8%9C%E4%BA%A4%E9%80%9A%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",山东交通广播
 http://audiolive302.iqilu.com/sdradioJiaotong/sdradio05/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",山东体育广播 FM102.1
 http://live.xmcdn.com/live/805/64.m3u8
-#EXTINF:-1 tvg-id="山东卫视伴音" tvg-logo="" group-title="07-Radio#大陆",山东卫视伴音
+#EXTINF:-1 tvg-id="山东卫视伴音" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="07-Radio#大陆",山东卫视伴音
 https://piccpndali.v.myalicdn.com/audio/shandong_2.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",山东女主播电台 FM97.5
 http://ls.qingting.fm/live/60258.m3u8
@@ -1741,7 +1741,7 @@ http://ls.qingting.fm/live/60260.m3u8
 http://ls.qingting.fm/live/60198.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",山东经济广播 FM98.6
 http://live.xmcdn.com/live/797/64.m3u8
-#EXTINF:-1 tvg-id="山东音乐广播" tvg-logo="" group-title="07-Radio#大陆",山东音乐广播
+#EXTINF:-1 tvg-id="山东音乐广播" tvg-logo="https://live.fanmingming.com/radio/%E5%B1%B1%E4%B8%9C%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",山东音乐广播
 http://audiolive302.iqilu.com/sdradioYinyue/sdradio07/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",济南交通广播 FM103.1
 http://live.xmcdn.com/live/803/64.m3u8
@@ -1799,13 +1799,13 @@ http://live.xmcdn.com/live/816/64.m3u8
 http://ls.qingting.fm/live/33446.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",新乡交通广播 FM99.1
 http://ls.qingting.fm/live/1229.m3u8
-#EXTINF:-1 tvg-id="河南交通广播" tvg-logo="" group-title="07-Radio#大陆",河南交通广播
+#EXTINF:-1 tvg-id="河南交通广播" tvg-logo="https://live.fanmingming.com/radio/%E6%B2%B3%E5%8D%97%E4%BA%A4%E9%80%9A%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",河南交通广播
 https://stream.hndt.com/live/jiaotong/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",河南戏曲娱乐广播
 http://stream.hndt.com/live/yule/chunklist_w1631891218.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",河南戏曲娱乐广播
 http://stream.hndt.com/live/yule/playlist.m3u8
-#EXTINF:-1 tvg-id="河南戏曲广播" tvg-logo="" group-title="07-Radio#大陆",河南戏曲广播
+#EXTINF:-1 tvg-id="河南戏曲广播" tvg-logo="https://live.fanmingming.com/radio/%E6%B2%B3%E5%8D%97%E6%88%8F%E6%9B%B2%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",河南戏曲广播
 https://stream.hndt.com/live/yule/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",许昌交通广播 FM92.6
 http://ls.qingting.fm/live/3126629.m3u8
@@ -1835,9 +1835,9 @@ http://live.xmcdn.com/live/705/64.m3u8
 http://lhttp.qingting.fm/live/20198/64k.mp3
 #EXTINF:-1 tvg-id="武汉经典音乐广播" tvg-logo="" group-title="07-Radio#大陆",武汉经典音乐广播
 http://ls.qingting.fm/live/1297.m3u8
-#EXTINF:-1 tvg-id="湖北之声（调频版）（2）" tvg-logo="" group-title="07-Radio#大陆",湖北之声（调频版）（2）
+#EXTINF:-1 tvg-id="湖北之声（调频版）（2）" tvg-logo="https://live.fanmingming.com/radio/%E6%B9%96%E5%8C%97%E4%B9%8B%E5%A3%B0.png" group-title="07-Radio#大陆",湖北之声（调频版）（2）
 https://lhttp.qingting.fm/live/1303/64k.mp3
-#EXTINF:-1 tvg-id="湖北卫视伴音" tvg-logo="" group-title="07-Radio#大陆",湖北卫视伴音
+#EXTINF:-1 tvg-id="湖北卫视伴音" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="07-Radio#大陆",湖北卫视伴音
 https://piccpndali.v.myalicdn.com/audio/hubei_2.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",襄阳交通广播 FM89.0
 http://ls.qingting.fm/live/1307.m3u8
@@ -1847,7 +1847,7 @@ http://ls.qingting.fm/live/1308.m3u8
 http://ls.qingting.fm/live/88931.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",岳阳新闻综合广播
 http://ls.qingting.fm/live/88933.m3u8
-#EXTINF:-1 tvg-id="湖南金鹰之声" tvg-logo="" group-title="07-Radio#大陆",湖南金鹰之声
+#EXTINF:-1 tvg-id="湖南金鹰之声" tvg-logo="https://live.fanmingming.com/radio/%E9%87%91%E9%B9%B0955.png" group-title="07-Radio#大陆",湖南金鹰之声
 http://a.live.hnradio.com/jypd/radio120k_jypd.m3u8?auth_key=1588751199-0-0-e412c6c15ca2bf1ad6f0833c2bd73bb2
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",衡阳交通广播 FM101.8
 http://ls.qingting.fm/live/5079921.m3u8
@@ -1889,9 +1889,9 @@ http://ls.qingting.fm/live/470.m3u8
 http://ls.qingting.fm/live/468.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",广东南方生活广播 FM93.6
 http://live.xmcdn.com/live/249/64.m3u8
-#EXTINF:-1 tvg-id="广东南粤之声" tvg-logo="" group-title="07-Radio#大陆",广东南粤之声
+#EXTINF:-1 tvg-id="广东南粤之声" tvg-logo="https://live.fanmingming.com/radio/%E5%B9%BF%E4%B8%9C%E5%8D%97%E7%B2%A4%E4%B9%8B%E5%A3%B0.png" group-title="07-Radio#大陆",广东南粤之声
 https://lhttp.qtfm.cn/live/470/64k.mp3
-#EXTINF:-1 tvg-id="广东城市之声" tvg-logo="" group-title="07-Radio#大陆",广东城市之声
+#EXTINF:-1 tvg-id="广东城市之声" tvg-logo="https://live.fanmingming.com/radio/%E5%B9%BF%E4%B8%9C%E5%9F%8E%E5%B8%82%E4%B9%8B%E5%A3%B0.png" group-title="07-Radio#大陆",广东城市之声
 https://lhttp.qtfm.cn/live/469/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",广东城市之声SunFM爱车 FM103.6
 http://ls.qingting.fm/live/469.m3u8
@@ -1911,7 +1911,7 @@ http://live.xmcdn.com/live/252/64.m3u8
 http://ls.qingting.fm/live/1262.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",广东羊城交通广播 FM105.2
 http://live.xmcdn.com/live/248/64.m3u8
-#EXTINF:-1 tvg-id="广东股市广播" tvg-logo="" group-title="07-Radio#大陆",广东股市广播
+#EXTINF:-1 tvg-id="广东股市广播" tvg-logo="https://live.fanmingming.com/radio/%E5%B9%BF%E4%B8%9C%E8%82%A1%E5%B8%82%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",广东股市广播
 https://lhttp.qtfm.cn/live/4847/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",广东股市广播 FM95.3
 http://ls.qingting.fm/live/4847.m3u8
@@ -1939,9 +1939,9 @@ http://ls.qingting.fm/live/24173.m3u8
 http://ls.qingting.fm/live/1282.m3u8
 #EXTINF:-1 tvg-id="台山电台" tvg-logo="" group-title="07-Radio#大陆",台山电台
 https://lhttp-hw.qtfm.cn/live/5022062/64k.mp3
-#EXTINF:-1 tvg-id="深圳交通广播" tvg-logo="" group-title="07-Radio#大陆",深圳交通广播
+#EXTINF:-1 tvg-id="深圳交通广播" tvg-logo="https://live.fanmingming.com/radio/%E6%B7%B1%E5%9C%B3%E4%BA%A4%E9%80%9A%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",深圳交通广播
 http://lhttp.qingting.fm/live/1272/64k.mp3
-#EXTINF:-1 tvg-id="深圳交通广播" tvg-logo="" group-title="07-Radio#大陆",深圳交通广播
+#EXTINF:-1 tvg-id="深圳交通广播" tvg-logo="https://live.fanmingming.com/radio/%E6%B7%B1%E5%9C%B3%E4%BA%A4%E9%80%9A%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",深圳交通广播
 https://lhttp-hw.qtfm.cn/live/1272/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",深圳先锋898(新闻广播)
 http://live.xmcdn.com/live/262/64.m3u8
@@ -2043,13 +2043,13 @@ http://live.xmcdn.com/live/129/64.m3u8
 http://ls.qingting.fm/live/1502.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",重庆都市广播 FM93.8
 http://live.xmcdn.com/live/132/64.m3u8
-#EXTINF:-1 tvg-id="四川交通广播" tvg-logo="" group-title="07-Radio#大陆",四川交通广播
+#EXTINF:-1 tvg-id="四川交通广播" tvg-logo="https://live.fanmingming.com/radio/%E5%9B%9B%E5%B7%9D%E4%BA%A4%E9%80%9A%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",四川交通广播
 https://lhttp.qtfm.cn/live/4886/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",四川交通广播 FM101.7
 http://live.xmcdn.com/live/752/64.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",四川交通广播 FM101.7
 http://ls.qingting.fm/live/4886.m3u8
-#EXTINF:-1 tvg-id="四川卫视伴音" tvg-logo="" group-title="07-Radio#大陆",四川卫视伴音
+#EXTINF:-1 tvg-id="四川卫视伴音" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="07-Radio#大陆",四川卫视伴音
 https://piccpndali.v.myalicdn.com/audio/sichuan_2.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",四川城市之音 CityFM FM102.6
 http://ls.qingting.fm/live/1111.m3u8
@@ -2057,7 +2057,7 @@ http://ls.qingting.fm/live/1111.m3u8
 http://live.xmcdn.com/live/755/64.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",四川文艺广播 快乐900 FM90.0
 http://live.xmcdn.com/live/1641/64.m3u8
-#EXTINF:-1 tvg-id="四川新闻广播" tvg-logo="" group-title="07-Radio#大陆",四川新闻广播
+#EXTINF:-1 tvg-id="四川新闻广播" tvg-logo="https://live.fanmingming.com/radio/%E5%9B%9B%E5%B7%9D%E4%B9%8B%E5%A3%B0.png" group-title="07-Radio#大陆",四川新闻广播
 https://lhttp.qtfm.cn/live/4906/64k.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="07-Radio#大陆",四川新闻综合广播 FM98.1
 http://ls.qingting.fm/live/4906.m3u8
@@ -2213,7 +2213,7 @@ http://ls.qingting.fm/live/1903.m3u8
 https://lhttp.qtfm.cn/live/15318569/64k.mp3
 #EXTINF:-1 tvg-id="Canton News Radio China" tvg-logo="" group-title="07-Radio#大陆",Canton News Radio China
 http://ls.qingting.fm/live/4848.m3u8
-#EXTINF:-1 tvg-id="China Plus" tvg-logo="" group-title="07-Radio#大陆",China Plus
+#EXTINF:-1 tvg-id="China Plus" tvg-logo="https://live.fanmingming.com/radio/chinaplusradio.png" group-title="07-Radio#大陆",China Plus
 https://sk.cri.cn/am846.m3u8
 #EXTINF:-1 tvg-id="Chinese Music World" tvg-logo="" group-title="07-Radio#大陆",Chinese Music World
 http://radio.chinesemusicworld.com/chinesemusic.ogg
@@ -2239,7 +2239,7 @@ https://replaynewszh.ice.infomaniak.ch/replaynewszh-128.mp3
 https://stream.zeno.fm/epio7gie1y7uv
 #EXTINF:-1 tvg-id="健康广播" tvg-logo="" group-title="07-Radio#大陆",健康广播
 https://lhttp-hw.qtfm.cn/live/20470/64k.mp3
-#EXTINF:-1 tvg-id="南方生活广播" tvg-logo="" group-title="07-Radio#大陆",南方生活广播
+#EXTINF:-1 tvg-id="南方生活广播" tvg-logo="https://live.fanmingming.com/radio/%E5%8D%97%E6%96%B9%E7%94%9F%E6%B4%BB%E5%B9%BF%E6%92%AD.png" group-title="07-Radio#大陆",南方生活广播
 https://lhttp.qtfm.cn/live/468/64k.mp3
 #EXTINF:-1 tvg-id="听·越剧" tvg-logo="" group-title="07-Radio#大陆",听·越剧
 https://lhttp.qtfm.cn/live/20500178/64k.mp3
