@@ -487,11 +487,11 @@ http://192.168.0.30:8935/c/ebc/master.m3u8
 http://192.168.0.30:8935/c/ftv/master.m3u8
 #EXTINF:-1 tvg-id="SETN" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/%E4%B8%89%E7%AB%8B%E6%96%B0%E9%97%BB.png" group-title="09#YouTube直播",三立新闻网（YT）
 http://192.168.0.30:8935/c/setnweb/master.m3u8
-#EXTINF:-1 tvg-id="SETEnt" tvg-logo="" group-title="09#YouTube直播",三立娱乐星闻（YT）
+#EXTINF:-1 tvg-id="SETEnt" tvg-logo="" group-title="09#YouTube直播",三立娱乐星闻（YT）＊
 http://192.168.0.30:8935/c/setent/master.m3u8
 #EXTINF:-1 tvg-id="MNews" tvg-logo="" group-title="09#YouTube直播",镜新闻（YT）
 http://192.168.0.30:8935/c/mnews/master.m3u8
-#EXTINF:-1 tvg-id="Baishatun" tvg-logo="" group-title="09#YouTube直播",白沙屯妈祖
+#EXTINF:-1 tvg-id="Baishatun" tvg-logo="" group-title="09#YouTube直播",白沙屯妈祖＊
 http://192.168.0.30:8935/c/baishatun/master.m3u8
 #EXTINF:-1 tvg-id="Ctsvariety" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/%E5%8D%8E%E8%A7%86.png" group-title="09#YouTube直播",华视综艺（YT）
 http://192.168.0.30:8935/c/ctsvariety/master.m3u8
@@ -525,32 +525,30 @@ http://192.168.0.30:8935/c/cctvdianshiju/master.m3u8
 http://192.168.0.30:8935/c/tvbssitroom/master.m3u8
 #EXTINF:-1 tvg-id="PhoenixTV" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86.png" group-title="09#YouTube直播",凤凰卫视（YT）
 http://192.168.0.30:8935/c/phoenix/master.m3u8
-#EXTINF:-1 tvg-id="HOYNews" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/HOY%E8%B5%84%E8%AE%AF%E5%8F%B0.png" group-title="09#YouTube直播",HOY有线新闻（YT）
+#EXTINF:-1 tvg-id="HOYNews" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/HOY%E8%B5%84%E8%AE%AF%E5%8F%B0.png" group-title="09#YouTube直播",HOY有线新闻（YT）＊
 http://192.168.0.30:8935/c/hoy/master.m3u8
-#EXTINF:-1 tvg-id="TMHK" tvg-logo="" group-title="09#YouTube直播",TMHK新闻
+#EXTINF:-1 tvg-id="TMHK" tvg-logo="" group-title="09#YouTube直播",TMHK新闻＊
 http://192.168.0.30:8935/c/tmhk/master.m3u8
-#EXTINF:-1 tvg-id="HK01" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/HK01_Logo.svg/330px-HK01_Logo.svg.png" group-title="09#YouTube直播",香港01
+#EXTINF:-1 tvg-id="HK01" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/HK01_Logo.svg/330px-HK01_Logo.svg.png" group-title="09#YouTube直播",香港01＊
 http://192.168.0.30:8935/c/hk01/master.m3u8
-#EXTINF:-1 tvg-id="SingTao" tvg-logo="" group-title="09#YouTube直播",星岛头条
+#EXTINF:-1 tvg-id="SingTao" tvg-logo="" group-title="09#YouTube直播",星岛头条＊
 http://192.168.0.30:8935/c/singtao/master.m3u8
 #EXTINF:-1 tvg-id="CCTV4" tvg-logo="https://i.imgur.com/tWt4Wou.png" group-title="09#YouTube直播",CCTV中文国际（YT）
 http://192.168.0.30:8935/c/cctv4/master.m3u8
 #EXTINF:-1 tvg-id="Cctv4Us" tvg-logo="https://i.imgur.com/gBbLyqh.png" group-title="09#YouTube直播",CCTV中文国际（美洲）（YT）
 http://192.168.0.30:8935/c/cctv4us/master.m3u8
-#EXTINF:-1 tvg-id="NZChinese" tvg-logo="" group-title="09#YouTube直播",新西兰中文国际频道
+#EXTINF:-1 tvg-id="NZChinese" tvg-logo="" group-title="09#YouTube直播",新西兰中文国际频道＊
 http://192.168.0.30:8935/c/nzchinese/master.m3u8
 #EXTINF:-1 tvg-id="CNN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cnn-us.png" group-title="09#YouTube直播",CNN（YT）
 http://192.168.0.30:8935/c/cnn/master.m3u8
-#EXTINF:-1 tvg-id="AP" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Associated_Press_logo_2012.svg/330px-Associated_Press_logo_2012.svg.png" group-title="09#YouTube直播",美联社（YT）
+#EXTINF:-1 tvg-id="AP" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Associated_Press_logo_2012.svg/330px-Associated_Press_logo_2012.svg.png" group-title="09#YouTube直播",美联社（YT）＊
 http://192.168.0.30:8935/c/ap/master.m3u8
 #EXTINF:-1 tvg-id="ABCNews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/abc-news-us.png" group-title="09#YouTube直播",ABC News（YT）
 http://192.168.0.30:8935/c/abc/master.m3u8
-#EXTINF:-1 tvg-id="CBCNews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/cbc-news-network-ca.png" group-title="09#YouTube直播",CBC News（YT）
+#EXTINF:-1 tvg-id="CBCNews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/cbc-news-network-ca.png" group-title="09#YouTube直播",CBC News（YT）＊
 http://192.168.0.30:8935/c/cbc/master.m3u8
 #EXTINF:-1 tvg-id="LiveNOWFOX" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/live-now-fox-us.png" group-title="09#YouTube直播",LiveNOW FOX（YT）
 http://192.168.0.30:8935/c/livenowfox/master.m3u8
-#EXTINF:-1 tvg-id="CBSNews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cbs-news-us.png" group-title="09#YouTube直播",CBS News（YT）
-http://192.168.0.30:8935/c/cbsnews/master.m3u8
 #EXTINF:-1 tvg-id="Aljazeera" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/aljazeera-uk.png" group-title="09#YouTube直播",Al Jazeera English（YT）
 http://192.168.0.30:8935/c/aljazeera/master.m3u8
 #EXTINF:-1 tvg-id="Skynews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-news-uk.png" group-title="09#YouTube直播",Sky News（YT）
@@ -585,7 +583,7 @@ http://192.168.0.30:8935/c/gma/master.m3u8
 http://192.168.0.30:8935/c/abscbn/master.m3u8
 #EXTINF:-1 tvg-id="UNTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/philippines/untv-ph.png" group-title="09#YouTube直播",UNTV（YT）
 http://192.168.0.30:8935/c/untv/master.m3u8
-#EXTINF:-1 tvg-id="NET25" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/philippines/net25-ph.png" group-title="09#YouTube直播",NET25（YT）
+#EXTINF:-1 tvg-id="NET25" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/philippines/net25-ph.png" group-title="09#YouTube直播",NET25（YT）＊
 http://192.168.0.30:8935/c/net25/master.m3u8
 #EXTINF:-1 tvg-id="Cnainsider" tvg-logo="" group-title="09#YouTube直播",CNA Insider（YT）
 http://192.168.0.30:8935/c/cnainsider/master.m3u8
@@ -601,8 +599,6 @@ http://192.168.0.30:8935/c/tbsnews/master.m3u8
 http://192.168.0.30:8935/c/fnnnews/master.m3u8
 #EXTINF:-1 tvg-id="Weathernews" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Weathernews_logo.svg/330px-Weathernews_logo.svg.png" group-title="09#YouTube直播",天气新闻（YT）
 http://192.168.0.30:8935/c/weathernews/master.m3u8
-#EXTINF:-1 tvg-id="Weatherquake" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Weathernews_logo.svg/330px-Weathernews_logo.svg.png" group-title="09#YouTube直播",天气新闻地震速报（YT）
-http://192.168.0.30:8935/c/weatherquake/master.m3u8
 #EXTINF:-1 tvg-id="Abckansai" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Ktv_logo.svg/330px-Ktv_logo.svg.png" group-title="09#YouTube直播",关西新闻24（YT）
 http://192.168.0.30:8935/c/abckansai/master.m3u8
 #EXTINF:-1 tvg-id="Ytn" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/YTN_logo_2014.svg/330px-YTN_logo_2014.svg.png" group-title="09#YouTube直播",YTN（YT）
@@ -633,6 +629,20 @@ http://192.168.0.30:8935/c/hotspanish/master.m3u8
 http://192.168.0.30:8935/c/alofoque/master.m3u8
 #EXTINF:-1 tvg-id="Ultimate Nature" tvg-logo="" group-title="09#YouTube直播",Ultimate Nature
 http://192.168.0.30:8935/c/ultnat2/master.m3u8
+#EXTINF:-1 tvg-id="ETtoday" tvg-logo="" group-title="09#YouTube直播",ETtoday新闻云＊
+http://192.168.0.30:8935/c/ettoday/master.m3u8
+#EXTINF:-1 tvg-id="Reuters" tvg-logo="" group-title="09#YouTube直播",路透社＊
+http://192.168.0.30:8935/c/reuters/master.m3u8
+#EXTINF:-1 tvg-id="CNBC" tvg-logo="" group-title="09#YouTube直播",CNBC＊
+http://192.168.0.30:8935/c/cnbc/master.m3u8
+#EXTINF:-1 tvg-id="GuanZhang" tvg-logo="" group-title="09#YouTube直播",馆长恶名昭彰＊
+http://192.168.0.30:8935/c/guanzhang/master.m3u8
+#EXTINF:-1 tvg-id="UFC" tvg-logo="" group-title="09#YouTube直播",UFC＊
+http://192.168.0.30:8935/c/ufc/master.m3u8
+#EXTINF:-1 tvg-id="NBA" tvg-logo="" group-title="09#YouTube直播",NBA＊
+http://192.168.0.30:8935/c/nba/master.m3u8
+#EXTINF:-1 tvg-id="Tvtokyobiz" tvg-logo="" group-title="09#YouTube直播",东京台BIZ＊
+http://192.168.0.30:8935/c/tvtokyobiz/master.m3u8
 #EXTINF:-1 tvg-id="Africam01" tvg-logo="" group-title="10#YouTube动物",Africam·Angama Amboseli
 http://192.168.0.30:8935/c/af01/master.m3u8
 #EXTINF:-1 tvg-id="Africam02" tvg-logo="" group-title="10#YouTube动物",Africam·Tortilis·Amboseli
@@ -789,16 +799,12 @@ http://192.168.0.30:8935/c/an27/master.m3u8
 http://192.168.0.30:8935/c/an28/master.m3u8
 #EXTINF:-1 tvg-id="EarthCam01" tvg-logo="" group-title="11#YouTube风景",EarthCam·耶路撒冷西墙
 http://192.168.0.30:8935/c/ec01/master.m3u8
-#EXTINF:-1 tvg-id="EarthCam02" tvg-logo="" group-title="11#YouTube风景",EarthCam·洛杉矶港
-http://192.168.0.30:8935/c/ec02/master.m3u8
 #EXTINF:-1 tvg-id="EarthCam03" tvg-logo="" group-title="11#YouTube风景",EarthCam·Anglins码头
 http://192.168.0.30:8935/c/ec03/master.m3u8
 #EXTINF:-1 tvg-id="EarthCam04" tvg-logo="" group-title="11#YouTube风景",EarthCam·纽约先驱广场
 http://192.168.0.30:8935/c/ec04/master.m3u8
 #EXTINF:-1 tvg-id="EarthCam05" tvg-logo="" group-title="11#YouTube风景",EarthCam·Wildwood海滩
 http://192.168.0.30:8935/c/ec05/master.m3u8
-#EXTINF:-1 tvg-id="EarthCam06" tvg-logo="" group-title="11#YouTube风景",EarthCam·林肯港
-http://192.168.0.30:8935/c/ec06/master.m3u8
 #EXTINF:-1 tvg-id="EarthCam07" tvg-logo="" group-title="11#YouTube风景",EarthCam·水牛纪念碑
 http://192.168.0.30:8935/c/ec07/master.m3u8
 #EXTINF:-1 tvg-id="EarthCam08" tvg-logo="" group-title="11#YouTube风景",EarthCam·芝加哥观景台
@@ -943,7 +949,7 @@ http://192.168.0.30:8935/c/sc33/master.m3u8
 http://192.168.0.30:8935/c/sc34/master.m3u8
 #EXTINF:-1 tvg-id="Scenery35" tvg-logo="" group-title="11#YouTube风景",Café del Mar·伊比萨
 http://192.168.0.30:8935/c/sc35/master.m3u8
-#EXTINF:-1 tvg-id="CoinPusher" tvg-logo="" group-title="11#YouTube风景",Coin Pusher
+#EXTINF:-1 tvg-id="CoinPusher" tvg-logo="" group-title="11#YouTube风景",Coin Pusher＊
 http://192.168.0.30:8935/c/coinpusher/master.m3u8
 #EXTINF:-1 tvg-id="MagicClub" tvg-logo="" group-title="12#YouTube音乐",Magic Club
 http://192.168.0.30:8935/c/magicclub/master.m3u8
