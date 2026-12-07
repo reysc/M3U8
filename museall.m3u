@@ -335,6 +335,8 @@ https://live.ntdtv.com/mllive860/playlist.m3u8
 https://live.ntdtv.com/cwlive220/playlist.m3u8
 #EXTINF:-1 tvg-id="NTDTV.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/NTD_Logo_with_symbol.svg/960px-NTD_Logo_with_symbol.svg.png" group-title="04#华语",XTR美东台
 https://ntd02.akamaized.net/HD-NY/index.m3u8
+#EXTINF:-1 tvg-id="NTDTV.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/NTD_Logo_with_symbol.svg/960px-NTD_Logo_with_symbol.svg.png" group-title="04#华语",XTR美东台
+https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8
 #EXTINF:-1 tvg-id="NTDTV.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/NTD_Logo_with_symbol.svg/960px-NTD_Logo_with_symbol.svg.png" group-title="04#华语",XTR美西台
 https://live.ntdtv.com/uwlive990/playlist.m3u8
 #EXTINF:-1 tvg-id="ETTVAmerica.us" tvg-logo="https://i.imgur.com/XRk0QVA.png" group-title="04#华语",东森美洲
@@ -389,8 +391,6 @@ http://cdn6.123.rr.kg/163189/fhzx
 https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
 #EXTINF:-1 tvg-id="台视HD" tvg-logo="https://img.freetv.us.ci/%E5%8F%B0%E8%A7%86.png" group-title="04#华语",台视
 http://91.226.96.110:5555/TTV/index.m3u8
-#EXTINF:-1 tvg-id="新唐人" tvg-logo="https://img.freetv.us.ci/%E6%96%B0%E5%94%90%E4%BA%BA.png" group-title="04#华语",新唐人
-https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8
 #EXTINF:-1 tvg-id="无线新闻台" tvg-logo="https://img.freetv.us.ci/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png" group-title="04#华语",无线新闻台
 http://cc.123.rr.kg/163189/wxxw
 #EXTINF:-1 tvg-id="无线新闻台2" tvg-logo="https://img.freetv.us.ci/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png" group-title="04#华语",无线新闻台
@@ -1377,6 +1377,8 @@ https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u
 https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
 #EXTINF:-1 tvg-id="EBSPlus1.kr" tvg-logo="https://i.imgur.com/aCeuhon.png" group-title="13#外语",EBS+ 1
 http://ebsonairios.ebs.co.kr/plus1tablet500k/tablet500k/plus1tablet500k.index.m3u8
+#EXTINF:-1 tvg-id="EBSPlus1.kr" tvg-logo="https://i.imgur.com/aCeuhon.png" group-title="13#外语",EBS+ 1
+http://ebsonairios.ebs.co.kr/plus1tablet500k/tablet500k/PLAYLIST.m3u8
 #EXTINF:-1 tvg-id="EBSKids.kr" tvg-logo="https://i.imgur.com/62oo8Bx.png" group-title="13#外语",EBS 키즈
 http://ebsonairios.ebs.co.kr/ebsutablet500k/_definst_/tablet500k/chunklist_w1965791004.m3u8?zshijd
 #EXTINF:-1 tvg-id="EBSKids.kr" tvg-logo="https://i.imgur.com/62oo8Bx.png" group-title="13#外语",EBS 키즈
@@ -1537,6 +1539,8 @@ http://video.oct.dc.gov/out/u/15_12.m3u8
 http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
 #EXTINF:-1 tvg-id="NewsmaxTV.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Newsmax_logo.svg/960px-Newsmax_logo.svg.png" group-title="13#外语",美国Newsmax TV
 https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
+#EXTINF:-1 tvg-id="NewsmaxTV.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Newsmax_logo.svg/960px-Newsmax_logo.svg.png" group-title="13#外语",美国Newsmax TV
+https://nmxlive.akamaized.net/hls/live/529965/Live_1/1.m3u8
 #EXTINF:-1 tvg-id="30ASidewalks.us" tvg-logo="https://i.imgur.com/HSdwqZN.png" group-title="13#外语",美国SIDEWALKS HD娱乐频道
 http://30a-tv.com/sidewalks.m3u8
 #EXTINF:-1 tvg-id="美国VTV Channel 6 Colorado" tvg-logo="" group-title="13#外语",美国VTV Channel 6 Colorado
@@ -1629,8 +1633,6 @@ http://ebsonairios.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
 http://ebsonairios.ebs.co.kr/ebs2tablet500k/tablet500k/ebs2tablet500k.index.m3u8
 #EXTINF:-1 tvg-id="韩·EBSe" tvg-logo="https://img.freetv.us.ci/EBSe.png" group-title="13#外语",EBS English
 http://ebsonairios.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
-#EXTINF:-1 tvg-id="韩国EBS+1" tvg-logo="https://img.freetv.us.ci/EBS%2B1.png" group-title="13#外语",EBS Plus 1
-http://ebsonairios.ebs.co.kr/plus1tablet500k/tablet500k/PLAYLIST.m3u8
 #EXTINF:-1 tvg-id="Euronews" tvg-logo="" group-title="13#外语",Euronews
 https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
 #EXTINF:-1 tvg-id="🇺🇸美国Fox weather" tvg-logo="https://img.freetv.us.ci/FOXWeather.png" group-title="13#外语",Fox Weather
@@ -1643,8 +1645,6 @@ https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f
 https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/live-audio_1=96000-video=2499968.m3u8
 #EXTINF:-1 tvg-id="History Hit" tvg-logo="" group-title="13#外语",History Hit
 https://lds-timeline-rakuten.amagi.tv/1080p-cc/index.m3u8
-#EXTINF:-1 tvg-id="Newsmax 2" tvg-logo="" group-title="13#外语",Newsmax 2
-https://nmxlive.akamaized.net/hls/live/529965/Live_1/1.m3u8
 #EXTINF:-1 tvg-id="RT News" tvg-logo="https://img.freetv.us.ci/RTNews.png" group-title="13#外语",RT News
 https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
 #EXTINF:-1 tvg-id="Sky News" tvg-logo="https://img.freetv.us.ci/Skynews.png" group-title="13#外语",Sky News
@@ -1669,8 +1669,6 @@ https://d2zyqoz1zsj2mq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://live-hls-apps-aje-fa.getaj.net/AJE/03.m3u8
 #EXTINF:-1 tvg-id="Astro欢喜台" tvg-logo="" group-title="13#外语",Astro欢喜台
 https://d36mjsewab9au9.cloudfront.net/l/cPwz7hKFT9hAJwjh6M0xsRo3ZyBTPasXwHb8F7Ib7tHZEqwbqN8nOdUx-9uKl6ng/index.m3u8
-#EXTINF:-1 tvg-id="EBS Kids" tvg-logo="" group-title="13#外语",EBS Kids
-http://ebsonairios.ebs.co.kr/ebsutablet500k/_definst_/tablet500k/chunklist_w1965791004.m3u8?zshij
 #EXTINF:-1 tvg-id="HISTORY" tvg-logo="" group-title="13#外语",HISTORY
 http://37.27.111.214:8080/live/27/hls.m3u8
 #EXTINF:-1 tvg-id="泰国 ASTV News 1" tvg-logo="" group-title="13#外语",泰国 ASTV News 1
