@@ -57,6 +57,14 @@ http://218.1.186.106:9988/rtp/233.18.204.33:5140
 http://218.1.145.110:30100/rtp/233.18.204.81:5140
 #EXTINF:-1 tvg-id="CCTV15.cn" tvg-logo="" group-title="01#央视",CCTV-15
 http://218.1.186.106:9988/rtp/233.18.204.34:5140
+#EXTINF:-1 tvg-id="CCTV16.cn" tvg-logo="" group-title="01#央视",CCTV-16
+http://218.1.145.110:30100/rtp/233.18.204.215:5140
+#EXTINF:-1 tvg-id="CCTV16.cn" tvg-logo="" group-title="01#央视",CCTV-16
+http://218.1.145.110:30100/rtp/233.18.204.82:5140
+#EXTINF:-1 tvg-id="CCTV17.cn" tvg-logo="" group-title="01#央视",CCTV-17
+http://218.1.186.106:9988/rtp/233.18.204.83:5140
+#EXTINF:-1 tvg-id="CCTV17.cn" tvg-logo="" group-title="01#央视",CCTV-17
+http://218.1.145.110:30100/rtp/233.18.204.83:5140
 #EXTINF:-1 tvg-id="CCTVNostalgiaTheater.cn" tvg-logo="https://i.imgur.com/TVs9PBc.png" group-title="01#央视",怀旧剧场
 http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVWorldGeography.cn" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="01#央视",世界地理
