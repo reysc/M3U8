@@ -1,18 +1,62 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/reysc/M3U8/master/epg-all.xml"
+#EXTINF:-1 tvg-id="CCTV2.cn" tvg-logo="" group-title="01#央视",CCTV-2
+http://218.1.145.110:30100/rtp/233.18.204.68:5140
+#EXTINF:-1 tvg-id="CCTV2.cn" tvg-logo="" group-title="01#央视",CCTV-2
+http://218.1.145.110:30100/rtp/233.18.204.21:5140
+#EXTINF:-1 tvg-id="CCTV3.cn" tvg-logo="" group-title="01#央视",CCTV-3
+http://218.1.145.110:30100/rtp/233.18.204.69:5140
+#EXTINF:-1 tvg-id="CCTV3.cn" tvg-logo="" group-title="01#央视",CCTV-3
+http://218.1.186.106:9988/rtp/233.18.204.22:5140
+#EXTINF:-1 tvg-id="CCTV4Asia.cn" tvg-logo="" group-title="01#央视",CCTV-4 Asia
+http://218.1.145.110:30100/rtp/233.18.204.70:5140
+#EXTINF:-1 tvg-id="CCTV4Asia.cn" tvg-logo="" group-title="01#央视",CCTV-4 Asia
+http://218.1.186.106:9988/rtp/233.18.204.70:5140
 #EXTINF:-1 tvg-id="CCTV4America.cn" tvg-logo="https://i.imgur.com/gBbLyqh.png" group-title="01#央视",CCTV-4 America
 https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
 #EXTINF:-1 tvg-id="CCTV4Europe.cn" tvg-logo="https://i.imgur.com/HGLFdfk.png" group-title="01#央视",CCTV-4 Europe
 https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV4Europe.cn" tvg-logo="https://i.imgur.com/HGLFdfk.png" group-title="01#央视",CCTV-4 Europe
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV5.cn" tvg-logo="" group-title="01#央视",CCTV-5
+http://218.1.145.110:30100/rtp/233.18.204.71:5140
+#EXTINF:-1 tvg-id="CCTV5.cn" tvg-logo="" group-title="01#央视",CCTV-5
+http://218.1.186.106:9988/rtp/233.18.204.71:5140
 #EXTINF:-1 tvg-id="CCTV-5+" tvg-logo="" group-title="01#央视",CCTV-5+
 http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn" tvg-logo="https://i.imgur.com/rFiaef7.png" group-title="01#央视",CCTV-6
 http://69.30.245.50/live/cctv6.m3u8
+#EXTINF:-1 tvg-id="CCTV7.cn" tvg-logo="" group-title="01#央视",CCTV-7
+http://218.1.145.110:30100/rtp/233.18.204.73:5140
+#EXTINF:-1 tvg-id="CCTV7.cn" tvg-logo="" group-title="01#央视",CCTV-7
+http://218.1.186.106:9988/rtp/233.18.204.26:5140
+#EXTINF:-1 tvg-id="CCTV8.cn" tvg-logo="" group-title="01#央视",CCTV-8
+http://218.1.145.110:30100/rtp/233.18.204.74:5140
+#EXTINF:-1 tvg-id="CCTV8.cn" tvg-logo="" group-title="01#央视",CCTV-8
+http://218.1.145.110:30100/rtp/233.18.204.27:5140
+#EXTINF:-1 tvg-id="CCTV9.cn" tvg-logo="" group-title="01#央视",CCTV-9
+http://218.1.186.106:9988/rtp/233.18.204.40:5140
+#EXTINF:-1 tvg-id="CCTV9.cn" tvg-logo="" group-title="01#央视",CCTV-9
+http://218.1.145.110:30100/rtp/233.18.204.40:5140
 #EXTINF:-1 tvg-id="CCTV10.cn" tvg-logo="https://i.imgur.com/sSSO7UD.png" group-title="01#央视",CCTV-10
 https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
+#EXTINF:-1 tvg-id="CCTV11.cn" tvg-logo="" group-title="01#央视",CCTV-11
+http://218.1.186.106:9988/rtp/233.18.204.77:5140
+#EXTINF:-1 tvg-id="CCTV11.cn" tvg-logo="" group-title="01#央视",CCTV-11
+http://218.1.145.110:30100/rtp/233.18.204.77:5140
+#EXTINF:-1 tvg-id="CCTV12.cn" tvg-logo="" group-title="01#央视",CCTV-12
+http://218.1.186.106:9988/rtp/233.18.204.78:5140
+#EXTINF:-1 tvg-id="CCTV12.cn" tvg-logo="" group-title="01#央视",CCTV-12
+http://218.1.186.106:9988/rtp/233.18.204.31:5140
 #EXTINF:-1 tvg-id="CCTV13.cn" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="01#央视",CCTV-13
 http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
+#EXTINF:-1 tvg-id="CCTV14.cn" tvg-logo="" group-title="01#央视",CCTV-14
+http://218.1.186.106:9988/rtp/233.18.204.80:5140
+#EXTINF:-1 tvg-id="CCTV14.cn" tvg-logo="" group-title="01#央视",CCTV-14
+http://218.1.186.106:9988/rtp/233.18.204.33:5140
+#EXTINF:-1 tvg-id="CCTV15.cn" tvg-logo="" group-title="01#央视",CCTV-15
+http://218.1.145.110:30100/rtp/233.18.204.81:5140
+#EXTINF:-1 tvg-id="CCTV15.cn" tvg-logo="" group-title="01#央视",CCTV-15
+http://218.1.186.106:9988/rtp/233.18.204.34:5140
 #EXTINF:-1 tvg-id="CCTVNostalgiaTheater.cn" tvg-logo="https://i.imgur.com/TVs9PBc.png" group-title="01#央视",怀旧剧场
 http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVWorldGeography.cn" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="01#央视",世界地理
@@ -43,6 +87,10 @@ https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIy
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476914.m3u8
 #EXTINF:-1 tvg-id="贵州卫视" tvg-logo="" group-title="02#卫视",贵州卫视
 https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
+#EXTINF:-1 tvg-id="GuizhouTV.cn" tvg-logo="" group-title="02#卫视",贵州卫视
+http://218.1.186.106:9988/rtp/233.18.204.144:5140
+#EXTINF:-1 tvg-id="GuizhouTV.cn" tvg-logo="" group-title="02#卫视",贵州卫视
+http://218.1.145.110:30100/rtp/233.18.204.144:5140
 #EXTINF:-1 tvg-id="HebeiTV.cn" tvg-logo="https://epg.112114.xyz/logo/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="02#卫视",河北卫视
 https://event.pull.hebtv.com/live/live101.m3u8
 #EXTINF:-1 tvg-id="HebeiTV.cn" tvg-logo="https://epg.112114.xyz/logo/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="02#卫视",河北卫视
@@ -111,6 +159,60 @@ http://120.76.248.139/live/bfgd/4200000473.m3u8
 http://120.76.248.139/live/bfgd/4200000122.m3u8
 #EXTINF:-1 tvg-id="陕西卫视" tvg-logo="https://live.fanmingming.cn/tv/陕西卫视.png" group-title="02#卫视",陕西卫视
 http://stream.snrtv.com/sxbc-star-gpFIU9.m3u8
+#EXTINF:-1 tvg-id="SichuanSatelliteTV.cn" tvg-logo="" group-title="02#卫视",四川卫视
+http://218.1.145.110:30100/rtp/233.18.204.225:5140
+#EXTINF:-1 tvg-id="ShandongSatelliteTV.cn" tvg-logo="" group-title="02#卫视",山东卫视
+http://218.1.145.110:30100/rtp/233.18.204.228:5140
+#EXTINF:-1 tvg-id="ShandongSatelliteTV.cn" tvg-logo="" group-title="02#卫视",山东卫视
+http://218.1.145.110:30100/rtp/233.18.204.91:5140
+#EXTINF:-1 tvg-id="新疆卫视" tvg-logo="" group-title="02#卫视",新疆卫视
+http://218.1.186.106:9988/rtp/233.18.204.147:5140
+#EXTINF:-1 tvg-id="LiaoningTV.cn" tvg-logo="" group-title="02#卫视",辽宁卫视
+http://218.1.186.106:9988/rtp/233.18.204.96:5140
+#EXTINF:-1 tvg-id="LiaoningTV.cn" tvg-logo="" group-title="02#卫视",辽宁卫视
+http://218.1.145.110:30100/rtp/233.18.204.96:5140
+#EXTINF:-1 tvg-id="YunnanSatelliteTV.cn" tvg-logo="" group-title="02#卫视",云南卫视
+http://218.1.186.106:9988/rtp/233.18.204.136:5140
+#EXTINF:-1 tvg-id="YunnanSatelliteTV.cn" tvg-logo="" group-title="02#卫视",云南卫视
+http://218.1.145.110:30100/rtp/233.18.204.136:5140
+#EXTINF:-1 tvg-id="BeijingSatelliteTV.cn" tvg-logo="" group-title="02#卫视",北京卫视
+http://218.1.145.110:30100/rtp/233.18.204.87:5140
+#EXTINF:-1 tvg-id="GuangxiTV.cn" tvg-logo="" group-title="02#卫视",广西卫视
+http://218.1.186.106:9988/rtp/233.18.204.123:5140
+#EXTINF:-1 tvg-id="GuangxiTV.cn" tvg-logo="" group-title="02#卫视",广西卫视
+http://218.1.145.110:30100/rtp/233.18.204.123:5140
+#EXTINF:-1 tvg-id="HubeiSatelliteTV.cn" tvg-logo="" group-title="02#卫视",湖北卫视
+http://218.1.145.110:30100/rtp/233.18.204.92:5140
+#EXTINF:-1 tvg-id="HubeiSatelliteTV.cn" tvg-logo="" group-title="02#卫视",湖北卫视
+http://218.1.186.106:9988/rtp/233.18.204.142:5140
+#EXTINF:-1 tvg-id="TianjinTV.cn" tvg-logo="" group-title="02#卫视",天津卫视
+http://218.1.186.106:9988/rtp/233.18.204.97:5140
+#EXTINF:-1 tvg-id="TianjinTV.cn" tvg-logo="" group-title="02#卫视",天津卫视
+http://218.1.145.110:30100/rtp/233.18.204.129:5140
+#EXTINF:-1 tvg-id="HenanTVSatellite.cn" tvg-logo="" group-title="02#卫视",河南卫视
+http://218.1.145.110:30100/rtp/233.18.204.145:5140
+#EXTINF:-1 tvg-id="FujianSoutheastTV.cn" tvg-logo="" group-title="02#卫视",东南卫视
+http://218.1.145.110:30100/rtp/233.18.204.94:5140
+#EXTINF:-1 tvg-id="FujianSoutheastTV.cn" tvg-logo="" group-title="02#卫视",东南卫视
+http://218.1.186.106:9988/rtp/233.18.204.94:5140
+#EXTINF:-1 tvg-id="FujianSoutheastTV.cn" tvg-logo="" group-title="02#卫视",东南卫视
+http://218.1.186.106:9988/rtp/233.18.204.128:5140
+#EXTINF:-1 tvg-id="BingtuanSatelliteTV.cn" tvg-logo="" group-title="02#卫视",兵团卫视
+http://218.1.145.110:30100/rtp/233.18.204.221:5140
+#EXTINF:-1 tvg-id="BingtuanSatelliteTV.cn" tvg-logo="" group-title="02#卫视",兵团卫视
+http://218.1.145.110:30100/rtp/233.18.204.148:5140
+#EXTINF:-1 tvg-id="JiangsuSatelliteTV.cn" tvg-logo="" group-title="02#卫视",江苏卫视
+http://218.1.186.106:9988/rtp/233.18.204.85:5140
+#EXTINF:-1 tvg-id="JiangsuSatelliteTV.cn" tvg-logo="" group-title="02#卫视",江苏卫视
+http://218.1.186.106:9988/rtp/233.18.204.120:5140
+#EXTINF:-1 tvg-id="XizangTVChinese.cn" tvg-logo="" group-title="02#卫视",西藏卫视
+http://218.1.186.106:9988/rtp/233.18.204.222:5140
+#EXTINF:-1 tvg-id="XizangTVChinese.cn" tvg-logo="" group-title="02#卫视",西藏卫视
+http://218.1.145.110:30100/rtp/233.18.204.134:5140
+#EXTINF:-1 tvg-id="ChongqingSatelliteTV.cn" tvg-logo="" group-title="02#卫视",重庆卫视
+http://218.1.145.110:30100/rtp/233.18.204.100:5140
+#EXTINF:-1 tvg-id="ChongqingSatelliteTV.cn" tvg-logo="" group-title="02#卫视",重庆卫视
+http://218.1.186.106:9988/rtp/233.18.204.143:5140
 #EXTINF:-1 tvg-id="DragonTV.cn" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="03#上海",东方卫视
 http://8.137.121.66:20241/651632648
 #EXTINF:-1 tvg-id="DragonTV.cn" tvg-logo="https://i.imgur.com/WqM6xnF.png" group-title="03#上海",东方卫视4K
