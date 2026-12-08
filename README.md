@@ -50,6 +50,7 @@
 
 - **安卓 / 电视**：[VsTV](https://github.com/vesaaa/vstv)
 - **iOS / 苹果全家桶**：[VsTV](https://github.com/vesaaa/vstv)、[APTV](https://github.com/Kimentanm/aptv)
+- **Windows**：[IPTVnator](https://github.com/4gray/iptvnator)
 
 ## 维护方式
 
