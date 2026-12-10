@@ -623,6 +623,8 @@ https://18063.live.streamtheworld.com/WKYSFMAAC.aac
 https://worldwide-fm.radiocult.fm/stream
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="02-Radio#Music",WWOZ FM 90.7
 https://wwoz-sc.streamguys1.com/wwoz-hi.mp3
+#EXTINF:-1 tvg-id="WXYC 89.3 FM" tvg-logo="" group-title="02-Radio#Music",WXYC 89.3 FM
+https://audio-mp3.ibiblio.org/wxyc.mp3
 #EXTINF:-1 tvg-id="YES 933 Radio" tvg-logo="https://live.fanmingming.com/radio/yes933.png" group-title="02-Radio#Music",YES 933 Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/YES933AAC.aac
 #EXTINF:-1 tvg-id="中广流行网" tvg-logo="https://i1.sndcdn.com/artworks-UZ0NjVkbqRvpyzQ1-LcB7Bw-t500x500.jpg" group-title="02-Radio#Music",中广流行网
