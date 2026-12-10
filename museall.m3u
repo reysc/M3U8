@@ -111,6 +111,8 @@ http://8.137.121.66:20241/609017205
 https://0472.org/hls/cgtnd.m3u8
 #EXTINF:-1 tvg-id="CGTN西语" tvg-logo="https://live.fanmingming.cn/tv/CGTN西语.png" group-title="01#央视",CGTN西语
 https://0472.org/hls/cgtnx.m3u8
+#EXTINF:-1 tvg-id="CGTN西语" tvg-logo="https://live.fanmingming.cn/tv/CGTN西语.png" group-title="01#央视",CGTN西语
+http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
 #EXTINF:-1 tvg-id="CGTN阿语" tvg-logo="https://live.fanmingming.cn/tv/CGTN阿语.png" group-title="01#央视",CGTN阿语
 https://0472.org/hls/cgtna.m3u8
 #EXTINF:-1 tvg-id="CCTV4K.cn" tvg-logo="" group-title="01#央视",CCTV-4K
@@ -605,6 +607,8 @@ http://120.238.84.45:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 https://fta.ektv.in/live/161/master.m3u8
 #EXTINF:-1 tvg-id="9XM.in" tvg-logo="https://dtil.tmsimg.com/assets/s77447_ld_h15_aa.png?lock=720x540" group-title="05#音乐",9XM
 https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="05#音乐",AMC Asia Music Channel
+https://AMChls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="FMTV" tvg-logo="" group-title="05#音乐",FMTV
 https://s2.tvdatta.com:3307/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="MovieMusicbyStingray.ca" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a28301e1-00c2-4783-9a44-1e822be96cb9/11810_MMS_Plex-TV_Channel-Logo_1500x1000_V01-Color-Rev.png" group-title="05#音乐",Movie Music by Stingray
@@ -2373,6 +2377,8 @@ http://stream.jinjiang.tv/1/sd/live.m3u8
 http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 #EXTINF:-1 tvg-id="福州生活" tvg-logo="" group-title="14#地方",福州生活
 http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
+#EXTINF:-1 tvg-id="福州新闻综合" tvg-logo="" group-title="14#地方",福州新闻综合
+http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 #EXTINF:-1 tvg-id="YantaiPublicChannel.cn" tvg-logo="https://www.tvchinese.net/uploads/tv/ytggpd.jpg" group-title="14#地方",烟台公共
 http://live.yantaitv.cn/live/e50f104a4ffe4a41b2217cbda534146f/d86092e69df94668b33390278b061700-1.m3u8
 #EXTINF:-1 tvg-id="YantaiMovieChannel.cn" tvg-logo="https://www.tvchinese.net/uploads/tv/yantai.jpg" group-title="14#地方",烟台影视频道
@@ -2501,6 +2507,8 @@ https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.
 http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd
 #EXTINF:-1 tvg-id="雅安新闻综合" tvg-logo="" group-title="14#地方",雅安新闻综合
 https://play.yunxya.com/channellive/xinwen.m3u8
+#EXTINF:-1 tvg-id="宝兴综合" tvg-logo="" group-title="14#地方",宝兴综合
+https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
 #EXTINF:-1 tvg-id="青川综合" tvg-logo="" group-title="14#地方",青川综合
 http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
 #EXTINF:-1 tvg-id="ChuxiongNewsChannel.cn" tvg-logo="https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg" group-title="14#地方",楚雄新闻
@@ -2515,6 +2523,10 @@ http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel8/play
 http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8
 #EXTINF:-1 tvg-id="WenshanNewsChannel.cn" tvg-logo="https://www.tvchinese.net/uploads/tv/wsrtv.jpg" group-title="14#地方",文山州新闻综合
 https://hwapi.yntv.net/ew265l/29vf20.m3u8
+#EXTINF:-1 tvg-id="云南娱乐" tvg-logo="" group-title="14#地方",云南娱乐
+https://hwapi.yntv.net/62hdvf/q9vs1b.m3u8
+#EXTINF:-1 tvg-id="云南都市" tvg-logo="" group-title="14#地方",云南都市
+https://hwapi.yntv.net/62hdvf/rjwt14.m3u8
 #EXTINF:-1 tvg-id="砚山电视台" tvg-logo="" group-title="14#地方",砚山电视台
 http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel16/playlist.m3u8
 #EXTINF:-1 tvg-id="麻栗坡电视台" tvg-logo="" group-title="14#地方",麻栗坡电视台
