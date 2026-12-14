@@ -217,3 +217,15 @@ http://cdn.adultiptv.net/teen.m3u8
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 group-title="福利",彩虹频道（18+）
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709039.m3u8
+#EXTINF:-1 group-title="福利",Babes TV
+https://cdn.skygo.mn/live/disk1/Babes/HLSv3-FTA/Babes.m3u8
+#EXTINF:-1 group-title="福利",ADULT Section
+http://81.78.186.155:7000/stream/channelid/248155818?ticket=06FBFE87C94EBA142D90545D7057DA959D656BD8&profile=pass
+#EXTINF:-1 group-title="福利",ADULT Section
+http://81.78.186.155:7000/stream/channelid/2004672123?ticket=D813B228720E476A77230AAFECA784403248E400&profile=pass
+#EXTINF:-1 group-title="福利",ADULT smileTV3
+http://81.78.186.155:7000/stream/channelid/2022799508?ticket=5C16503687C567C30D6F877F9D84C46B98EB5EDD&profile=pass
+#EXTINF:-1 group-title="福利",ADULT Babestn
+http://81.78.186.155:7000/stream/channelid/430173752?ticket=D807945AA94027870195D3468D0826D3B9E2EF00&profile=pass
+#EXTINF:-1 group-title="福利",ADULT Section
+http://81.78.186.155:7000/stream/channelid/1083207410?ticket=2C5A609529A9E5AD3CB42685C7D5C5E442DBFC08&profile=pass
